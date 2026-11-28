@@ -96,7 +96,7 @@
 
     .skip-link {
       position: absolute;
-      left: -9999px;
+      inset-inline-start: -9999px;
       top: 8px;
       z-index: 1000;
       padding: 10px 16px;
@@ -108,7 +108,7 @@
     }
 
     .skip-link:focus {
-      left: 12px;
+      inset-inline-start: 12px;
     }
 
     .topbar {
@@ -174,21 +174,44 @@
       border-color: #2CCCD3;
     }
 
+    .lang-switch-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background-color: #002147;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      border-radius: 8px;
+      padding: 3px;
+    }
+
     .lang-btn {
       font-family: var(--font-mono);
       font-size: 0.78rem;
       font-weight: 700;
-      padding: 5px 12px;
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding: 6px 11px;
       border-radius: 6px;
-      border: 1px solid #FFFFFF;
-      background-color: #940925;
+      border: 1px solid transparent;
+      background-color: #002147;
       color: #FFFFFF;
       cursor: pointer;
     }
 
-    .lang-btn:hover {
+    .lang-btn[aria-pressed="true"] {
+      background-color: #940925;
+      color: #FFFFFF;
+      border-color: #FFFFFF;
+    }
+
+    .lang-btn:hover, .lang-btn:focus-visible {
       background-color: #FFFFFF;
-      color: #940925;
+      color: #002147;
+    }
+
+    html[lang="he"] :is(code, pre, .hit-dom-path, .code-line, .badge-outline, .metric-value) {
+      direction: ltr;
+      unicode-bidi: isolate;
     }
 
     .container {
@@ -238,10 +261,22 @@
       background-color: #FFFFFF;
       color: #222222;
       border: 1px solid #D5D9CE;
-      border-left: 5px solid #940925;
+      border-inline-start: 5px solid #940925;
       border-radius: 8px;
       padding: 16px 20px;
       margin-top: 16px;
+    }
+
+    .statutory-scope-banner {
+      background-color: #FAFBF7;
+      color: #0B192C;
+      border: 1.5px solid #002147;
+      border-inline-start: 5px solid #002147;
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+      font-size: 0.84rem;
+      line-height: 1.55;
     }
 
     .plain-english-label {
@@ -515,7 +550,7 @@
       background-color: #FFFFFF;
       color: #0B192C;
       border: 1px solid var(--border-light);
-      border-left: 4px solid #002147;
+      border-inline-start: 4px solid #002147;
       border-radius: 10px;
       padding: 16px 18px;
     }
@@ -703,7 +738,7 @@
       background-color: #FFFFFF;
       color: #0B192C;
       border: 1px solid #D5D9CE;
-      border-left: 4px solid #002147;
+      border-inline-start: 4px solid #002147;
       border-radius: 8px;
       padding: 14px 16px;
       font-size: 0.82rem;
@@ -711,7 +746,7 @@
     }
 
     .legal-box.is-ip {
-      border-left-color: #940925;
+      border-inline-start-color: #940925;
     }
 
     .legal-box strong {
@@ -790,13 +825,21 @@
       </nav>
       <div class="topbar-controls">
         <span id="bridge-status-pill" class="status-pill" role="status" aria-live="polite">Public Reference Mode</span>
-        <button type="button" id="lang-toggle" class="lang-btn" aria-label="Switch language between English and Spanish">ES • Español</button>
+        <div class="lang-switch-group" dir="ltr" role="group" aria-label="Language selection">
+          <button type="button" id="lang-en" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" id="lang-es" class="lang-btn" data-lang="es" lang="es" aria-pressed="false">ES</button>
+          <button type="button" id="lang-he" class="lang-btn" data-lang="he" lang="he" dir="rtl" aria-pressed="false" aria-label="עברית (HE)">עברית</button>
+        </div>
       </div>
     </div>
   </header>
 
   <main id="main-workbench" class="container">
     <section class="hero-card" aria-labelledby="page-title">
+      <div id="he-scope-banner" class="statutory-scope-banner" lang="he" dir="rtl" hidden>
+        <strong style="color:#002147; background-color:#FAFBF7;">ברוכים הבאים לבאי כנס <a href="https://machinelearning.co.il/lp-events/genml-2026/" target="_blank" rel="noopener noreferrer" style="color:#002147; background-color:#FAFBF7; font-weight:800;">GenML 2026 (15 בדצמבר)</a> — הבהרת תחולה רגולטורית (<span dir="ltr">15 CFR &sect; 734.7 &bull; Zero-FOCI</span>):</strong>
+        תצוגה זו מוגבלת למדע פתוח שפורסם לציבור (<code>15 CFR &sect; 734.7</code>, <code>CC BY-NC-SA 4.0</code>: <code>980</code> צמתי <code>DOM GraphRAG</code> וקבלות <code>W3C PROV-O SHA-256</code>) ולתוכנות מדף פתוחות (<code>EAR99 / Apache 2.0</code>). כספות המפעיל המקומיות בארה"ב מוסתרות במצב תצוגה בינלאומי; אין באתר מידע מבוקר יצוא (<code>ITAR/EAR</code>) או מידע חוזי פדרלי (<code>FCI/CUI</code>).
+      </div>
       <p class="eyebrow" data-i18n="eyebrow">S-A-R Standard v2.2 • W3C PROV-O • Zero-Residue Edge AI</p>
       <h1 id="page-title" data-i18n="title">DOM GraphRAG &amp; Sovereign Local Hybrid RAG Workbench</h1>
       <p class="subtitle" data-i18n="subtitle">
@@ -808,17 +851,20 @@
         <p id="pe-en">
           Before you read the details below, here is the short version: <strong>DOM GraphRAG and Sovereign Hybrid RAG find exact facts across thousands of documents without uploading private files to the cloud.</strong> Public visitors can search 980 open Exercise Science curriculum nodes right in their browser, while Coach Alan's M1 and M2 Macs pair locally over <code>127.0.0.1:8766</code> to query private scans and records. That keeps veteran, legal, and academic files 100% private at zero monthly cloud cost.
         </p>
-        <p id="pe-es" lang="es">
+        <p id="pe-es" lang="es" hidden>
           <strong>En palabras sencillas:</strong> Es como tener un archivo blindado en tu propio escritorio donde encuentras cualquier documento o regla clínica en segundos sin subir papeles privados a internet. Si los términos técnicos se ponen pesados, concéntrate primero en elegir una pregunta de ejemplo abajo y revisar las fuentes verificadas que te devuelve el buscador.
+        </p>
+        <p id="pe-he" lang="he" dir="rtl" hidden>
+          <strong>בשפה פשוטה:</strong> <strong>DOM GraphRAG ו-Sovereign Hybrid RAG מאתרים עובדות מצוטטות מתוך אלפי מסמכים מבלי להעלות קבצים פרטיים לענן.</strong> מבקרים יכולים לחפש ישירות בדפדפן על פני <code>980</code> צמתי תוכנית לימודים פתוחים עם קבלות אימות קריפטוגרפיות (<code>W3C PROV-O SHA-256</code>) ובאפס עלות שרתים או דמי מנוי חודשיים.
         </p>
       </div>
     </section>
 
     <div role="tablist" aria-label="Hybrid RAG Operating Modes" class="mode-tabs-bar">
-      <button type="button" role="tab" id="tab-public" aria-selected="true" tabindex="0" data-panel="panel-public">
+      <button type="button" role="tab" id="tab-public" aria-selected="true" tabindex="0" data-panel="panel-public" data-i18n="tabPublic">
         Public DOM GraphRAG (980 Open SSoT Nodes)
       </button>
-      <button type="button" role="tab" id="tab-local" aria-selected="false" tabindex="-1" data-panel="panel-local">
+      <button type="button" role="tab" id="tab-local" aria-selected="false" tabindex="-1" data-panel="panel-local" data-i18n="tabLocal">
         Sovereign M1/M2 Vault (127.0.0.1 Loopback)
       </button>
     </div>
@@ -902,13 +948,14 @@
       <form id="pub-search-form" class="search-form" role="search" aria-label="Search Public DOM GraphRAG">
         <label for="pub-query" class="sr-only">Search 980 DOM GraphRAG curriculum nodes</label>
         <input type="search" id="pub-query" class="search-input" placeholder="Search PAGA 2018, DGA 2025-2030, ACSM 12th Ed., Yuma heat gates, Pattern / Rule / Solve..." autocomplete="off">
+        <button type="button" id="pub-mic-btn" class="btn-secondary" style="min-height:44px;" aria-label="Voice dictation search" data-i18n="micBtn">Voice Mic</button>
         <label for="pub-topk" class="sr-only">Number of public results</label>
         <select id="pub-topk" class="select-control">
           <option value="6">Top 6 Nodes</option>
           <option value="12" selected>Top 12 Nodes</option>
           <option value="25">Top 25 Nodes</option>
         </select>
-        <button type="submit" class="btn-primary">Run DOM GraphRAG</button>
+        <button type="submit" id="pub-submit-btn" class="btn-primary" data-i18n="searchBtn">Run DOM GraphRAG</button>
       </form>
 
       <div class="filter-group">
@@ -1022,11 +1069,21 @@
     </section>
 
     <section class="arch-footer" aria-labelledby="arch-heading">
-      <h2 id="arch-heading">How This Dual-Plane Hybrid RAG Architecture Works</h2>
-      <ul style="margin:0; padding-left:20px; color:#222222; background-color:#FFFFFF;">
+      <h2 id="arch-heading" data-i18n="archHeading">How This Dual-Plane Hybrid RAG Architecture Works</h2>
+      <ul id="arch-list-en" style="margin:0; padding-inline-start:20px; color:#222222; background-color:#FFFFFF;">
         <li><strong>Plane 1 — Open Curriculum-as-Code DOM GraphRAG:</strong> Distills HTML/Markdown DOM hierarchy (<code>Course → Module → H2/H3 Section → Clinical Role</code>), <code>Pattern / Rule / Solve</code> clinical framing tags, and <code>W3C PROV-O</code> SHA-256 content hashes into an inspectable static index with zero server runtime cost.</li>
         <li><strong>Plane 2 — Air-Gapped Apple Silicon Sovereign Vault (<code>127.0.0.1:8766</code>):</strong> Fuses exact lexical citations via <code>SQLite FTS5 (BM25)</code> with 768-dimensional dense semantic vectors via local Ollama <code>nomic-embed-text:latest</code> using <strong>Reciprocal Rank Fusion (RRF, k=60)</strong>, then synthesizes grounded answers inside <code>###</code> prompt-isolation delimiters via <code>exw-carbon4:latest</code>.</li>
         <li><strong>Zero-Residue Security Boundary:</strong> The M1/M2 Desktop Shortcut passes an ephemeral bearer key via RFC 3986 URL hash fragment (<code>#token=...</code>), which browsers never transmit to remote HTTP hosts, and talks exclusively to <code>127.0.0.1:8766</code> via W3C Private Network Access headers.</li>
+      </ul>
+      <ul id="arch-list-es" lang="es" hidden style="margin:0; padding-inline-start:20px; color:#222222; background-color:#FFFFFF;">
+        <li><strong>Plano 1 — DOM GraphRAG Abierto (Curriculum-as-Code):</strong> Destila la jerarquía DOM (<code>Curso → Módulo → Sección H2/H3 → Rol Clínico</code>), etiquetas <code>Patrón / Regla / Solución</code> y recibos <code>W3C PROV-O SHA-256</code> en un índice estático auditable con $0 costo de servidor.</li>
+        <li><strong>Plano 2 — Bóveda Soberana Local Apple Silicon (<code>127.0.0.1:8766</code>):</strong> Fusiona citas léxicas exactas (<code>SQLite FTS5 BM25</code>) con vectores semánticos locales de 768 dimensiones mediante <strong>Reciprocal Rank Fusion (RRF, k=60)</strong> y síntesis local en Ollama (<code>exw-carbon4:latest</code>) aislada con delimitadores <code>###</code>.</li>
+        <li><strong>Frontera de Cero Residuo:</strong> El acceso directo en macOS transmite una llave efímera por fragmento RFC 3986 (<code>#token=...</code>), jamás enviada por HTTP externo.</li>
+      </ul>
+      <ul id="arch-list-he" lang="he" dir="rtl" hidden style="margin:0; padding-inline-start:20px; color:#222222; background-color:#FFFFFF;">
+        <li><strong>מישור 1 — גרף ידע פתוח (<code>Open DOM GraphRAG</code>):</strong> מזקק את היררכיית ה-DOM של תוכנית הלימודים, תגיות <code>Pattern / Rule / Solve</code> וחתימות מקור <code>W3C PROV-O SHA-256</code> לאינדקס סטטי שקוף הפועל בדפדפן באפס עלות שרתים (<code>15 CFR &sect; 734.7</code>).</li>
+        <li><strong>מישור 2 — ארכיטקטורת ייחוס ל-Hybrid RAG מקומי (<code>COTS / EAR99</code>):</strong> ממזגת דירוג מילוני מדויק ב-<code>SQLite FTS5 (BM25)</code> עם וקטורים צפופים של <code>768</code> ממדים באמצעות <strong>Reciprocal Rank Fusion (<code>RRF, k=60</code>)</strong> ומודלים פתוחים (<code>Apache 2.0 Google Gemma 4 / Ollama</code>) על חומרת מדף קיימת.</li>
+        <li><strong>הפרדת סביבות קפדנית:</strong> בתצוגה הבינלאומית בעברית מוצג מישור המחקר הפתוח בלבד, ללא חשיפת נקודות קצה פרטיות או מידע מוסדי רגיש.</li>
       </ul>
     </section>
   </main>
@@ -1105,6 +1162,43 @@
         </nav>
       </div>
     </div>
+
+    <div id="footer-he" class="site-legal-inner" lang="he" dir="rtl" hidden>
+      <div class="legal-grid">
+        <div class="legal-box is-ip">
+          <strong>הפרדת רישוי כפולה — תוכן OER פתוח לעומת קניין רוחני קודם (Background IP):</strong>
+          טקסטים פדגוגיים ו-<code>980</code> צמתי תוכנית הלימודים במדעי הפעילות הגופנית מתפרסמים כמשאבי חינוך פתוחים (<code>$0 ZTC</code>) תחת רישיון
+          <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer" style="color:#0D5156; background-color:#FFFFFF;">CC BY-NC-SA 4.0</a>
+          בכפוף לייחוס חובה ל-<strong>Alan Pruitt (alanpruitt.com) ו-Webcognita LLC</strong>.
+          <strong>החרגת קוד תוכנה קנייני (<code>2 CFR &sect; 200.315</code> &bull; <code>29 CFR &sect; 2900.13</code>):</strong>
+          רישיון התוכן הפתוח אינו מעניק בשום אופן בעלות קוד פתוח או זכויות מסחריות על ארכיטקטורות התוכנה, מהדרי <code>Curriculum-as-Code</code>, מנועי <code>DOM GraphRAG</code> / <code>W3C PROV-O</code>, כלי בדיקת ניגודיות <code>9:1</code> או קוד יישומי ה-PWA, הנותרים קניין רוחני בלעדי (<strong>&ldquo;Background IP&rdquo; &copy; 2026 Alan Pruitt &amp; Webcognita LLC. כל הזכויות שמורות</strong>).
+        </div>
+        <div class="legal-box">
+          <strong>הפרדה מוסדית, אי-חסות ותחולה רגולטורית (<span dir="ltr">15 CFR &sect; 734.7 &bull; Zero-FOCI</span>):</strong>
+          פותח באופן עצמאי על חומרה ותשתית פרטיות בארה"ב על ידי <strong>Webcognita LLC</strong> (חברה אמריקאית בבעלות 100% של יוצא צבא ארה"ב &bull; <code>SAM.gov UEI: EZ34U9KNJA17</code> &bull; <code>CAGE: 4ZCN6</code> &bull; <code>1906 S 6th Ave, Yuma, AZ 85364</code>). מחקר עצמאי ופרסום OER פתוח; אינו מייצג מדיניות רשמית או חסות של Arizona Western College, The University of Arizona, Google או כל סוכנות ממשלתית. מיועד למטרות חינוכיות והנדסת מערכות למידה בלבד — אינו מהווה ייעוץ רפואי, קליני או משפטי.
+        </div>
+        <div class="legal-box">
+          <strong>גילוי נאות לבינה מלאכותית ופרטיות אפס-עקבות:</strong>
+          <em>גילוי AI: מחקר התוכן וסינתזת המידע מבוססים על מודלים פתוחים מקומיים (Google Gemma 4 / Carbon 4 ברישיון Apache 2.0) ותהליכי Google Gemini; יש לאמת כל נתון מול מקורות האמת הראשוניים (PAGA 2018, DGA 2025&ndash;2030, ACSM 12th Ed., NASM OPT). בינה מלאכותית עלולה לטעות.</em> אפס עוגיות מעקב, אפס טלמטריה חיצונית ואפס שמירת שאילתות בענן.
+        </div>
+      </div>
+
+      <div class="legal-nav">
+        <div>
+          <strong>&copy; 2026 Alan Pruitt &amp; Webcognita LLC.</strong> תוכן OER: <code>CC BY-NC-SA 4.0</code> &bull; תוכנה וקניין רוחני קודם: כל הזכויות שמורות.
+        </div>
+        <nav aria-label="קישורים משפטיים ונגישות">
+          <ul>
+            <li><a href="https://alanpruitt.com/he/">פורטפוליו בעברית (alanpruitt.com/he)</a></li>
+            <li><a href="https://alanpruitt.com/ip-oer/">נספח קניין רוחני ו-OER</a></li>
+            <li><a href="https://alanpruitt.com/privacy/">מדיניות פרטיות</a></li>
+            <li><a href="https://alanpruitt.com/terms/">תנאי שימוש</a></li>
+            <li><a href="https://alanpruitt.com/he/accessibility/">יומן נגישות PDF/UA-1 (עברית)</a></li>
+            <li><a href="https://www.webcognita.com/accessibility.html">Webcognita (WCAG 2.2 AA 9:1)</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
   </footer>
 
   <script>
@@ -1136,7 +1230,13 @@
         publicHeading: 'Public Curriculum-as-Code DOM GraphRAG Explorer',
         publicDesc: 'Runs 100% client-side in your browser against 980 distilled DOM GraphRAG nodes (compiled from 3,278 source vectors across EXW 101, 150, 210, 245, and 265) with structural Pattern / Rule / Solve role weighting and W3C PROV-O SHA-256 receipts.',
         localHeading: 'Sovereign M1/M2 Local Hybrid RAG Cockpit (127.0.0.1:8766)',
-        toggleBtn: 'ES • Español'
+        tabPublic: 'Public DOM GraphRAG (980 Open SSoT Nodes)',
+        tabLocal: 'Sovereign M1/M2 Vault (127.0.0.1 Loopback)',
+        searchPlaceholder: 'Search PAGA 2018, DGA 2025-2030, ACSM 12th Ed., Yuma heat gates, Pattern / Rule / Solve...',
+        micBtn: 'Voice Mic',
+        searchBtn: 'Run DOM GraphRAG',
+        archHeading: 'How This Dual-Plane Hybrid RAG Architecture Works',
+        publicStatus: 'Public Reference Mode'
       },
       es: {
         eyebrow: 'Estándar S-A-R v2.2 • W3C PROV-O • IA Local Cero Residuos',
@@ -1146,7 +1246,29 @@
         publicHeading: 'Explorador Público DOM GraphRAG (Curriculum-as-Code)',
         publicDesc: 'Corre 100% en tu navegador sobre 980 nodos destilados (de 3,278 vectores en EXW 101, 150, 210, 245 y 265) con pesos estructurales Patrón / Regla / Solución y recibos criptográficos W3C PROV-O SHA-256.',
         localHeading: 'Cabina Soberana M1/M2 Hybrid RAG Local (127.0.0.1:8766)',
-        toggleBtn: 'EN • English'
+        tabPublic: 'DOM GraphRAG Público (980 Nodos SSoT)',
+        tabLocal: 'Bóveda Soberana M1/M2 (127.0.0.1 Loopback)',
+        searchPlaceholder: 'Buscar PAGA 2018, DGA 2025-2030, ACSM 12.ª ed., calor en Yuma, Patrón / Regla / Solución...',
+        micBtn: 'Voz (ES)',
+        searchBtn: 'Ejecutar DOM GraphRAG',
+        archHeading: 'Cómo Funciona Esta Arquitectura Hybrid RAG de Doble Plano',
+        publicStatus: 'Modo Público de Referencia'
+      },
+      he: {
+        eyebrow: 'תקן S-A-R v2.2 • W3C PROV-O • מחקר פתוח (15 CFR § 734.7)',
+        title: 'סביבת עבודה DOM GraphRAG וארכיטקטורת Hybrid RAG מקומית',
+        subtitle: 'מנוע אחזור שקוף בצד-הלקוח: תשאלו 980 צמתי Curriculum-as-Code פתוחים ישירות בדפדפן עם משקלי Pattern / Rule / Solve וקבלות מקור קריפטוגרפיות W3C PROV-O SHA-256 באפס שליחת נתונים לענן.',
+        peLabel: 'בשפה פשוטה • הנגשה קוגניטיבית (WCAG 3.0)',
+        publicHeading: 'סייר DOM GraphRAG ציבורי (980 צמתי מקור פתוחים)',
+        publicDesc: 'פועל 100% בדפדפן המקומי מול 980 צמתי DOM GraphRAG מזוקקים (מתוך 3,278 וקטורי מקור בקורסי EXW 101–265) עם תיוג מבני Pattern / Rule / Solve וחתימות W3C PROV-O SHA-256.',
+        localHeading: 'כספת M1/M2 מקומית (127.0.0.1:8766)',
+        tabPublic: 'גרף DOM GraphRAG פתוח (980 צמתים ציבוריים)',
+        tabLocal: 'כספת M1/M2 מקומית (127.0.0.1)',
+        searchPlaceholder: 'חיפוש PAGA 2018, DGA 2025-2030, ACSM 12th Ed., Pattern / Rule / Solve או הכתבה קולית...',
+        micBtn: 'חיפוש קולי (HE)',
+        searchBtn: 'הרצת DOM GraphRAG',
+        archHeading: 'כיצד פועלת ארכיטקטורת ה-Hybrid RAG הדו-מישורית',
+        publicStatus: 'מצב מדע פתוח (15 CFR § 734.7)'
       }
     };
 
@@ -1193,50 +1315,134 @@
           }
         }
       });
+      if (selectedTab && selectedTab.scrollIntoView) {
+        try { selectedTab.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) {}
+      }
       if (moveFocus) selectedTab.focus();
     }
 
-    tabs.forEach(function (tab, idx) {
+    tabs.forEach(function (tab) {
       tab.addEventListener('click', function () { activateTab(tab, false); });
       tab.addEventListener('keydown', function (e) {
         if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
           e.preventDefault();
-          var dir = e.key === 'ArrowRight' ? 1 : -1;
-          var nextIdx = (idx + dir + tabs.length) % tabs.length;
-          activateTab(tabs[nextIdx], true);
+          var visibleTabs = tabs.filter(function (t) { return !t.hasAttribute('hidden'); });
+          var curIdx = visibleTabs.indexOf(tab);
+          if (curIdx === -1 || visibleTabs.length < 2) return;
+          var isRtl = document.documentElement.dir === 'rtl';
+          var step = (e.key === 'ArrowRight') ? (isRtl ? -1 : 1) : (isRtl ? 1 : -1);
+          var nextIdx = (curIdx + step + visibleTabs.length) % visibleTabs.length;
+          activateTab(visibleTabs[nextIdx], true);
         }
       });
     });
 
-    // Language switcher
-    document.getElementById('lang-toggle').addEventListener('click', function () {
-      state.lang = (state.lang === 'en') ? 'es' : 'en';
-      document.documentElement.lang = state.lang;
-      var dict = i18n[state.lang];
+    // Trilingual Switcher (EN / ES / HE with 15 CFR 734.7 Open-Science Scope Guardrail)
+    function applyLanguage(nextLang) {
+      var resolved = (nextLang === 'es' || nextLang === 'he') ? nextLang : 'en';
+      state.lang = resolved;
+      document.documentElement.lang = resolved;
+      document.documentElement.dir = (resolved === 'he') ? 'rtl' : 'ltr';
+      try { localStorage.setItem('hybridrag_lang', resolved); } catch (e) {}
+
+      var dict = i18n[resolved];
       document.querySelectorAll('[data-i18n]').forEach(function (el) {
         var k = el.getAttribute('data-i18n');
         if (dict[k]) el.textContent = dict[k];
       });
-      this.textContent = dict.toggleBtn;
-      var fEn = document.getElementById('footer-en');
-      var fEs = document.getElementById('footer-es');
-      if (fEn && fEs) {
-        if (state.lang === 'es') {
-          fEn.setAttribute('hidden', '');
-          fEs.removeAttribute('hidden');
+
+      var pubInput = document.getElementById('pub-query');
+      if (pubInput && dict.searchPlaceholder) {
+        pubInput.setAttribute('placeholder', dict.searchPlaceholder);
+      }
+
+      document.querySelectorAll('.lang-switch-group [data-lang]').forEach(function (btn) {
+        btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === resolved ? 'true' : 'false');
+      });
+
+      var heBanner = document.getElementById('he-scope-banner');
+      if (heBanner) {
+        if (resolved === 'he') heBanner.removeAttribute('hidden');
+        else heBanner.setAttribute('hidden', '');
+      }
+
+      ['en', 'es', 'he'].forEach(function (code) {
+        var pe = document.getElementById('pe-' + code);
+        if (pe) {
+          if (code === resolved) pe.removeAttribute('hidden');
+          else pe.setAttribute('hidden', '');
+        }
+        var al = document.getElementById('arch-list-' + code);
+        if (al) {
+          if (code === resolved) al.removeAttribute('hidden');
+          else al.setAttribute('hidden', '');
+        }
+        var ft = document.getElementById('footer-' + code);
+        if (ft) {
+          if (code === resolved) ft.removeAttribute('hidden');
+          else ft.setAttribute('hidden', '');
+        }
+      });
+
+      // Auto-hide U.S. Local Vault tab in Hebrew public view unless already paired via #token=
+      var tabLocalEl = document.getElementById('tab-local');
+      var tabPublicEl = document.getElementById('tab-public');
+      if (tabLocalEl && tabPublicEl) {
+        if (state.pathwayOnlyUrlMode || (resolved === 'he' && !state.bridgeOnline && !state.bridgeToken)) {
+          tabLocalEl.setAttribute('hidden', '');
+          activateTab(tabPublicEl, false);
         } else {
-          fEs.setAttribute('hidden', '');
-          fEn.removeAttribute('hidden');
+          tabLocalEl.removeAttribute('hidden');
         }
       }
+
+      var pill = document.getElementById('bridge-status-pill');
+      if (pill && !state.bridgeOnline && !state.pathwayOnlyUrlMode) {
+        pill.textContent = dict.publicStatus;
+      }
+
       renderPublicSuggestedChips();
+    }
+
+    document.querySelectorAll('.lang-switch-group [data-lang]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        applyLanguage(btn.getAttribute('data-lang'));
+      });
     });
+
+    // Voice Dictation (en-US / es-MX / he-IL) for Public DOM GraphRAG
+    var pubMicBtn = document.getElementById('pub-mic-btn');
+    var SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (pubMicBtn) {
+      if (!SpeechRec) {
+        pubMicBtn.setAttribute('hidden', '');
+      } else {
+        pubMicBtn.addEventListener('click', function () {
+          var rec = new SpeechRec();
+          rec.lang = state.lang === 'he' ? 'he-IL' : (state.lang === 'es' ? 'es-MX' : 'en-US');
+          rec.interimResults = false;
+          rec.maxAlternatives = 1;
+          var origLabel = pubMicBtn.textContent;
+          pubMicBtn.textContent = state.lang === 'he' ? 'מאזין...' : (state.lang === 'es' ? 'Escuchando...' : 'Listening...');
+          rec.onresult = function (ev) {
+            var transcript = (ev.results && ev.results[0] && ev.results[0][0]) ? ev.results[0][0].transcript : '';
+            if (transcript) {
+              document.getElementById('pub-query').value = transcript;
+              runPublicSearch();
+            }
+          };
+          rec.onend = function () { pubMicBtn.textContent = i18n[state.lang].micBtn || origLabel; };
+          rec.onerror = function () { pubMicBtn.textContent = i18n[state.lang].micBtn || origLabel; };
+          rec.start();
+        });
+      }
+    }
 
     // ---------------- PUBLIC DOM GRAPHRAG ----------------
     function tokenize(text) {
       return String(text || '')
         .toLowerCase()
-        .replace(/[^a-z0-9áéíóúñü\-\s]/g, ' ')
+        .replace(/[^a-z0-9áéíóúñü\u0590-\u05ff\-\s]/g, ' ')
         .split(/\s+/)
         .filter(function (w) { return w.length >= 2; });
     }
@@ -1655,8 +1861,11 @@
       if (pillEl) pillEl.textContent = 'AWC 5-Tier Pathway Mode (0 PII)';
     }
     initTokenFromHash();
+    var savedLang = 'en';
+    try { savedLang = bootParams.get('lang') || localStorage.getItem('hybridrag_lang') || 'en'; } catch (e) {}
+    applyLanguage(savedLang);
     loadPublicIndex();
-    if (!state.pathwayOnlyUrlMode) {
+    if (!state.pathwayOnlyUrlMode && !(state.lang === 'he' && !state.bridgeToken)) {
       checkLocalBridge(Boolean(state.bridgeToken) || window.location.hostname === '127.0.0.1');
     }
   })();
