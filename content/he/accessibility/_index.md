@@ -151,8 +151,9 @@ layout: "single"
   .ap-he-scope-zone:hover, .ap-he-scope-zone:focus-within { box-shadow: 0 0 0 2px #940925; }
   .ap-en-scope-btn { display: inline-flex; align-items: center; justify-content: center; min-block-size: 44px; min-inline-size: 44px; padding: 0.25rem 0.65rem; margin-inline-start: 0.35rem; margin-block-start: 0.25rem; border-radius: 0.375rem; border: 1.5px solid #0B192C; background-color: #FFFFFF; color: #0B192C; font-size: 0.74rem; font-weight: 800; cursor: pointer; text-decoration: underline; }
   .ap-en-scope-btn:hover, .ap-en-scope-btn:focus-visible { background-color: #0B192C; color: #FFFFFF; }
-  dialog.ap-en-statutory-modal { inset: 0; margin: clamp(3rem, 8vh, 5rem) auto auto auto; width: min(38rem, calc(100vw - 2rem)); max-height: calc(100vh - 5.5rem); overflow-y: auto; overscroll-behavior: contain; background-color: #FFFFFF; color: #0B192C; border: 2.5px solid #0B192C; border-inline-start: 6px solid #940925; border-radius: 0.75rem; padding: 1.15rem 1.25rem; box-shadow: 0 18px 42px rgba(11, 25, 44, 0.28); text-align: start; }
-  dialog.ap-en-statutory-modal::backdrop { background-color: rgba(11, 25, 44, 0.32); }
+  .ap-en-statutory-modal { position: fixed; inset: auto; margin: 0; width: min(38rem, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow-y: auto; overscroll-behavior: contain; background-color: #FFFFFF; color: #0B192C; border: 2.5px solid #0B192C; border-inline-start: 6px solid #940925; border-radius: 0.75rem; padding: 1.15rem 1.25rem; box-shadow: 0 18px 42px rgba(11, 25, 44, 0.3); text-align: start; z-index: 9999; }
+  .ap-en-statutory-modal::backdrop { display: none !important; background: transparent !important; backdrop-filter: none !important; pointer-events: none !important; }
+  @supports not selector(:popover-open) { .ap-en-statutory-modal:not(.is-fallback-open) { display: none; } }
   .ap-en-statutory-close { display: inline-flex; align-items: center; justify-content: center; min-block-size: 44px; min-inline-size: 44px; padding: 0.35rem 0.85rem; border-radius: 0.375rem; border: 1.5px solid #0B192C; background-color: #0B192C; color: #FFFFFF; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
   .ap-en-statutory-close:hover, .ap-en-statutory-close:focus-visible { background-color: #940925; border-color: #940925; color: #FFFFFF; }
 </style>
@@ -162,7 +163,7 @@ layout: "single"
   <span>Webcognita LLC היא חברה אמריקאית רשומה בבעלות 100% של יוצא צבא ארה"ב (<code dir="ltr">SAM.gov UEI: EZ34U9KNJA17 &bull; CAGE: 4ZCN6</code>). שיתופי פעולה מחקריים ומסחריים בינלאומיים מתבצעים אך ורק על בסיס מתודולוגיות מדע פתוח שפורסמו לציבור (<code dir="ltr">15 CFR &sect; 734.7</code>, <code dir="ltr">CC BY-NC-SA 4.0</code>) וצינורות נגישות מסחריים (<code dir="ltr">COTS / EAR99</code>) — ללא מידע מבוקר יצוא (<code dir="ltr">ITAR/EAR</code>), ללא <code dir="ltr">FCI/CUI</code>, וללא בעלות זרה או קבלנות משנה זרה בחוזי ממשל אמריקאיים.</span>
   <button type="button" id="ap-acc-en-btn" class="ap-en-scope-btn" lang="en" dir="ltr" popovertarget="ap-acc-en-modal" popovertargetaction="show" aria-expanded="false">Hover / View in English (15 CFR &sect; 734.7)</button>
 </div>
-<dialog id="ap-acc-en-modal" class="ap-en-statutory-modal" popover="auto" lang="en" dir="ltr" aria-labelledby="ap-acc-en-title">
+<div id="ap-acc-en-modal" role="region" class="ap-en-statutory-modal" popover="auto" lang="en" dir="ltr" aria-labelledby="ap-acc-en-title">
   <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.65rem; border-bottom: 1.5px solid #CBD5E1; padding-bottom: 0.5rem;">
     <p id="ap-acc-en-title" style="margin: 0; font-size: 0.95rem; font-weight: 800; color: #0B192C; background-color: #FFFFFF;">
       U.S. Statutory, FAR &amp; Export-Control Scope Notice (15 CFR &sect; 734.7 &bull; Zero-FOCI)
@@ -178,7 +179,7 @@ layout: "single"
   <p style="margin: 0; font-size: 0.84rem; line-height: 1.55; color: #0B192C; background-color: #FFFFFF;">
     <strong>3. CMMC 2.0 Level 1 Enclave Separation:</strong> Zero <code>ITAR</code> technical data, zero non-public <code>EAR</code> technology, and zero <code>FCI/CUI</code> (<code>FAR 52.204-21</code>) exist on this public web property or cross U.S. borders.
   </p>
-</dialog>
+</div>
 <script>
   (function() {
     const zone = document.getElementById('ap-acc-he-banner');
@@ -186,17 +187,27 @@ layout: "single"
     const trigger = document.getElementById('ap-acc-en-btn');
     const closeBtn = document.getElementById('ap-acc-en-close');
     if (!zone || !modal || !trigger) return;
-    let openTimer = null, closeTimer = null, pinnedByClick = false;
-    const isOpen = () => modal.matches(':popover-open') || modal.hasAttribute('open');
-    const openModal = () => { clearTimeout(closeTimer); if (!isOpen()) { if (typeof modal.showPopover === 'function') modal.showPopover(); else modal.show(); } };
-    const scheduleClose = () => { if (pinnedByClick) return; clearTimeout(openTimer); clearTimeout(closeTimer); closeTimer = setTimeout(() => { if (isOpen() && !pinnedByClick) { if (typeof modal.hidePopover === 'function') modal.hidePopover(); else modal.close(); } }, 240); };
-    zone.addEventListener('pointerenter', (e) => { if (e.pointerType === 'touch') return; clearTimeout(closeTimer); openTimer = setTimeout(openModal, 120); });
-    zone.addEventListener('pointerleave', (e) => { if (e.pointerType === 'touch') return; scheduleClose(); });
-    modal.addEventListener('pointerenter', () => { clearTimeout(closeTimer); });
-    modal.addEventListener('pointerleave', (e) => { if (e.pointerType === 'touch') return; scheduleClose(); });
+    let openTimer = null, closeTimer = null, pinnedByClick = false, touchTs = 0;
+    const isOpen = () => { try { if (modal.matches(':popover-open')) return true; } catch (e) {} return modal.classList.contains('is-fallback-open'); };
+    const placeBelowZone = () => {
+      const r = zone.getBoundingClientRect();
+      const w = Math.min(608, window.innerWidth - 24);
+      modal.style.width = w + 'px';
+      modal.style.left = Math.max(12, Math.min(window.innerWidth - w - 12, Math.round(r.left + (r.width - w) / 2))) + 'px';
+      modal.style.top = Math.max(12, Math.min(window.innerHeight - 240, Math.round(r.bottom + 6))) + 'px';
+    };
+    const openModal = () => { clearTimeout(closeTimer); placeBelowZone(); if (!isOpen()) { if (typeof modal.showPopover === 'function') modal.showPopover(); else modal.classList.add('is-fallback-open'); trigger.setAttribute('aria-expanded', 'true'); } };
+    const hideModal = () => { if (isOpen()) { if (typeof modal.hidePopover === 'function') modal.hidePopover(); else modal.classList.remove('is-fallback-open'); trigger.setAttribute('aria-expanded', 'false'); } };
+    const scheduleClose = () => { if (pinnedByClick) return; clearTimeout(openTimer); clearTimeout(closeTimer); closeTimer = setTimeout(() => { if (!pinnedByClick) hideModal(); }, 260); };
+    zone.addEventListener('touchstart', () => { touchTs = Date.now(); }, { passive: true });
+    zone.addEventListener('mouseenter', () => { if (Date.now() - touchTs < 600) return; clearTimeout(closeTimer); openTimer = setTimeout(openModal, 60); });
+    zone.addEventListener('mouseleave', () => { if (Date.now() - touchTs < 600) return; scheduleClose(); });
+    modal.addEventListener('mouseenter', () => { clearTimeout(closeTimer); });
+    modal.addEventListener('mouseleave', () => { if (Date.now() - touchTs < 600) return; scheduleClose(); });
+    modal.addEventListener('beforetoggle', (ev) => { if (ev.newState === 'open') placeBelowZone(); });
     trigger.addEventListener('click', () => { pinnedByClick = true; openModal(); });
     modal.addEventListener('toggle', (ev) => { const nowOpen = ev.newState === 'open'; trigger.setAttribute('aria-expanded', String(nowOpen)); if (!nowOpen) pinnedByClick = false; });
-    if (closeBtn) closeBtn.addEventListener('click', () => { pinnedByClick = false; if (isOpen()) { if (typeof modal.hidePopover === 'function') modal.hidePopover(); else modal.close(); } trigger.focus(); });
+    if (closeBtn) closeBtn.addEventListener('click', () => { pinnedByClick = false; hideModal(); trigger.focus(); });
   })();
 </script>
 

@@ -277,6 +277,18 @@
       margin-bottom: 16px;
       font-size: 0.84rem;
       line-height: 1.55;
+      transition: box-shadow 0.15s ease;
+    }
+    .statutory-scope-banner:hover, .statutory-scope-banner:focus-within {
+      box-shadow: 0 0 0 2px #940925;
+    }
+    #hrag-en-statutory-modal::backdrop {
+      display: none !important;
+      background: transparent !important;
+      pointer-events: none !important;
+    }
+    @supports not selector(:popover-open) {
+      #hrag-en-statutory-modal:not(.is-fallback-open) { display: none; }
     }
 
     .plain-english-label {
@@ -841,7 +853,7 @@
         תצוגה זו מוגבלת למדע פתוח שפורסם לציבור (<code>15 CFR &sect; 734.7</code>, <code>CC BY-NC-SA 4.0</code>: <code>980</code> צמתי <code>DOM GraphRAG</code> וקבלות <code>W3C PROV-O SHA-256</code>) ולתוכנות מדף פתוחות (<code>EAR99 / Apache 2.0</code>). כספות המפעיל המקומיות בארה"ב מוסתרות במצב תצוגה בינלאומי; אין באתר מידע מבוקר יצוא (<code>ITAR/EAR</code>) או מידע חוזי פדרלי (<code>FCI/CUI</code>).
         <button type="button" id="hrag-en-notice-btn" lang="en" dir="ltr" popovertarget="hrag-en-statutory-modal" popovertargetaction="show" aria-expanded="false" style="display:inline-flex; align-items:center; justify-content:center; min-block-size:44px; min-inline-size:44px; padding:4px 10px; margin-inline-start:6px; margin-block-start:4px; border-radius:6px; border:1.5px solid #002147; background-color:#FFFFFF; color:#002147; font-size:0.75rem; font-weight:800; cursor:pointer; text-decoration:underline;">Hover / View in English (15 CFR &sect; 734.7)</button>
       </div>
-      <dialog id="hrag-en-statutory-modal" popover="auto" lang="en" dir="ltr" aria-labelledby="hrag-en-statutory-title" style="inset:0; margin:clamp(3rem,8vh,5rem) auto auto auto; width:min(38rem,calc(100vw - 2rem)); max-height:calc(100vh - 5.5rem); overflow-y:auto; overscroll-behavior:contain; background-color:#FFFFFF; color:#0B192C; border:2.5px solid #002147; border-inline-start:6px solid #940925; border-radius:12px; padding:18px 20px; box-shadow:0 18px 42px rgba(11,25,44,0.28); text-align:start;">
+      <div id="hrag-en-statutory-modal" role="region" popover="auto" lang="en" dir="ltr" aria-labelledby="hrag-en-statutory-title" style="position:fixed; inset:auto; margin:0; width:min(38rem,calc(100vw - 24px)); max-height:calc(100vh - 24px); overflow-y:auto; overscroll-behavior:contain; background-color:#FFFFFF; color:#0B192C; border:2.5px solid #002147; border-inline-start:6px solid #940925; border-radius:12px; padding:18px 20px; box-shadow:0 18px 42px rgba(11,25,44,0.3); text-align:start; z-index:9999;">
         <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:12px; margin-bottom:10px; border-bottom:1.5px solid #D5D9CE; padding-bottom:8px;">
           <p id="hrag-en-statutory-title" style="margin:0; font-size:0.95rem; font-weight:800; color:#002147; background-color:#FFFFFF;">
             U.S. Statutory, FAR &amp; Export-Control Scope Notice (15 CFR &sect; 734.7 &bull; Zero-FOCI)
@@ -857,7 +869,7 @@
         <p style="margin:0; font-size:0.84rem; line-height:1.55; color:#0B192C; background-color:#FFFFFF;">
           <strong>3. CMMC 2.0 Level 1 Enclave Separation:</strong> Zero <code>ITAR/EAR</code> non-public technical data and zero <code>FCI/CUI</code> (<code>FAR 52.204-21</code>) exist on this public web property or transit international borders.
         </p>
-      </dialog>
+      </div>
       <p class="eyebrow" data-i18n="eyebrow">S-A-R Standard v2.2 • W3C PROV-O • Zero-Residue Edge AI</p>
       <h1 id="page-title" data-i18n="title">DOM GraphRAG &amp; Sovereign Local Hybrid RAG Workbench</h1>
       <p class="subtitle" data-i18n="subtitle">
@@ -1428,20 +1440,39 @@
       });
     });
 
-    // Hoverable English Statutory Scope Modal on #he-scope-banner (WCAG 1.4.13 Dismissible / Hoverable / Persistent)
+    // Hoverable English Statutory Scope Popover on #he-scope-banner (WCAG 1.4.13 Dismissible / Hoverable / Persistent)
     (function () {
       var zone = document.getElementById('he-scope-banner');
       var modal = document.getElementById('hrag-en-statutory-modal');
       var trigger = document.getElementById('hrag-en-notice-btn');
       var closeBtn = document.getElementById('hrag-en-statutory-close');
       if (!zone || !modal || !trigger) return;
-      var openTimer = null, closeTimer = null, pinnedByClick = false;
-      function isOpen() { return modal.matches(':popover-open') || modal.hasAttribute('open'); }
+      var openTimer = null, closeTimer = null, pinnedByClick = false, touchTs = 0;
+      function isOpen() {
+        try { if (modal.matches(':popover-open')) return true; } catch (e) {}
+        return modal.classList.contains('is-fallback-open');
+      }
+      function placeBelowZone() {
+        var r = zone.getBoundingClientRect();
+        var w = Math.min(608, window.innerWidth - 24);
+        modal.style.width = w + 'px';
+        modal.style.left = Math.max(12, Math.min(window.innerWidth - w - 12, Math.round(r.left + (r.width - w) / 2))) + 'px';
+        modal.style.top = Math.max(12, Math.min(window.innerHeight - 240, Math.round(r.bottom + 6))) + 'px';
+      }
       function openModal() {
         clearTimeout(closeTimer);
+        placeBelowZone();
         if (!isOpen()) {
           if (typeof modal.showPopover === 'function') modal.showPopover();
-          else modal.show();
+          else modal.classList.add('is-fallback-open');
+          trigger.setAttribute('aria-expanded', 'true');
+        }
+      }
+      function hideModal() {
+        if (isOpen()) {
+          if (typeof modal.hidePopover === 'function') modal.hidePopover();
+          else modal.classList.remove('is-fallback-open');
+          trigger.setAttribute('aria-expanded', 'false');
         }
       }
       function scheduleClose() {
@@ -1449,26 +1480,25 @@
         clearTimeout(openTimer);
         clearTimeout(closeTimer);
         closeTimer = setTimeout(function () {
-          if (isOpen() && !pinnedByClick) {
-            if (typeof modal.hidePopover === 'function') modal.hidePopover();
-            else modal.close();
-          }
-        }, 240);
+          if (!pinnedByClick) hideModal();
+        }, 260);
       }
-      zone.addEventListener('pointerenter', function (e) {
-        if (e.pointerType === 'touch') return;
+      zone.addEventListener('touchstart', function () { touchTs = Date.now(); }, { passive: true });
+      zone.addEventListener('mouseenter', function () {
+        if (Date.now() - touchTs < 600) return;
         clearTimeout(closeTimer);
-        openTimer = setTimeout(openModal, 120);
+        openTimer = setTimeout(openModal, 60);
       });
-      zone.addEventListener('pointerleave', function (e) {
-        if (e.pointerType === 'touch') return;
+      zone.addEventListener('mouseleave', function () {
+        if (Date.now() - touchTs < 600) return;
         scheduleClose();
       });
-      modal.addEventListener('pointerenter', function () { clearTimeout(closeTimer); });
-      modal.addEventListener('pointerleave', function (e) {
-        if (e.pointerType === 'touch') return;
+      modal.addEventListener('mouseenter', function () { clearTimeout(closeTimer); });
+      modal.addEventListener('mouseleave', function () {
+        if (Date.now() - touchTs < 600) return;
         scheduleClose();
       });
+      modal.addEventListener('beforetoggle', function (ev) { if (ev.newState === 'open') placeBelowZone(); });
       trigger.addEventListener('click', function () { pinnedByClick = true; openModal(); });
       modal.addEventListener('toggle', function (ev) {
         var nowOpen = ev.newState === 'open';
@@ -1478,10 +1508,7 @@
       if (closeBtn) {
         closeBtn.addEventListener('click', function () {
           pinnedByClick = false;
-          if (isOpen()) {
-            if (typeof modal.hidePopover === 'function') modal.hidePopover();
-            else modal.close();
-          }
+          hideModal();
           trigger.focus();
         });
       }
