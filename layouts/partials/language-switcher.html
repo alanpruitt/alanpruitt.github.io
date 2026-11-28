@@ -1,5 +1,6 @@
 <nav 
-  aria-label="Selector de idioma / Language selector" 
+  dir="ltr"
+  aria-label="{{ if eq .Lang "es" }}Selector de idioma / Language selector{{ else if eq .Lang "he" }}בורר שפה / Language selector{{ else }}Language selector{{ end }}" 
   class="inline-flex items-center rounded-lg border border-zinc-300 bg-zinc-50 p-1 dark:border-zinc-700 dark:bg-zinc-900"
 >
   <ul class="flex items-center gap-1 list-none m-0 p-0">

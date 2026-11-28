@@ -74,37 +74,38 @@
     }
   }
 </style>
-<footer id="site-footer" class="site-footer" aria-label="{{ if eq .Lang "es" }}Pie de página del sitio{{ else }}Site Footer{{ end }}">
+<footer id="site-footer" class="site-footer" aria-label="{{ if eq .Lang "es" }}Pie de página del sitio{{ else if eq .Lang "he" }}כותרת תחתונה של האתר{{ else }}Site Footer{{ end }}">
   <div class="footer-container max-w-7xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center text-sm text-[#0C2340] dark:text-zinc-200">
     
     <div class="footer-copyright mb-4 md:mb-0">
-      <p>&copy; {{ now.Year }} Alan Pruitt. {{ if eq .Lang "es" }}Publicado bajo{{ else }}Published under{{ end }} 
+      <p>&copy; {{ now.Year }} Alan Pruitt. {{ if eq .Lang "es" }}Publicado bajo{{ else if eq .Lang "he" }}פורסם תחת רישיון{{ else }}Published under{{ end }} 
         <a href="{{ if eq .Lang "es" }}https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es{{ else }}https://creativecommons.org/licenses/by-nc-sa/4.0/{{ end }}" 
            rel="license noopener noreferrer" 
            target="_blank" 
+           dir="ltr"
            style="min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center;"
-           aria-label="CC BY-NC-SA 4.0 — Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License ({{ if eq .Lang "es" }}se abre en una pestaña nueva{{ else }}opens in a new tab{{ end }})"
+           aria-label="CC BY-NC-SA 4.0 — Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License ({{ if eq .Lang "es" }}se abre en una pestaña nueva{{ else if eq .Lang "he" }}נפתח בלשונית חדשה{{ else }}opens in a new tab{{ end }})"
            class="underline hover:text-[#940925] dark:hover:text-emerald-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#940925]">
           CC BY-NC-SA 4.0
-        </a> {{ if eq .Lang "es" }}salvo que se indique lo contrario{{ else }}unless otherwise noted{{ end }}.
+        </a> {{ if eq .Lang "es" }}salvo que se indique lo contrario{{ else if eq .Lang "he" }}אלא אם צוין אחרת{{ else }}unless otherwise noted{{ end }}.
       </p>
     </div>
 
-    <nav class="footer-nav mb-4 md:mb-0" aria-label="{{ if eq .Lang "es" }}Navegación del pie de página{{ else }}Footer Navigation{{ end }}">
+    <nav class="footer-nav mb-4 md:mb-0" aria-label="{{ if eq .Lang "es" }}Navegación del pie de página{{ else if eq .Lang "he" }}ניווט תחתון{{ else }}Footer Navigation{{ end }}">
       <ul class="flex flex-wrap gap-6 list-none m-0 p-0">
         <li>
           <a href="https://www.webcognita.com/govcon-radar/" target="_blank" rel="noopener noreferrer" style="min-block-size: 44px; min-inline-size: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 0.25rem;" class="underline hover:text-[#940925] dark:hover:text-emerald-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#940925]">
-            {{ if eq .Lang "es" }}Radar GovCon{{ else }}GovCon Radar{{ end }}
+            {{ if eq .Lang "es" }}Radar GovCon{{ else if eq .Lang "he" }}רדאר GovCon{{ else }}GovCon Radar{{ end }}
           </a>
         </li>
         <li>
           <a href="{{ if eq .Lang "es" }}/es/privacy/{{ else }}/privacy/{{ end }}" style="min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 0.25rem;" class="underline hover:text-[#940925] dark:hover:text-emerald-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#940925]">
-            {{ if eq .Lang "es" }}Política de Privacidad{{ else }}Privacy Policy{{ end }}
+            {{ if eq .Lang "es" }}Política de Privacidad{{ else if eq .Lang "he" }}מדיניות פרטיות{{ else }}Privacy Policy{{ end }}
           </a>
         </li>
         <li>
           <a href="{{ if eq .Lang "es" }}/es/terms/{{ else }}/terms/{{ end }}" style="min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 0.25rem;" class="underline hover:text-[#940925] dark:hover:text-emerald-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#940925]">
-            {{ if eq .Lang "es" }}Términos{{ else }}Terms{{ end }}
+            {{ if eq .Lang "es" }}Términos{{ else if eq .Lang "he" }}תנאי שימוש{{ else }}Terms{{ end }}
           </a>
         </li>
         <li>
@@ -114,12 +115,12 @@
         </li>
         <li>
           <a href="{{ if eq .Lang "es" }}/es/ip-oer/{{ else }}/ip-oer/{{ end }}" style="min-block-size: 44px; min-inline-size: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 0.25rem;" class="underline hover:text-[#940925] dark:hover:text-emerald-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#940925]">
-            {{ if eq .Lang "es" }}IP y OER{{ else }}IP &amp; OER{{ end }}
+            {{ if eq .Lang "es" }}IP y OER{{ else if eq .Lang "he" }}קניין רוחני ו-OER{{ else }}IP &amp; OER{{ end }}
           </a>
         </li>
         <li>
-          <a href="{{ if eq .Lang "es" }}/es/accessibility/{{ else }}/accessibility/{{ end }}" style="min-block-size: 44px; min-inline-size: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 0.25rem;" class="underline hover:text-[#940925] dark:hover:text-emerald-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#940925]">
-            {{ if eq .Lang "es" }}Accesibilidad (PDF/UA-1){{ else }}Accessibility (PDF/UA-1){{ end }}
+          <a href="{{ if eq .Lang "es" }}/es/accessibility/{{ else if eq .Lang "he" }}/he/accessibility/{{ else }}/accessibility/{{ end }}" style="min-block-size: 44px; min-inline-size: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 0 0.25rem;" class="underline hover:text-[#940925] dark:hover:text-emerald-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#940925]">
+            {{ if eq .Lang "es" }}Accesibilidad (PDF/UA-1){{ else if eq .Lang "he" }}נגישות (PDF/UA-1){{ else }}Accessibility (PDF/UA-1){{ end }}
           </a>
         </li>
         <li>
@@ -134,6 +135,8 @@
       <p>
         {{ if eq .Lang "es" }}
           Investigación docente independiente y publicación OER. Las opiniones no representan políticas oficiales de Arizona Western College ni de The University of Arizona.
+        {{ else if eq .Lang "he" }}
+          מחקר עצמאי ופרסום OER פתוח. העמדות באתר אינן מייצגות מדיניות רשמית של Arizona Western College או של The University of Arizona.
         {{ else }}
           Independent faculty research and OER publishing. Views do not represent official policy of Arizona Western College or The University of Arizona.
         {{ end }}

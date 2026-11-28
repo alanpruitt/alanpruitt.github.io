@@ -65,6 +65,14 @@ defaultContentLanguageInSubdir = false
     weight = 2
     title = "Alan Pruitt — Arquitectura Curriculum-as-Code y Manifiesto OER"
 
+  [languages.he]
+    label = "HE"
+    direction = "rtl"
+    locale = "he-IL"
+    contentDir = "content/he"
+    weight = 3
+    title = "אלן פרואיט (Alan Pruitt) — ארכיטקטורת Curriculum-as-Code ובינה מלאכותית ריבונית"
+
 # Inside [languages.en] menu definition:
 [[languages.en.menu.main]]
   name = "ROI Calculator"
@@ -74,5 +82,11 @@ defaultContentLanguageInSubdir = false
 # Inside [languages.es] menu definition:
 [[languages.es.menu.main]]
   name = "Calculadora ROI"
+  url = "/roi-calculator/"
+  weight = 4
+
+# Inside [languages.he] menu definition:
+[[languages.he.menu.main]]
+  name = "מחשבון ROI"
   url = "/roi-calculator/"
   weight = 4

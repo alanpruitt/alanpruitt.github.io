@@ -4,11 +4,14 @@
 {{- $hdrId := printf "ap-site-header-%d" $hdrCount -}}
 {{- $rel := .RelPermalink -}}
 {{- $isEs := eq .Lang "es" -}}
+{{- $isHe := eq .Lang "he" -}}
 {{- $enUrl := "/" -}}
 {{- $esUrl := "/es/" -}}
+{{- $heUrl := "/he/" -}}
 {{- range .AllTranslations -}}
   {{- if eq .Lang "en" -}}{{- $enUrl = .RelPermalink -}}{{- end -}}
   {{- if eq .Lang "es" -}}{{- $esUrl = .RelPermalink -}}{{- end -}}
+  {{- if eq .Lang "he" -}}{{- $heUrl = .RelPermalink -}}{{- end -}}
 {{- end -}}
 <style>
   .ap-skip-link {
@@ -446,15 +449,15 @@
   }
 </style>
 
-<a class="ap-skip-link" href="#main-content">{{ if $isEs }}Saltar al contenido principal{{ else }}Skip to main content{{ end }}</a>
+<a class="ap-skip-link" href="#main-content">{{ if $isEs }}Saltar al contenido principal{{ else if $isHe }}דילוג לתוכן הראשי{{ else }}Skip to main content{{ end }}</a>
 
 <header id="{{ $hdrId }}" class="ap-site-header">
   <div class="ap-header-shell">
-    <!-- BRAND (Left) -->
-    <a class="ap-brand" href="{{ if $isEs }}/es/{{ else }}/{{ end }}"{{ if or (eq $rel "/") (eq $rel "/es/") }} aria-current="page"{{ end }}>
-      <span class="ap-brand-name">Alan Pruitt</span>
+    <!-- BRAND (Left / Start) -->
+    <a class="ap-brand" href="{{ if $isEs }}/es/{{ else if $isHe }}/he/{{ else }}/{{ end }}"{{ if or (eq $rel "/") (eq $rel "/es/") (eq $rel "/he/") }} aria-current="page"{{ end }}>
+      <span class="ap-brand-name" dir="ltr">Alan Pruitt</span>
       <span class="ap-brand-dot" aria-hidden="true">&bull;</span>
-      <span class="ap-brand-badge">CaC Architect</span>
+      <span class="ap-brand-badge">{{ if $isHe }}ארכיטקט CaC{{ else }}CaC Architect{{ end }}</span>
     </a>
 
     <!-- UTILITY ACTIONS: Q&A MODAL + LANGUAGE SWITCHER + COLLAPSED NAV BUTTON -->
@@ -463,20 +466,21 @@
         type="button"
         class="ap-qa-trigger"
         data-open-qa-modal
-        aria-label="{{ if $isEs }}[Q&A] Consultar Arquitectura (Comando K){{ else }}[Q&A] Ask Architecture Modal (Command K){{ end }}"
+        aria-label="{{ if $isEs }}[Q&A] Consultar Arquitectura (Comando K){{ else if $isHe }}[Q&A] חיפוש בארכיטקטורה (Command K){{ else }}[Q&A] Ask Architecture Modal (Command K){{ end }}"
       >
-        <span>[Q&amp;A]</span>
-        <span class="ap-qa-trigger-label">{{ if $isEs }}Consultar / ⌘K{{ else }}Ask / ⌘K{{ end }}</span>
+        <span dir="ltr">[Q&amp;A]</span>
+        <span class="ap-qa-trigger-label">{{ if $isEs }}Consultar / ⌘K{{ else if $isHe }}חיפוש / ⌘K{{ else }}Ask / ⌘K{{ end }}</span>
       </button>
 
-      <nav class="ap-lang-nav" aria-label="{{ if $isEs }}Selector de Idioma{{ else }}Language Switcher{{ end }}">
-        <a href="{{ $enUrl }}" class="ap-lang-link{{ if not $isEs }} is-active{{ end }}" lang="en"{{ if not $isEs }} aria-current="true"{{ end }} aria-label="English (EN)">EN</a>
-        <a href="{{ $esUrl }}" class="ap-lang-link{{ if $isEs }} is-active{{ end }}" lang="es"{{ if $isEs }} aria-current="true"{{ end }} aria-label="Español (ES)">ES</a>
+      <nav class="ap-lang-nav" dir="ltr" aria-label="{{ if $isEs }}Selector de Idioma (Language Switcher){{ else if $isHe }}בורר שפה (Language Switcher){{ else }}Language Switcher{{ end }}">
+        <a href="{{ $enUrl }}" class="ap-lang-link{{ if and (not $isEs) (not $isHe) }} is-active{{ end }}" lang="en" hreflang="en-US"{{ if and (not $isEs) (not $isHe) }} aria-current="page"{{ end }} aria-label="English (EN)" style="flex-shrink: 0;">EN</a>
+        <a href="{{ $esUrl }}" class="ap-lang-link{{ if $isEs }} is-active{{ end }}" lang="es" hreflang="es-MX"{{ if $isEs }} aria-current="page"{{ end }} aria-label="Español (ES)" style="flex-shrink: 0;">ES</a>
+        <a href="{{ $heUrl }}" class="ap-lang-link{{ if $isHe }} is-active{{ end }}" lang="he" hreflang="he-IL"{{ if $isHe }} aria-current="page"{{ end }} aria-label="עברית (HE)" style="flex-shrink: 0;">HE</a>
       </nav>
     </div>
 
     <!-- SINGLE SEMANTIC PRIMARY NAVIGATION TREE (Inline Pill Bar When Wide, Native Popover When Narrow) -->
-    <nav class="ap-site-nav" aria-label="{{ if $isEs }}Navegación Principal{{ else }}Primary Navigation{{ end }}">
+    <nav class="ap-site-nav" aria-label="{{ if $isEs }}Navegación Principal (Primary Navigation){{ else if $isHe }}ניווט ראשי (Primary Navigation){{ else }}Primary Navigation{{ end }}">
       <button
         class="ap-menu-button"
         type="button"
@@ -487,7 +491,7 @@
         <svg style="inline-size: 1rem; block-size: 1rem; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 7h16M4 12h16M4 17h16"></path>
         </svg>
-        <span>{{ if $isEs }}Menú{{ else }}Menu{{ end }}</span>
+        <span>{{ if $isEs }}Menú{{ else if $isHe }}תפריט{{ else }}Menu{{ end }}</span>
       </button>
 
       <ul id="{{ $menuId }}" class="ap-site-menu" popover="auto">
@@ -497,8 +501,8 @@
             href="{{ if $isEs }}/es/curriculum-as-code/{{ else }}/curriculum-as-code/{{ end }}"
             {{- if or (hasPrefix $rel "/curriculum-as-code") (hasPrefix $rel "/es/curriculum-as-code") }} aria-current="page"{{ end -}}
           >
-            <span>{{ if $isEs }}Origen CaC{{ else }}CaC Origin{{ end }}</span>
-            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">&rarr;</span>
+            <span>{{ if $isEs }}Origen CaC{{ else if $isHe }}מקור CaC{{ else }}CaC Origin{{ end }}</span>
+            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">{{ if $isHe }}&larr;{{ else }}&rarr;{{ end }}</span>
           </a>
         </li>
         <li>
@@ -507,8 +511,8 @@
             href="{{ if $isEs }}/es/workshops/{{ else }}/workshops/{{ end }}"
             {{- if or (hasPrefix $rel "/workshops") (hasPrefix $rel "/es/workshops") }} aria-current="page"{{ end -}}
           >
-            <span>{{ if $isEs }}Talleres{{ else }}Workshops{{ end }}</span>
-            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">&rarr;</span>
+            <span>{{ if $isEs }}Talleres{{ else if $isHe }}סדנאות{{ else }}Workshops{{ end }}</span>
+            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">{{ if $isHe }}&larr;{{ else }}&rarr;{{ end }}</span>
           </a>
         </li>
         <li>
@@ -517,8 +521,8 @@
             href="{{ if $isEs }}/es/roi-calculator/{{ else }}/roi-calculator/{{ end }}"
             {{- if or (hasPrefix $rel "/roi-calculator") (hasPrefix $rel "/es/roi-calculator") }} aria-current="page"{{ end -}}
           >
-            <span>{{ if $isEs }}Calculadora ROI{{ else }}ROI Calculator{{ end }}</span>
-            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">&rarr;</span>
+            <span>{{ if $isEs }}Calculadora ROI{{ else if $isHe }}מחשבון ROI{{ else }}ROI Calculator{{ end }}</span>
+            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">{{ if $isHe }}&larr;{{ else }}&rarr;{{ end }}</span>
           </a>
         </li>
         <li>
@@ -527,8 +531,8 @@
             href="{{ if $isEs }}/es/essays/{{ else }}/essays/{{ end }}"
             {{- if or (hasPrefix $rel "/essays") (hasPrefix $rel "/es/essays") }} aria-current="page"{{ end -}}
           >
-            <span>{{ if $isEs }}Ensayos{{ else }}Essays{{ end }}</span>
-            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">&rarr;</span>
+            <span>{{ if $isEs }}Ensayos{{ else if $isHe }}מאמרים{{ else }}Essays{{ end }}</span>
+            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">{{ if $isHe }}&larr;{{ else }}&rarr;{{ end }}</span>
           </a>
         </li>
         <li>
@@ -537,8 +541,8 @@
             href="/research-log/"
             {{- if hasPrefix $rel "/research-log" }} aria-current="page"{{ end -}}
           >
-            <span>{{ if $isEs }}Bitácora CaC{{ else }}Research Log{{ end }}</span>
-            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">&rarr;</span>
+            <span>{{ if $isEs }}Bitácora CaC{{ else if $isHe }}יומן מחקר{{ else }}Research Log{{ end }}</span>
+            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">{{ if $isHe }}&larr;{{ else }}&rarr;{{ end }}</span>
           </a>
         </li>
         <li class="ap-cluster-split">
@@ -547,8 +551,8 @@
             href="/edge-inat/"
             {{- if hasPrefix $rel "/edge-inat" }} aria-current="page"{{ end -}}
           >
-            <span>Edge-iNat</span>
-            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">&rarr;</span>
+            <span dir="ltr">Edge-iNat</span>
+            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">{{ if $isHe }}&larr;{{ else }}&rarr;{{ end }}</span>
           </a>
         </li>
         <li>
@@ -558,7 +562,7 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            <span>{{ if $isEs }}Radar GovCon{{ else }}GovCon Radar{{ end }}</span>
+            <span>{{ if $isEs }}Radar GovCon{{ else if $isHe }}רדאר GovCon{{ else }}GovCon Radar{{ end }}</span>
             <span class="ap-nav-arrow" aria-hidden="true">&#8599;</span>
           </a>
         </li>
@@ -568,8 +572,8 @@
             href="/contact.html"
             {{- if eq $rel "/contact.html" }} aria-current="page"{{ end -}}
           >
-            <span>{{ if $isEs }}Contacto{{ else }}Contact{{ end }}</span>
-            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">&rarr;</span>
+            <span>{{ if $isEs }}Contacto{{ else if $isHe }}צור קשר{{ else }}Contact{{ end }}</span>
+            <span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden="true">{{ if $isHe }}&larr;{{ else }}&rarr;{{ end }}</span>
           </a>
         </li>
       </ul>

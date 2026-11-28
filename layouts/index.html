@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="{{ .Lang | default "en" }}" class="h-full scroll-smooth">
+<html lang="{{ .Lang | default "en" }}" dir="{{ if eq .Lang "he" }}rtl{{ else }}ltr{{ end }}" class="h-full scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="CzTdgB5WJ_UjWFg7HpV9VOOACNmsgHQP1mFMI2b_tls" />
-    <title>Alan Pruitt (Coach Alan) | Super Intelligence (SI) &amp; Sovereign AI Strategist — Webcognita Founder</title>
-    <meta name="description" content="Alan Pruitt (Coach Alan) — Super Intelligence (SI) &amp; Sovereign AI Strategist (EO 14434 / 15 U.S.C. 9401(3)), Curriculum Architect &amp; Founder of Webcognita LLC (VOSB • UEI: EZ34U9KNJA17 • MBO Partners Marketplace).">
-    <meta name="keywords" content="Alan Pruitt, Coach Alan, Super Intelligence, Super Intelligence SI, Executive Order 14434, 91 FR 63129, 15 U.S.C. 9401(3) Artificial Intelligence, Sovereign AI Strategist, Curriculum Architect, Sovereign Hybrid RAG, Local Hybrid RAG, Retrieval-Augmented Generation, SQLite FTS5 BM25 Vector RRF, NIST AES-256-GCM Vault, hybrid-rag.dev, Webcognita LLC, SAM.gov UEI EZ34U9KNJA17, CAGE 4ZCN6, EIN 81-0809739, PSC U008 U012 DA01 DJ01 R425 AN12, Veteran-Owned Small Business VOSB, MBO Partners Marketplace, Beeline Extended Workforce, Corp to Corp Federal Consultant, Thunderbird School of Global Management, Team Red White and Blue Eagle Leader Fellowship, ELF, Executive Certificate Non-Profit Public Organizational Management, 2025 US SBA Arizona Veteran Small Business Champion of the Year, 2023 US Department of Commerce MBDA Champion of Minority Business Development Advocate of the Year, 2021 NADO Aliceann Wohlbruck Impact Award National Association of Development Organizations AI Co-Pilot CEDS Manual GitHub, Quechan Indian Tribe Economic Development Specialist, Navy Commendation Medal Combatant Command Information and Physical Security Management, USMC and US Army Counterintelligence Veteran, Top Secret SCI Special Intelligence TK Clearance TSCM Technical Surveillance Countermeasures OPSEC Corporate Clearability, Western Arizona Economic Development District WAEDD, Sonoma College Emergency Management Higher Education Leadership 2004-2006, California Licensed Private Investigator Lic No 17984 Qualified Manager Alan Pruitt PI 2001-2004, AWC SBDC Business Counselor, SBDC Center of Excellence Award, Federal WIOA Adult Education Contextualized Curriculum Compliance, AWC Reskilling and Technology Center, NSF TechAccess AI-Ready America, Curriculum-as-Code, Compliance-as-Code, DOM GraphRAG, W3C PROV-O, S-A-R Standard, US DOL TEN 07-25 AI Literacy Framework, Department of Labor ETA Advisory TEN 07-25, Community College AI Literacy, The Clinical Framing Protocol, Pattern Rule Solve, ADA Title II Accessibility, Section 508 Compliance, WCAG 2.2 AA 9:1 Contrast, WCAG 3.0 Cognitive Accessibility, Air-Gapped Edge SI AI, Apple Silicon M1 M2 Ollama, Google Gemma 4, Google Gemini Certified Faculty, USMC Veteran, Arizona Western College, The University of Arizona DCC, Canvas LMS GraphQL API, $0 ZTC Open Educational Resources OER, Yuma Arizona">
+    <title>{{ if eq .Lang "he" }}אלן פרואיט (Coach Alan) | אסטרטג בינה מלאכותית ריבונית ו-Curriculum-as-Code — מייסד Webcognita{{ else }}Alan Pruitt (Coach Alan) | Super Intelligence (SI) &amp; Sovereign AI Strategist — Webcognita Founder{{ end }}</title>
+    <meta name="description" content="{{ if eq .Lang "he" }}אלן פרואיט (Coach Alan) — אסטרטג Super Intelligence (SI) ובינה מלאכותית ריבונית, ארכיטקט Curriculum-as-Code ומייסד Webcognita LLC (VOSB • UEI: EZ34U9KNJA17).{{ else }}Alan Pruitt (Coach Alan) — Super Intelligence (SI) &amp; Sovereign AI Strategist (EO 14434 / 15 U.S.C. 9401(3)), Curriculum Architect &amp; Founder of Webcognita LLC (VOSB • UEI: EZ34U9KNJA17 • MBO Partners Marketplace).{{ end }}">
+    <meta name="keywords" content="Alan Pruitt, Coach Alan, Super Intelligence, Super Intelligence SI, Executive Order 14434, 91 FR 63129, 15 U.S.C. 9401(3) Artificial Intelligence, Sovereign AI Strategist, Curriculum Architect, Sovereign Hybrid RAG, Local Hybrid RAG, Retrieval-Augmented Generation, SQLite FTS5 BM25 Vector RRF, NIST AES-256-GCM Vault, hybrid-rag.dev, Webcognita LLC, SAM.gov UEI EZ34U9KNJA17, CAGE 4ZCN6, EIN 81-0809739, PSC U008 U012 DA01 DJ01 R425 AN12, Veteran-Owned Small Business VOSB, MBO Partners Marketplace, Beeline Extended Workforce, Corp to Corp Federal Consultant, Thunderbird School of Global Management, Team Red White and Blue Eagle Leader Fellowship, ELF, Executive Certificate Non-Profit Public Organizational Management, 2025 US SBA Arizona Veteran Small Business Champion of the Year, 2023 US Department of Commerce MBDA Champion of Minority Business Development Advocate of the Year, 2021 NADO Aliceann Wohlbruck Impact Award National Association of Development Organizations AI Co-Pilot CEDS Manual GitHub, Quechan Indian Tribe Economic Development Specialist, Navy Commendation Medal Combatant Command Information and Physical Security Management, USMC and US Army Counterintelligence Veteran, Top Secret SCI Special Intelligence TK Clearance TSCM Technical Surveillance Countermeasures OPSEC Corporate Clearability, Western Arizona Economic Development District WAEDD, Sonoma College Emergency Management Higher Education Leadership 2004-2006, California Licensed Private Investigator Lic No 17984 Qualified Manager Alan Pruitt PI 2001-2004, AWC SBDC Business Counselor, SBDC Center of Excellence Award, Federal WIOA Adult Education Contextualized Curriculum Compliance, AWC Reskilling and Technology Center, NSF TechAccess AI-Ready America, Curriculum-as-Code, Compliance-as-Code, DOM GraphRAG, W3C PROV-O, S-A-R Standard, US DOL TEN 07-25 AI Literacy Framework, Department of Labor ETA Advisory TEN 07-25, Community College AI Literacy, The Clinical Framing Protocol, Pattern Rule Solve, ADA Title II Accessibility, Section 508 Compliance, WCAG 2.2 AA 9:1 Contrast, WCAG 3.0 Cognitive Accessibility, Air-Gapped Edge SI AI, Apple Silicon M1 M2 Ollama, Google Gemma 4, Google Gemini Certified Faculty, USMC Veteran, Arizona Western College, The University of Arizona DCC, Canvas LMS GraphQL API, $0 ZTC Open Educational Resources OER, Yuma Arizona, GenML 2026">
     <meta name="author" content="Alan Pruitt">
     <link rel="canonical" href="{{ .Permalink }}">
     <link rel="alternate" hreflang="en-US" href="https://alanpruitt.com/">
     <link rel="alternate" hreflang="es-MX" href="https://alanpruitt.com/es/">
+    <link rel="alternate" hreflang="he-IL" href="https://alanpruitt.com/he/">
     <link rel="alternate" hreflang="x-default" href="https://alanpruitt.com/">
     <link rel="me" href="https://orcid.org/0009-0002-5038-7111">
     <link rel="me" href="https://zenodo.org/communities/curriculum-as-code">
@@ -472,6 +473,23 @@
             background-color: #FFFFFF;
             color: #0B192C;
         }
+        /* Logical RTL Overrides for Hebrew (he-IL) */
+        html[dir="rtl"] .ap-stage-panel {
+            border-left: 1.5px solid #D4D4D8;
+            border-inline-start: 6px solid #0B192C;
+        }
+        html[dir="rtl"] .ap-kpi-box,
+        html[dir="rtl"] .text-left {
+            text-align: start;
+        }
+        html[dir="rtl"] :where(code, .font-mono) {
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+        html[dir="rtl"] ul.pl-4 {
+            padding-left: 0;
+            padding-inline-start: 1rem;
+        }
     </style>
     {{ partial "print-styles.html" . }}
 </head>
@@ -495,14 +513,16 @@
             <section class="ap-stage-panel" aria-labelledby="stage-01-mandate">
                 <div class="mb-6">
                     <span class="ap-stage-eyebrow">
-                        {{ if eq .Lang "es" }}01 &bull; El Mandato Institucional{{ else }}01 &bull; The Institutional Mandate{{ end }}
+                        {{ if eq .Lang "es" }}01 &bull; El Mandato Institucional{{ else if eq .Lang "he" }}01 &bull; המנדט המוסדי והרגולטורי{{ else }}01 &bull; The Institutional Mandate{{ end }}
                     </span>
                     <h2 id="stage-01-mandate" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-navy-900 mb-2">
-                        {{ if eq .Lang "es" }}Convergencia Regulatoria, Alfabetización Laboral en IA y Soberanía Presupuestaria{{ else }}Solving Higher Education&rsquo;s Compliance, Workforce AI, and Cost Cliff{{ end }}
+                        {{ if eq .Lang "es" }}Convergencia Regulatoria, Alfabetización Laboral en IA y Soberanía Presupuestaria{{ else if eq .Lang "he" }}פתרון משבר הרגולציה, אוריינות ה-AI והעלויות בהשכלה הגבוהה ובמגזר הציבורי{{ else }}Solving Higher Education&rsquo;s Compliance, Workforce AI, and Cost Cliff{{ end }}
                     </h2>
                     <p class="text-sm sm:text-base text-navy-800 leading-relaxed max-w-4xl mb-0">
                         {{ if eq .Lang "es" }}
                             Las universidades, colegios comunitarios y agencias públicas enfrentan tres presiones simultáneas que la edición manual en el LMS y las licencias editoriales cerradas no pueden resolver a escala.
+                        {{ else if eq .Lang "he" }}
+                            אוניברסיטאות, מכללות וארגונים ציבוריים מתמודדים עם שלושה לחצים מתלכדים שעריכה ידנית במערכות LMS ונעילת ספקי תוכן מסחריים אינן יכולות לפתור בקנה מידה מוסדי.
                         {{ else }}
                             Colleges, universities, and workforce agencies face three converging pressures that manual WYSIWYG course remediation and proprietary vendor lock-in cannot survive at institutional scale.
                         {{ end }}
@@ -518,11 +538,13 @@
                                 <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">WCAG 2.2 AA (9:1)</span>
                             </div>
                             <h3 class="text-base font-bold text-navy-900 mb-2">
-                                {{ if eq .Lang "es" }}Mandato Legal ADA Título II{{ else }}Statutory ADA Title II Deadlines{{ end }}
+                                {{ if eq .Lang "es" }}Mandato Legal ADA Título II{{ else if eq .Lang "he" }}אכיפת תקני נגישות מחמירים (ADA Title II / PDF/UA-1){{ else }}Statutory ADA Title II Deadlines{{ end }}
                             </h3>
                             <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                 {{ if eq .Lang "es" }}
                                     Los plazos federales de derechos civiles convierten la remediación manual posterior a la publicación en cientos de cursos LMS en un pasivo financiero y legal insostenible.
+                                {{ else if eq .Lang "he" }}
+                                    לוחות הזמנים הפדרליים והבינלאומיים הופכים תיקון ידני בדיעבד של מאות קורסים וקובצי PDF לחשיפה משפטית ותקציבית בלתי-אפשרית ללא אוטומציה בקוד.
                                 {{ else }}
                                     Federal civil-rights enforcement turns post-publish manual remediation across hundreds of LMS course shells into an unsustainable legal and labor liability.
                                 {{ end }}
@@ -530,7 +552,7 @@
                         </div>
                         <div>
                             <a href="{{ if eq .Lang "es" }}/es/essays/04-ada-title-ii-accessibility/{{ else }}/essays/04-ada-title-ii-accessibility/{{ end }}" class="ap-action-link">
-                                {{ if eq .Lang "es" }}Leer Ensayo 04 (ADA Título II) &rarr;{{ else }}Read Essay 04 (ADA Title II) &rarr;{{ end }}
+                                {{ if eq .Lang "es" }}Leer Ensayo 04 (ADA Título II) &rarr;{{ else if eq .Lang "he" }}קריאת מאמר 04 (ADA Title II) &larr;{{ else }}Read Essay 04 (ADA Title II) &rarr;{{ end }}
                             </a>
                         </div>
                     </div>
@@ -542,11 +564,13 @@
                                 <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">FERPA Zero-PII</span>
                             </div>
                             <h3 class="text-base font-bold text-navy-900 mb-2">
-                                {{ if eq .Lang "es" }}Alfabetización Laboral en IA e Integridad{{ else }}Workforce AI Literacy &amp; Integrity{{ end }}
+                                {{ if eq .Lang "es" }}Alfabetización Laboral en IA e Integridad{{ else if eq .Lang "he" }}אוריינות AI בשוק העבודה וטוהר ההערכה{{ else }}Workforce AI Literacy &amp; Integrity{{ end }}
                             </h3>
                             <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                 {{ if eq .Lang "es" }}
                                     Las advertencias genéricas en sílabos fallan tanto en preparación laboral como en integridad académica; las instituciones requieren formar formuladores de problemas humanos.
+                                {{ else if eq .Lang "he" }}
+                                    איסורים גורפים בסילבוס נכשלים הן בהכשרה מקצועית והן בשמירה על יושרה אקדמית; נדרש להכשיר מנסחי בעיות אנושיים תוך שמירה מלאה על פרטיות הנתונים.
                                 {{ else }}
                                     Generic syllabus chatbot bans fail both workforce readiness and assessment integrity; institutions must train human Problem Framers while keeping student data off public clouds.
                                 {{ end }}
@@ -554,7 +578,7 @@
                         </div>
                         <div>
                             <a href="/essays/essay-40-federal-workforce-ai-literacy/" class="ap-action-link">
-                                {{ if eq .Lang "es" }}Leer Ensayo 40 (DOL TEN 07-25) &rarr;{{ else }}Read Essay 40 (DOL TEN 07-25) &rarr;{{ end }}
+                                {{ if eq .Lang "es" }}Leer Ensayo 40 (DOL TEN 07-25) &rarr;{{ else if eq .Lang "he" }}קריאת מאמר 40 (DOL TEN 07-25) &larr;{{ else }}Read Essay 40 (DOL TEN 07-25) &rarr;{{ end }}
                             </a>
                         </div>
                     </div>
@@ -566,11 +590,13 @@
                                 <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">Git SSoT</span>
                             </div>
                             <h3 class="text-base font-bold text-navy-900 mb-2">
-                                {{ if eq .Lang "es" }}Dependencia Editorial y Deriva LMS{{ else }}Publisher Lock-In &amp; LMS Drift{{ end }}
+                                {{ if eq .Lang "es" }}Dependencia Editorial y Deriva LMS{{ else if eq .Lang "he" }}נעילת מו"לים וסחף תצורה ב-LMS{{ else }}Publisher Lock-In &amp; LMS Drift{{ end }}
                             </h3>
                             <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                 {{ if eq .Lang "es" }}
                                     Alquilar plataformas cerradas drena el presupuesto estudiantil (HSI / primera generación) y atrapa la propiedad intelectual institucional en editores frágiles.
+                                {{ else if eq .Lang "he" }}
+                                    שכירת פלטפורמות סגורות שוחקת את תקציבי הסטודנטים וכולאת את הקניין הרוחני המוסדי בתוך עורכי טקסט שבירים ומבודדים.
                                 {{ else }}
                                     Renting commercial courseware drains student budgets across HSI and first-generation cohorts while trapping institutional curriculum inside brittle LMS silos.
                                 {{ end }}
@@ -578,7 +604,7 @@
                         </div>
                         <div>
                             <a href="{{ if eq .Lang "es" }}/es/essays/essay-33/{{ else }}/essays/essay-33/{{ end }}" class="ap-action-link">
-                                {{ if eq .Lang "es" }}Leer Ensayo 33 (Soberanía OER) &rarr;{{ else }}Read Essay 33 (Stop Renting) &rarr;{{ end }}
+                                {{ if eq .Lang "es" }}Leer Ensayo 33 (Soberanía OER) &rarr;{{ else if eq .Lang "he" }}קריאת מאמר 33 (עצמאות תוכן) &larr;{{ else }}Read Essay 33 (Stop Renting) &rarr;{{ end }}
                             </a>
                         </div>
                     </div>
@@ -588,28 +614,28 @@
                 <div class="rounded-xl border border-creme-200 bg-creme-50 p-5">
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                         <h3 class="text-base font-bold text-navy-900 m-0">
-                            {{ if eq .Lang "es" }}Impacto Cuantificado en Flota de 200 Cursos (Remediación Manual vs. Tubería CaC){{ else }}Quantified 200-Course Fleet Benchmark (Manual LMS Rework vs. CaC Pipeline){{ end }}
+                            {{ if eq .Lang "es" }}Impacto Cuantificado en Flota de 200 Cursos (Remediación Manual vs. Tubería CaC){{ else if eq .Lang "he" }}מדד השוואתי כמותי לצי של 200 קורסים (עבודה ידנית מול צינור CaC אוטומטי){{ else }}Quantified 200-Course Fleet Benchmark (Manual LMS Rework vs. CaC Pipeline){{ end }}
                         </h3>
                         <a href="{{ if eq .Lang "es" }}/es/roi-calculator/{{ else }}/roi-calculator/{{ end }}" class="ap-action-link">
-                            {{ if eq .Lang "es" }}Modelar su Flota en Calculadora ROI &rarr;{{ else }}Model Your Fleet in ROI Calculator &rarr;{{ end }}
+                            {{ if eq .Lang "es" }}Modelar su Flota en Calculadora ROI &rarr;{{ else if eq .Lang "he" }}חישוב החזר השקעה במחשבון ROI &larr;{{ else }}Model Your Fleet in ROI Calculator &rarr;{{ end }}
                         </a>
                     </div>
 
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
                         <div class="ap-kpi-box">
-                            <div class="text-2xl font-extrabold text-navy-900">$63,900</div>
-                            <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mt-0.5">{{ if eq .Lang "es" }}Presupuesto Neto Recuperado{{ else }}Net Budget Recaptured{{ end }}</div>
-                            <div class="text-xs text-navy-800 mt-0.5">$67,500 manual vs. $3,600 CaC CI/CD</div>
+                            <div class="text-2xl font-extrabold text-navy-900" dir="ltr">$63,900</div>
+                            <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mt-0.5">{{ if eq .Lang "es" }}Presupuesto Neto Recuperado{{ else if eq .Lang "he" }}חיסכון תקציבי נטו{{ else }}Net Budget Recaptured{{ end }}</div>
+                            <div class="text-xs text-navy-800 mt-0.5" dir="ltr">$67,500 manual vs. $3,600 CaC CI/CD</div>
                         </div>
                         <div class="ap-kpi-box">
-                            <div class="text-2xl font-extrabold text-navy-900">18.8x</div>
-                            <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mt-0.5">{{ if eq .Lang "es" }}Multiplicador de Eficiencia{{ else }}Efficiency Multiplier{{ end }}</div>
-                            <div class="text-xs text-navy-800 mt-0.5">{{ if eq .Lang "es" }}200 cursos / 6,000 unidades auditadas{{ else }}200 shells / 6,000 instructional units{{ end }}</div>
+                            <div class="text-2xl font-extrabold text-navy-900" dir="ltr">18.8x</div>
+                            <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mt-0.5">{{ if eq .Lang "es" }}Multiplicador de Eficiencia{{ else if eq .Lang "he" }}מכפיל יעילות הנדסי{{ else }}Efficiency Multiplier{{ end }}</div>
+                            <div class="text-xs text-navy-800 mt-0.5">{{ if eq .Lang "es" }}200 cursos / 6,000 unidades auditadas{{ else if eq .Lang "he" }}200 קורסים / 6,000 יחידות מבוקרות{{ else }}200 shells / 6,000 instructional units{{ end }}</div>
                         </div>
                         <div class="ap-kpi-box">
-                            <div class="text-2xl font-extrabold text-navy-900">1,420 hrs</div>
-                            <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mt-0.5">{{ if eq .Lang "es" }}Horas Docentes Recuperadas{{ else }}Faculty Hours Reclaimed{{ end }}</div>
-                            <div class="text-xs text-navy-800 mt-0.5">1,500h manual &rarr; 80h Compliance-as-Code</div>
+                            <div class="text-2xl font-extrabold text-navy-900" dir="ltr">1,420 hrs</div>
+                            <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mt-0.5">{{ if eq .Lang "es" }}Horas Docentes Recuperadas{{ else if eq .Lang "he" }}שעות סגל שנחסכו{{ else }}Faculty Hours Reclaimed{{ end }}</div>
+                            <div class="text-xs text-navy-800 mt-0.5" dir="ltr">1,500h manual &rarr; 80h Compliance-as-Code</div>
                         </div>
                     </div>
 
@@ -617,11 +643,13 @@
                     <div class="rounded-xl p-4 flex flex-wrap items-center justify-between gap-4" style="background-color: #0B192C; color: #FAFBF7;">
                         <div style="max-width: 44rem;">
                             <div class="font-mono text-xs font-bold uppercase tracking-wider" style="background-color: #0B192C; color: #E6E6DC;">
-                                {{ if eq .Lang "es" }}Práctica Comercial y Contratación Pública &bull; Webcognita LLC{{ else }}Commercial &amp; Federal Practice &bull; Webcognita LLC{{ end }}
+                                {{ if eq .Lang "es" }}Práctica Comercial y Contratación Pública &bull; Webcognita LLC{{ else if eq .Lang "he" }}פרקטיקה מסחרית ומו"פ בינלאומי &bull; Webcognita LLC{{ else }}Commercial &amp; Federal Practice &bull; Webcognita LLC{{ end }}
                             </div>
                             <p class="text-xs mt-1 mb-0 leading-relaxed" style="background-color: #0B192C; color: #FAFBF7;">
                                 {{ if eq .Lang "es" }}
                                     Socio habilitador no competidor para 50 estados (VOSB &bull; <code>SAM.gov UEI: EZ34U9KNJA17</code> &bull; <code>CAGE: 4ZCN6</code> &bull; <code>NAICS: 541511, 611710</code>).
+                                {{ else if eq .Lang "he" }}
+                                    חברת הנדסה אמריקאית בבעלות יוצא צבא (VOSB &bull; <code>SAM.gov UEI: EZ34U9KNJA17</code> &bull; <code>CAGE: 4ZCN6</code>) המציעה פתרונות COTS וקוד פתוח למוסדות אקדמיים ולארגונים גלובליים.
                                 {{ else }}
                                     Non-competing 50-state enabling partner for colleges, universities, and workforce consortia (VOSB &bull; <code>SAM.gov UEI: EZ34U9KNJA17</code> &bull; <code>CAGE: 4ZCN6</code> &bull; <code>NAICS: 541511, 611710</code>).
                                 {{ end }}
@@ -629,10 +657,10 @@
                         </div>
                         <div class="flex flex-wrap items-center gap-2.5">
                             <a href="https://www.webcognita.com/" target="_blank" rel="noopener noreferrer" class="ap-action-link-light-on-dark">
-                                {{ if eq .Lang "es" }}Visitar webcognita.com &rarr;{{ else }}Visit webcognita.com &rarr;{{ end }}
+                                {{ if eq .Lang "es" }}Visitar webcognita.com &rarr;{{ else if eq .Lang "he" }}מעבר ל-webcognita.com &larr;{{ else }}Visit webcognita.com &rarr;{{ end }}
                             </a>
                             <a href="https://www.webcognita.com/capabilities-statement.html" target="_blank" rel="noopener noreferrer" class="ap-action-link-light-on-dark">
-                                {{ if eq .Lang "es" }}Declaración de Capacidades &rarr;{{ else }}Capabilities Statement &rarr;{{ end }}
+                                {{ if eq .Lang "es" }}Declaración de Capacidades &rarr;{{ else if eq .Lang "he" }}הצהרת יכולות (1 עמ') &larr;{{ else }}Capabilities Statement &rarr;{{ end }}
                             </a>
                         </div>
                     </div>
@@ -646,21 +674,23 @@
                 <div class="flex flex-wrap items-start justify-between gap-4 mb-6">
                     <div class="max-w-3xl">
                         <span class="ap-stage-eyebrow">
-                            {{ if eq .Lang "es" }}02 &bull; El Sistema Determinista{{ else }}02 &bull; The Deterministic System{{ end }}
+                            {{ if eq .Lang "es" }}02 &bull; El Sistema Determinista{{ else if eq .Lang "he" }}02 &bull; המערכת הדטרמיניסטית{{ else }}02 &bull; The Deterministic System{{ end }}
                         </span>
                         <h2 id="stage-02-system" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-navy-900 mb-2">
-                            {{ if eq .Lang "es" }}Currículo como Código (S-A-R v2.2), Encuadre Clínico e IA Local Soberana{{ else }}Curriculum-as-Code (S-A-R v2.2), Clinical Problem Framing &amp; Edge AI{{ end }}
+                            {{ if eq .Lang "es" }}Currículo como Código (S-A-R v2.2), Encuadre Clínico e IA Local Soberana{{ else if eq .Lang "he" }}Curriculum-as-Code (S-A-R v2.2), מסגור בעיות קליני ו-Edge AI ריבוני{{ else }}Curriculum-as-Code (S-A-R v2.2), Clinical Problem Framing &amp; Edge AI{{ end }}
                         </h2>
                         <p class="text-sm sm:text-base text-navy-800 leading-relaxed mb-0">
                             {{ if eq .Lang "es" }}
                                 Tratamos el currículo como software determinista versionado en Git: combinando pedagogía centrada en el juicio humano, compuertas automáticas de accesibilidad 9:1 y despliegue vía API sin dependencia de la nube.
+                            {{ else if eq .Lang "he" }}
+                                התייחסות לארכיטקטורת הוראה ותאימות כאל תוכנה מנוהלת-גרסאות ב-Git תחת תקן <strong>S-A-R (Scalable / Auditable / Repeatable)</strong> — שילוב חשיבה אנושית ביקורתית, שערי נגישות אוטומטיים והרצת מודלים מקומית ללא תלות בענן.
                             {{ else }}
                                 Treating instructional architecture as Git-versioned software governed by the <strong>S-A-R Standard (Scalable / Auditable / Repeatable)</strong>—uniting human-first clinical reasoning, pre-commit accessibility gates, and air-gapped local inference.
                             {{ end }}
                         </p>
                     </div>
                     <button type="button" onclick="document.getElementById('cac-infographic-modal').showModal()" class="ap-action-link">
-                        <span>{{ if eq .Lang "es" }}Ver Póster de Arquitectura (1080&times;1920){{ else }}View Architecture Poster (1080&times;1920){{ end }}</span>
+                        <span>{{ if eq .Lang "es" }}Ver Póster de Arquitectura (1080&times;1920){{ else if eq .Lang "he" }}צפייה בפוסטר הארכיטקטורה (1080&times;1920){{ else }}View Architecture Poster (1080&times;1920){{ end }}</span>
                     </button>
                 </div>
 
@@ -673,11 +703,13 @@
                                 <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">10-7-0 Scale</span>
                             </div>
                             <h3 class="text-base font-bold text-navy-900 mb-2">
-                                {{ if eq .Lang "es" }}Protocolo de Encuadre Clínico (Patrón / Regla / Solución){{ else }}The Clinical Framing Protocol (Pattern / Rule / Solve){{ end }}
+                                {{ if eq .Lang "es" }}Protocolo de Encuadre Clínico (Patrón / Regla / Solución){{ else if eq .Lang "he" }}פרוטוקול המסגור הקליני (Pattern / Rule / Solve){{ else }}The Clinical Framing Protocol (Pattern / Rule / Solve){{ end }}
                             </h3>
                             <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                 {{ if eq .Lang "es" }}
                                     El estudiante actúa como <strong>Arquitecto</strong> y la IA como <strong>Calculadora Clínica</strong> bajo el estándar de 4 partes: prompt <code>P-T-C-F</code> con delimitadores <code>###</code>, auditoría SSoT de 150 palabras (<em>PAGA 2018</em>, <em>DGA 2025&ndash;2030</em>, <em>ACSM 12.&ordf; ed.</em>) y defensa activa en voz propia.
+                                {{ else if eq .Lang "he" }}
+                                    הכשרת הסטודנט כ<strong>ארכיטקט ומנסח בעיות</strong> והשימוש ב-AI כ<strong>מחשבון אנליטי</strong> באמצעות תקן הגשה בן 4 שלבים: פרומפט <code>P-T-C-F</code> בתוך תוחמי <code>###</code>, ביקורת של 150 מילים מול מקור אמת מדעי (SSoT), והגנה אנושית פעילה.
                                 {{ else }}
                                     Trains students as <strong>Architects / Problem Framers</strong> and AI as the <strong>Clinical Calculator</strong> through a Four-Part Submission Standard: <code>P-T-C-F</code> prompt in <code>###</code> delimiters, 150-word federal SSoT audit (<em>PAGA 2018</em>, <em>DGA 2025&ndash;2030</em>, <em>ACSM 12th Ed.</em>), and 150-word human Active Verification.
                                 {{ end }}
@@ -685,7 +717,7 @@
                         </div>
                         <div>
                             <a href="{{ if eq .Lang "es" }}/es/essays/essay-12/{{ else }}/essays/essay-12/{{ end }}" class="ap-action-link">
-                                {{ if eq .Lang "es" }}Leer Ensayo 12 (Patrón / Regla / Solución) &rarr;{{ else }}Read Essay 12 (Pattern / Rule / Solve) &rarr;{{ end }}
+                                {{ if eq .Lang "es" }}Leer Ensayo 12 (Patrón / Regla / Solución) &rarr;{{ else if eq .Lang "he" }}קריאת מאמר 12 (Pattern / Rule / Solve) &larr;{{ else }}Read Essay 12 (Pattern / Rule / Solve) &rarr;{{ end }}
                             </a>
                         </div>
                     </div>
@@ -697,11 +729,13 @@
                                 <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">3,265 Nodes</span>
                             </div>
                             <h3 class="text-base font-bold text-navy-900 mb-2">
-                                {{ if eq .Lang "es" }}DOM GraphRAG, W3C PROV-O y Compuerta CI/CD 9:1{{ else }}DOM GraphRAG, W3C PROV-O &amp; 9:1 CI/CD Gates{{ end }}
+                                {{ if eq .Lang "es" }}DOM GraphRAG, W3C PROV-O y Compuerta CI/CD 9:1{{ else if eq .Lang "he" }}DOM GraphRAG, W3C PROV-O ושערי CI/CD בניגודיות 9:1{{ else }}DOM GraphRAG, W3C PROV-O &amp; 9:1 CI/CD Gates{{ end }}
                             </h3>
                             <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                 {{ if eq .Lang "es" }}
                                     Repositorio Markdown enriquecido con <strong>3,265 nodos DOM GraphRAG</strong>, recibos criptográficos <strong>W3C PROV-O</strong>, ontologías <strong>W3C SKOS</strong> en español norteño y validación pre-commit con Playwright y Axe-core (<code>0/0</code> errores WCAG 2.2 AA).
+                                {{ else if eq .Lang "he" }}
+                                    מאגר Markdown ב-Git המועשר בגרף ידע של <strong>3,265 צומתי DOM GraphRAG</strong>, חתימות מקור קריפטוגרפיות <strong>W3C PROV-O</strong>, אונטולוגיות <strong>W3C SKOS</strong> ושערי בדיקה אוטומטיים ב-Playwright, Axe-core ו-<code>veraPDF</code> (<code>0</code> שגיאות).
                                 {{ else }}
                                     Plain-text Git SSoT enriched with a <strong>3,265-node DOM GraphRAG</strong> graph, <strong>W3C PROV-O</strong> SHA-256 receipts, <strong>W3C SKOS</strong> Norte&ntilde;o-Spanish ontologies, and pre-commit Playwright + Axe-core gates enforcing <code>0/0</code> WCAG 2.2 AA (9:1) &amp; WCAG 3.0 parity.
                                 {{ end }}
@@ -709,7 +743,7 @@
                         </div>
                         <div>
                             <a href="/essays/essay-38-dom-graphrag-and-prov-o-curriculum-as-code/" class="ap-action-link">
-                                {{ if eq .Lang "es" }}Leer Ensayo 38 (DOM GraphRAG) &rarr;{{ else }}Read Essay 38 (DOM GraphRAG) &rarr;{{ end }}
+                                {{ if eq .Lang "es" }}Leer Ensayo 38 (DOM GraphRAG) &rarr;{{ else if eq .Lang "he" }}קריאת מאמר 38 (DOM GraphRAG) &larr;{{ else }}Read Essay 38 (DOM GraphRAG) &rarr;{{ end }}
                             </a>
                         </div>
                     </div>
@@ -721,11 +755,13 @@
                                 <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">Carbon 4 Local</span>
                             </div>
                             <h3 class="text-base font-bold text-navy-900 mb-2">
-                                {{ if eq .Lang "es" }}Sincronización Canvas GraphQL e IA Aislada Apple Silicon{{ else }}Canvas GraphQL Sync &amp; Air-Gapped Apple Silicon AI{{ end }}
+                                {{ if eq .Lang "es" }}Sincronización Canvas GraphQL e IA Aislada Apple Silicon{{ else if eq .Lang "he" }}סנכרון Canvas GraphQL והרצת Gemma 4 מקומית על Apple Silicon{{ else }}Canvas GraphQL Sync &amp; Air-Gapped Apple Silicon AI{{ end }}
                             </h3>
                             <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                 {{ if eq .Lang "es" }}
                                     Tubería <em>Write Once &rarr; Push Many</em> sobre <strong>Canvas GraphQL (<code>/api/graphql</code>)</strong> respaldada por inferencia 100% local en memoria unificada M1/M2 (<code>exw-carbon4-cac:latest</code>), garantizando privacidad FERPA con cero fuga a la nube.
+                                {{ else if eq .Lang "he" }}
+                                    צינור פרסום <em>Write Once &rarr; Push Many</em> מול <strong>Canvas GraphQL (<code>/api/graphql</code>)</strong> בשילוב הרצה מקומית 100% בזיכרון מאוחד M1/M2 באמצעות <code>Ollama</code> ו-<code>Google Gemma 4</code> לשמירה מוחלטת על פרטיות ואבטחת מידע.
                                 {{ else }}
                                     Zero-drift <em>Write Once &rarr; Push Many</em> publishing via <strong>Canvas GraphQL (<code>/api/graphql</code>)</strong> paired with 100% local M1/M2 Unified Memory Ollama inference (<code>exw-carbon4-cac:latest</code>) for zero-cloud FERPA/OPSEC sovereignty.
                                 {{ end }}
@@ -733,7 +769,7 @@
                         </div>
                         <div>
                             <a href="{{ if eq .Lang "es" }}/es/essays/10-ai-safety-auditor-pattern/{{ else }}/essays/10-ai-safety-auditor-pattern/{{ end }}" class="ap-action-link">
-                                {{ if eq .Lang "es" }}Leer Ensayo 10 (Auditor Clínico IA) &rarr;{{ else }}Read Essay 10 (AI Safety Auditor) &rarr;{{ end }}
+                                {{ if eq .Lang "es" }}Leer Ensayo 10 (Auditor Clínico IA) &rarr;{{ else if eq .Lang "he" }}קריאת מאמר 10 (מבקר בטיחות AI) &larr;{{ else }}Read Essay 10 (AI Safety Auditor) &rarr;{{ end }}
                             </a>
                         </div>
                     </div>
@@ -744,7 +780,7 @@
                     <details id="dol-ten-07-25-framework" data-exw-dol-ten="07-25" class="ap-drawer">
                         <summary>
                             <span>
-                                {{ if eq .Lang "es" }}Cruce Federal de Alfabetización en IA: U.S. DOL ETA Advisory TEN No. 07-25 (5 Áreas + 7 Principios &bull; 10/10 Cursos EXW){{ else }}Federal Workforce AI Literacy Crosswalk: U.S. DOL ETA Advisory TEN No. 07-25 (5 Content Areas + 7 Delivery Principles &bull; 10/10 EXW Courses){{ end }}
+                                {{ if eq .Lang "es" }}Cruce Federal de Alfabetización en IA: U.S. DOL ETA Advisory TEN No. 07-25 (5 Áreas + 7 Principios &bull; 10/10 Cursos EXW){{ else if eq .Lang "he" }}מיפוי מסגרת אוריינות ה-AI הפדרלית: U.S. DOL ETA TEN No. 07-25 (5 תחומי ליבה + 7 עקרונות הוראה){{ else }}Federal Workforce AI Literacy Crosswalk: U.S. DOL ETA Advisory TEN No. 07-25 (5 Content Areas + 7 Delivery Principles &bull; 10/10 EXW Courses){{ end }}
                             </span>
                             <svg class="ap-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
                         </summary>
@@ -752,6 +788,8 @@
                             <p class="text-xs text-navy-800 leading-relaxed mb-4">
                                 {{ if eq .Lang "es" }}
                                     Emitido el 13 de febrero de 2026 para colegios comunitarios y programas laborales WIOA, la flota EXW operacionaliza las <strong>5 Áreas de Contenido Fundamental</strong> y los <strong>7 Principios de Diseño de Entrega</strong> dentro de nuestra secuencia curricular soberana (<code>Mandato &rarr; Sistema &rarr; Evidencia</code>):
+                                {{ else if eq .Lang "he" }}
+                                    פורסם בפברואר 2026 עבור מכללות ומערכות הכשרה מקצועית: צי הקורסים מיישם את כל <strong>5 תחומי התוכן הבסיסיים</strong> ו-<strong>7 עקרונות התכנון הפדגוגיים</strong> לאורך הרצף ההנדסי הריבוני (<code>Mandate &rarr; System &rarr; Proof</code>):
                                 {{ else }}
                                     Issued February 13, 2026 for community colleges and WIOA workforce systems, the AWC EXW Curriculum-as-Code fleet operationalizes all <strong>5 Foundational Content Areas</strong> and <strong>7 Community College Delivery Design Principles</strong> across our sovereign module sequence (<code>Mandate &rarr; System &rarr; Proof</code>):
                                 {{ end }}
@@ -827,14 +865,16 @@
             <section class="ap-stage-panel" aria-labelledby="stage-03-proof">
                 <div class="mb-6">
                     <span class="ap-stage-eyebrow">
-                        {{ if eq .Lang "es" }}03 &bull; Evidencia Verificada en Producción{{ else }}03 &bull; Verified Production Proof{{ end }}
+                        {{ if eq .Lang "es" }}03 &bull; Evidencia Verificada en Producción{{ else if eq .Lang "he" }}03 &bull; הוכחה הנדסית חיה בייצור{{ else }}03 &bull; Verified Production Proof{{ end }}
                     </span>
                     <h2 id="stage-03-proof" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-navy-900 mb-2">
-                        {{ if eq .Lang "es" }}Aplicaciones en Vivo, Corpus de 40 Ensayos y Datasets Abiertos para 50 Estados{{ else }}Live Production Applications, 40-Essay Corpus &amp; 50-State Open Datasets{{ end }}
+                        {{ if eq .Lang "es" }}Aplicaciones en Vivo, Corpus de 40 Ensayos y Datasets Abiertos para 50 Estados{{ else if eq .Lang "he" }}מערכות PWA חיות בייצור, קורפוס 42 מאמרים ומערכי נתונים פתוחים{{ else }}Live Production Applications, 40-Essay Corpus &amp; 50-State Open Datasets{{ end }}
                     </h2>
                     <p class="text-sm sm:text-base text-navy-800 leading-relaxed max-w-4xl mb-0">
                         {{ if eq .Lang "es" }}
                             Cada principio arquitectónico opera hoy en producción real: simuladores clínicos bilingües sin inicio de sesión, publicaciones citables con linaje SHA-256 y paquetes OER listos para adopción nacional.
+                        {{ else if eq .Lang "he" }}
+                            כל טענה ארכיטקטונית פועלת בייצור חי הניתן לבדיקה מיידית: סימולטורים קליניים ללא צורך בהתחברות, אוגדני מחקר מאומתים בחתימת SHA-256 ו-<code>veraPDF 106/106</code>, ומאגרי OER פתוחים.
                         {{ else }}
                             Every architectural claim runs in live, inspectable production: zero-login bilingual clinical simulators, peer-citable research compendia, and Dual-Namespace OER datasets syndicated for national adoption.
                         {{ end }}
@@ -845,7 +885,7 @@
                 <div id="applications" class="mb-8">
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
                         <h3 class="text-xl font-extrabold text-navy-900 m-0">
-                            {{ if eq .Lang "es" }}Sistemas Interactivos Destacados (4 Aplicaciones Insignia + 7 en Archivo){{ else }}Flagship Production Applications (4 Anchor Systems + 7 Live Utilities){{ end }}
+                            {{ if eq .Lang "es" }}Sistemas Interactivos Destacados (4 Aplicaciones Insignia + 7 en Archivo){{ else if eq .Lang "he" }}יישומי דגל בייצור חי (4 מערכות עוגן + 7 כלי Edge AI נוספים){{ else }}Flagship Production Applications (4 Anchor Systems + 7 Live Utilities){{ end }}
                         </h3>
                         <span class="font-mono text-xs font-bold px-3 py-1 rounded-md bg-creme-200 text-navy-900">11 Live PWAs &amp; Edge Tools</span>
                     </div>
@@ -862,6 +902,8 @@
                                 <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                     {{ if eq .Lang "es" }}
                                         Banco clínico bilingüe de 9 módulos, simulador de estrés térmico del desierto y recibos de verificación alineados con PAGA 2018, DGA 2025&ndash;2030, ACSM 12.&ordf; ed. y NASM OPT.
+                                    {{ else if eq .Lang "he" }}
+                                        סביבת עבודה קלינית בת 9 מודולים לביומטריה, סימולטור עומס חום מדברי ואסימוני אימות קריפטוגרפיים בהתאם להנחיות PAGA 2018, DGA 2025&ndash;2030 ו-ACSM מהדורה 12.
                                     {{ else }}
                                         9-Box bilingual clinical biometrics, Sonoran Desert heat-stress simulator, and verification token workbench aligned with PAGA 2018, DGA 2025&ndash;2030, ACSM 12th Ed., and NASM OPT.
                                     {{ end }}
@@ -869,7 +911,7 @@
                             </div>
                             <div>
                                 <a href="https://exwtoolkit.com" target="_blank" rel="noopener noreferrer" class="ap-action-link-dark">
-                                    {{ if eq .Lang "es" }}Abrir exwtoolkit.com &rarr;{{ else }}Launch exwtoolkit.com &rarr;{{ end }}
+                                    {{ if eq .Lang "es" }}Abrir exwtoolkit.com &rarr;{{ else if eq .Lang "he" }}פתיחת exwtoolkit.com &larr;{{ else }}Launch exwtoolkit.com &rarr;{{ end }}
                                 </a>
                             </div>
                         </div>
@@ -885,6 +927,8 @@
                                 <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                     {{ if eq .Lang "es" }}
                                         Espejo PWA sin inicio de sesión del Curso 42051 en AWC que demuestra la secuencia <code>Mandato &rarr; Sistema &rarr; Evidencia</code>, páginas WCAG 2.2 AA (9:1) y 256 ejemplares 10/10.
+                                    {{ else if eq .Lang "he" }}
+                                        מראת PWA פתוחה ללא התחברות של קורס 42051 המדגימה את רצף <code>Mandate &rarr; System &rarr; Proof</code>, דפי WCAG 2.2 AA בניגודיות 9:1 ו-256 פתרונות מופת מלאים.
                                     {{ else }}
                                         Zero-login Progressive Web App mirror of AWC Course ID 42051 showcasing the <code>Mandate &rarr; System &rarr; Proof</code> Curriculum-as-Code fleet, WCAG 2.2 AA (9:1) pages, and 256 10/10 Exemplar Solves.
                                     {{ end }}
@@ -892,7 +936,7 @@
                             </div>
                             <div>
                                 <a href="https://exwdemo.dev" target="_blank" rel="noopener noreferrer" class="ap-action-link-dark">
-                                    {{ if eq .Lang "es" }}Abrir exwdemo.dev &rarr;{{ else }}Launch exwdemo.dev &rarr;{{ end }}
+                                    {{ if eq .Lang "es" }}Abrir exwdemo.dev &rarr;{{ else if eq .Lang "he" }}פתיחת exwdemo.dev &larr;{{ else }}Launch exwdemo.dev &rarr;{{ end }}
                                 </a>
                             </div>
                         </div>
@@ -908,6 +952,8 @@
                                 <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                     {{ if eq .Lang "es" }}
                                         Laboratorio de medicina culinaria e Informática de Alimentos para The University of Arizona NSW Foods Lab con encuadre <code>Patrón / Regla / Solución</code>, USDA FDC, DGA 2025&ndash;2030 y prototipos en gramos.
+                                    {{ else if eq .Lang "he" }}
+                                        מעבדת רפואה קולינרית ואינפורמטיקת מזון (Food Informatics) עבור The University of Arizona NSW Foods Lab המשלבת <code>Pattern / Rule / Solve</code>, נתוני USDA FDC ודיוק ברמת הגרם.
                                     {{ else }}
                                         AI-assisted culinary medicine &amp; Food Informatics lab for The University of Arizona NSW Foods Lab uniting <code>Pattern / Rule / Solve</code>, USDA FDC, and DGA 2025&ndash;2030 across Imperial &amp; Metric gram-precision prototypes.
                                     {{ end }}
@@ -915,7 +961,7 @@
                             </div>
                             <div>
                                 <a href="https://flavorarchitect.dev/" target="_blank" rel="noopener noreferrer" class="ap-action-link-dark">
-                                    {{ if eq .Lang "es" }}Abrir flavorarchitect.dev &rarr;{{ else }}Launch flavorarchitect.dev &rarr;{{ end }}
+                                    {{ if eq .Lang "es" }}Abrir flavorarchitect.dev &rarr;{{ else if eq .Lang "he" }}פתיחת flavorarchitect.dev &larr;{{ else }}Launch flavorarchitect.dev &rarr;{{ end }}
                                 </a>
                             </div>
                         </div>
@@ -929,11 +975,13 @@
                                 <span class="font-mono text-xs font-semibold px-2.5 py-0.5 rounded bg-navy-900 text-creme-50">Launchpad for Veterans &bull; $0 Zero-Login</span>
                             </div>
                             <h4 class="text-base sm:text-lg font-extrabold text-navy-900 mb-2">
-                                {{ if eq .Lang "es" }}Google Cloud Generative AI Leader (GAIL) &mdash; Centro Estudiantil de Estudio y Práctica 2026{{ else }}Google Cloud Generative AI Leader (GAIL) &mdash; 2026 On-Demand Student Study &amp; Practice Hub{{ end }}
+                                {{ if eq .Lang "es" }}Google Cloud Generative AI Leader (GAIL) &mdash; Centro Estudiantil de Estudio y Práctica 2026{{ else if eq .Lang "he" }}Google Cloud Generative AI Leader (GAIL) &mdash; מרכז למידה ותרגול פתוח 2026{{ else }}Google Cloud Generative AI Leader (GAIL) &mdash; 2026 On-Demand Student Study &amp; Practice Hub{{ end }}
                             </h4>
                             <p class="text-xs sm:text-sm text-navy-800 leading-relaxed mb-3">
                                 {{ if eq .Lang "es" }}
                                     Banco de estudio abierto compilado bajo <strong>Currículo como Código (JSON SSoT &rarr; Hugo SSG &lt;350 ms)</strong> para reconciliar la nomenclatura 2025 (<em>Vertex AI</em>, <em>Agentspace</em>, <em>Imagen</em>, <em>TF Lite</em>) con la plataforma 2026 (<em>Gemini Enterprise Agent Platform</em>, <em>Agent Studio</em>, <em>Nano Banana</em>, <em>LiteRT</em>). Incluye filtro instantáneo Rosetta, selector <code>Patrón / Regla / Solución</code>, examen diagnóstico y sincronización automática S-A-R.
+                                {{ else if eq .Lang "he" }}
+                                    סביבת הסמכה פתוחה הבנויה כ-<strong>Curriculum-as-Code (JSON SSoT &rarr; Hugo SSG &lt;350 ms)</strong> המגשרת בין מינוחי 2025 של Google Cloud (<em>Vertex AI / Agentspace / Imagen / TF Lite</em>) לפלטפורמת 2026 (<em>Gemini Enterprise Agent Platform / Agent Studio / Nano Banana / LiteRT</em>) עם טבלת רוזטה חיה ומבחן אבחון.
                                 {{ else }}
                                     Open-access <strong>Curriculum-as-Code certification workbench (JSON SSoT &rarr; Hugo SSG &lt;350 ms)</strong> reconciling Google Cloud&rsquo;s 2025 <em>Vertex AI / Agentspace / Imagen / TF Lite</em> naming with the 2026 <em>Gemini Enterprise Agent Platform / Agent Studio / Nano Banana / LiteRT</em> stack—uniting an instant Rosetta Stone filter, <code>Pattern / Rule / Solve</code> architecture selector, diagnostic quiz, and live S-A-R sync.
                                 {{ end }}
@@ -1120,21 +1168,21 @@
                     <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
                         <div>
                             <h3 class="text-xl font-extrabold text-navy-900 m-0">
-                                {{ if eq .Lang "es" }}Publicaciones Canónicas (PDF/UA-1), Archivo de 42 Ensayos y Registro OER{{ else }}Canonical White Papers (PDF/UA-1), 42-Essay Corpus &amp; OER Dataset Registry{{ end }}
+                                {{ if eq .Lang "es" }}Publicaciones Canónicas (PDF/UA-1), Archivo de 42 Ensayos y Registro OER{{ else if eq .Lang "he" }}מאמרי עמדה רשמיים (PDF/UA-1), ארכיון 42 מאמרים ומאגר OER{{ else }}Canonical White Papers (PDF/UA-1), 42-Essay Corpus &amp; OER Dataset Registry{{ end }}
                             </h3>
                             <p class="text-xs text-navy-800 mt-1 mb-0">
-                                {{ if eq .Lang "es" }}Todos los documentos PDF propios están verificados bajo <strong>ISO 14289-1 (PDF/UA-1 &bull; veraPDF 106/106 &bull; 0 Errores)</strong> e indexados en Google Dataset Search, Zenodo y Git.{{ else }}Every authored PDF below is verified to <strong>ISO 14289-1:2014 (PDF/UA-1 &bull; veraPDF 106/106 &bull; 0 Errors)</strong> and indexed across Google Dataset Search, Zenodo, and Git.{{ end }}
+                                {{ if eq .Lang "es" }}Todos los documentos PDF propios están verificados bajo <strong>ISO 14289-1 (PDF/UA-1 &bull; veraPDF 106/106 &bull; 0 Errores)</strong> e indexados en Google Dataset Search, Zenodo y Git.{{ else if eq .Lang "he" }}כל קובץ PDF שלהלן מאומת אוטומטית לתקן <strong>ISO 14289-1:2014 (PDF/UA-1 &bull; veraPDF 106/106 &bull; 0 שגיאות)</strong> ומאונדקס ב-Google Dataset Search, Zenodo ו-Git.{{ else }}Every authored PDF below is verified to <strong>ISO 14289-1:2014 (PDF/UA-1 &bull; veraPDF 106/106 &bull; 0 Errors)</strong> and indexed across Google Dataset Search, Zenodo, and Git.{{ end }}
                             </p>
                         </div>
                         <div class="flex flex-wrap items-center gap-2.5">
-                            <a href="{{ if eq .Lang "es" }}/es/accessibility/#pdfua-ledger{{ else }}/accessibility/#pdfua-ledger{{ end }}" class="ap-action-link">
-                                {{ if eq .Lang "es" }}Auditoría veraPDF 106/106 &rarr;{{ else }}Inspect veraPDF 106/106 Ledger &rarr;{{ end }}
+                            <a href="{{ if eq .Lang "es" }}/es/accessibility/#pdfua-ledger{{ else if eq .Lang "he" }}/he/accessibility/#pdfua-ledger{{ else }}/accessibility/#pdfua-ledger{{ end }}" class="ap-action-link">
+                                {{ if eq .Lang "es" }}Auditoría veraPDF 106/106 &rarr;{{ else if eq .Lang "he" }}יומן אימות veraPDF 106/106 &larr;{{ else }}Inspect veraPDF 106/106 Ledger &rarr;{{ end }}
                             </a>
                             <button type="button" data-open-qa-modal data-qa-category="briefs" class="ap-action-link-dark cursor-pointer">
-                                {{ if eq .Lang "es" }}[Q&amp;A] Consultar Corpus y GraphRAG &rarr;{{ else }}[Q&amp;A] Query Corpus &amp; GraphRAG &rarr;{{ end }}
+                                {{ if eq .Lang "es" }}[Q&amp;A] Consultar Corpus y GraphRAG &rarr;{{ else if eq .Lang "he" }}[Q&amp;A] תשאול הקורפוס ו-GraphRAG &larr;{{ else }}[Q&amp;A] Query Corpus &amp; GraphRAG &rarr;{{ end }}
                             </button>
                             <a href="{{ if eq .Lang "es" }}/es/essays/{{ else }}/essays/{{ end }}" class="ap-action-link">
-                                {{ if eq .Lang "es" }}Ver los 42 Ensayos Bilingües &rarr;{{ else }}Browse All 42 Bilingual Essays &rarr;{{ end }}
+                                {{ if eq .Lang "es" }}Ver los 42 Ensayos Bilingües &rarr;{{ else if eq .Lang "he" }}לכל 42 המאמרים &larr;{{ else }}Browse All 42 Bilingual Essays &rarr;{{ end }}
                             </a>
                         </div>
                     </div>
@@ -1149,11 +1197,13 @@
                                     <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-navy-900 text-creme-50">2018&ndash;2026 Genealogy</span>
                                 </div>
                                 <h4 class="text-base font-bold text-navy-900 mb-2">
-                                    {{ if eq .Lang "es" }}De la Automatización de Infraestructura a la Pedagogía Clínica: Origen y Evolución de CaC{{ else }}From Infrastructure Automation to Clinical Pedagogy: Origin &amp; Evolution of Curriculum-as-Code{{ end }}
+                                    {{ if eq .Lang "es" }}De la Automatización de Infraestructura a la Pedagogía Clínica: Origen y Evolución de CaC{{ else if eq .Lang "he" }}מאוטומציית תשתיות לפדגוגיה קלינית: מקור והתפתחות Curriculum-as-Code{{ else }}From Infrastructure Automation to Clinical Pedagogy: Origin &amp; Evolution of Curriculum-as-Code{{ end }}
                                 </h4>
                                 <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                     {{ if eq .Lang "es" }}
                                         Traza las tres generaciones de Curriculum-as-Code: desde contenedores NRE Labs (2018) y el Premio NADO (2021) hasta la arquitectura neuro-simbólica <code>S-A-R v2.2</code> con DOM GraphRAG, W3C PROV-O y Carbon 4 local.
+                                    {{ else if eq .Lang "he" }}
+                                        סוקר את שלושת הדורות של Curriculum-as-Code: ממעבדות NRE Labs (2018) ופרס החדשנות של NADO (2021) ועד הארכיטקטורה הנוירו-סימבולית <code>S-A-R v2.2</code> עם DOM GraphRAG ו-Edge AI מקומי.
                                     {{ else }}
                                         Traces all three generations of Curriculum-as-Code: from 2018 NRE Labs container emulation and the 2021 NADO Impact Award to 2026 <code>S-A-R v2.2</code> neuro-symbolic pedagogy, DOM GraphRAG, and air-gapped Carbon 4 Edge AI.
                                     {{ end }}
@@ -1161,10 +1211,10 @@
                             </div>
                             <div class="flex flex-wrap items-center gap-2.5">
                                 <a href="{{ if eq .Lang "es" }}/es/curriculum-as-code/{{ else }}/curriculum-as-code/{{ end }}" class="ap-action-link-dark">
-                                    {{ if eq .Lang "es" }}Leer Centro de Origen CaC &rarr;{{ else }}Read CaC Origin Hub &rarr;{{ end }}
+                                    {{ if eq .Lang "es" }}Leer Centro de Origen CaC &rarr;{{ else if eq .Lang "he" }}קריאת מרכז המקור ל-CaC &larr;{{ else }}Read CaC Origin Hub &rarr;{{ end }}
                                 </a>
                                 <a href="/docs/Curriculum-as-Code-Origin-and-Evolution-Whitepaper.pdf" download="Curriculum-as-Code-Origin-and-Evolution-Whitepaper_PDFUA1.pdf" class="ap-action-link">
-                                    {{ if eq .Lang "es" }}Descargar Whitepaper 00 (PDF/UA-1 &bull; 0 Errores) &rarr;{{ else }}Download Whitepaper 00 (PDF/UA-1 &bull; 0 Errors) &rarr;{{ end }}
+                                    {{ if eq .Lang "es" }}Descargar Whitepaper 00 (PDF/UA-1 &bull; 0 Errores) &rarr;{{ else if eq .Lang "he" }}הורדת Whitepaper 00 (PDF/UA-1 &bull; 0 שגיאות) &larr;{{ else }}Download Whitepaper 00 (PDF/UA-1 &bull; 0 Errors) &rarr;{{ end }}
                                 </a>
                             </div>
                         </div>
@@ -1177,11 +1227,13 @@
                                     <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-navy-900 text-creme-50">92 Entries &bull; 1.28 MB</span>
                                 </div>
                                 <h4 class="text-base font-bold text-navy-900 mb-2">
-                                    {{ if eq .Lang "es" }}Bitácora Maestra de Investigación: CaC, CaaS y Cumplimiento como Código{{ else }}Master Research Log: CaC, CaaS &amp; Compliance as Code (2026 Longitudinal SSoT){{ end }}
+                                    {{ if eq .Lang "es" }}Bitácora Maestra de Investigación: CaC, CaaS y Cumplimiento como Código{{ else if eq .Lang "he" }}יומן מחקר ראשי: CaC, CaaS ו-Compliance-as-Code (מאגר אורך 2026){{ else }}Master Research Log: CaC, CaaS &amp; Compliance as Code (2026 Longitudinal SSoT){{ end }}
                                 </h4>
                                 <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                     {{ if eq .Lang "es" }}
                                         Dataset longitudinal continuo (<code>92</code> análisis técnicos fechados y <code>35+</code> diagramas de flujo) sobre Google Gemini, Canvas GraphQL (<code>/api/graphql</code>), WCAG 3.0 APCA y verificación soberana.
+                                    {{ else if eq .Lang "he" }}
+                                        מאגר נתונים הנדסי רציף הכולל <code>92</code> ניתוחים טכניים מתוארכים ו-<code>35+</code> תרשימי זרימה על Google Gemini, Canvas GraphQL, WCAG 3.0 APCA ושערי CI/CD ריבוניים.
                                     {{ else }}
                                         Continuous longitudinal engineering dataset (<code>92</code> reverse-chronological technical analyses &amp; <code>35+</code> dataflow pipelines) tracking Gemini, Canvas GraphQL (<code>/api/graphql</code>), WCAG 3.0 APCA, and sovereign CI/CD gates.
                                     {{ end }}
@@ -1189,10 +1241,10 @@
                             </div>
                             <div class="flex flex-wrap items-center gap-2.5">
                                 <a href="/research-log/" class="ap-action-link-dark">
-                                    {{ if eq .Lang "es" }}Abrir Bitácora en Vivo (92) &rarr;{{ else }}Launch Live Observatory (92) &rarr;{{ end }}
+                                    {{ if eq .Lang "es" }}Abrir Bitácora en Vivo (92) &rarr;{{ else if eq .Lang "he" }}פתיחת מצפה המחקר החי (92) &larr;{{ else }}Launch Live Observatory (92) &rarr;{{ end }}
                                 </a>
                                 <a href="/docs/CaC_and_CaaS_Master_Research_Log_2026_Compendium.pdf" download="CaC_and_CaaS_Master_Research_Log_2026_Compendium_PDFUA1.pdf" class="ap-action-link">
-                                    {{ if eq .Lang "es" }}Descargar Compendio 07 (PDF/UA-1 &bull; 0 Errores) &rarr;{{ else }}Download Compendium 07 (PDF/UA-1 &bull; 0 Errors) &rarr;{{ end }}
+                                    {{ if eq .Lang "es" }}Descargar Compendio 07 (PDF/UA-1 &bull; 0 Errores) &rarr;{{ else if eq .Lang "he" }}הורדת אוגדן 07 (PDF/UA-1 &bull; 0 שגיאות) &larr;{{ else }}Download Compendium 07 (PDF/UA-1 &bull; 0 Errors) &rarr;{{ end }}
                                 </a>
                             </div>
                         </div>
@@ -1205,11 +1257,13 @@
                                     <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">EN / ES + APA 7</span>
                                 </div>
                                 <h4 class="text-base font-bold text-navy-900 mb-2">
-                                    {{ if eq .Lang "es" }}Ensayo 42: Automatizando ADA Título II, Sección 508 y Super Inteligencia (SI / AI) como Compliance-as-Code{{ else }}Essay 42: Automating ADA Title II, Section 508 &amp; Super Intelligence (SI / AI) Compliance-as-Code{{ end }}
+                                    {{ if eq .Lang "es" }}Ensayo 42: Automatizando ADA Título II, Sección 508 y Super Inteligencia (SI / AI) como Compliance-as-Code{{ else if eq .Lang "he" }}מאמר 42: אוטומציה של ADA Title II, סעיף 508 ו-Super Intelligence (SI / AI) כ-Compliance-as-Code{{ else }}Essay 42: Automating ADA Title II, Section 508 &amp; Super Intelligence (SI / AI) Compliance-as-Code{{ end }}
                                 </h4>
                                 <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                     {{ if eq .Lang "es" }}
                                         Cómo 92 informes cronológicos de telemetría cada 48 horas convierten los cambios en <code>ADA Título II</code> (<code>28 CFR Parte 35</code>), <code>Sección 508</code>, <code>WCAG 2.2 AA (9:1) / 3.0</code> y <code>EO 14434</code> en compuertas determinísticas CI/CD en nuestro archivo bilingüe de 42 ensayos.
+                                    {{ else if eq .Lang "he" }}
+                                        כיצד 92 דוחות טלמטריה דו-יומיים מתרגמים שינויים ב-<code>ADA Title II</code>, <code>Section 508</code>, <code>WCAG 2.2 AA (9:1)</code> ו-<code>EO 14434</code> לשערי CI/CD דטרמיניסטיים לאורך ארכיון 42 המאמרים.
                                     {{ else }}
                                         How 92 dated 48-hour telemetry briefs transform <code>ADA Title II</code> (<code>28 CFR Part 35</code>), <code>Revised Section 508</code>, <code>WCAG 2.2 AA (9:1) / 3.0</code>, and <code>EO 14434</code> Super Intelligence (<code>SI</code>) shifts into pre-commit CI/CD gates across our 42-essay bilingual archive.
                                     {{ end }}
@@ -1217,10 +1271,10 @@
                             </div>
                             <div class="flex flex-wrap items-center gap-2.5">
                                 <a href="{{ if eq .Lang "es" }}/es/essays/essay-42-compliance-as-code-and-master-research-log/{{ else }}/essays/essay-42-compliance-as-code-and-master-research-log/{{ end }}" class="ap-action-link-dark">
-                                    {{ if eq .Lang "es" }}Leer Ensayo 42 &rarr;{{ else }}Read Essay 42 &rarr;{{ end }}
+                                    {{ if eq .Lang "es" }}Leer Ensayo 42 &rarr;{{ else if eq .Lang "he" }}קריאת מאמר 42 &larr;{{ else }}Read Essay 42 &rarr;{{ end }}
                                 </a>
                                 <a href="{{ if eq .Lang "es" }}/es/essays/{{ else }}/essays/{{ end }}" class="ap-action-link">
-                                    {{ if eq .Lang "es" }}Explorar Archivo (01&ndash;42) &rarr;{{ else }}Explore Full Archive (01&ndash;42) &rarr;{{ end }}
+                                    {{ if eq .Lang "es" }}Explorar Archivo (01&ndash;42) &rarr;{{ else if eq .Lang "he" }}עיון בארכיון המלא (01&ndash;42) &larr;{{ else }}Explore Full Archive (01&ndash;42) &rarr;{{ end }}
                                 </a>
                             </div>
                         </div>
@@ -1233,11 +1287,13 @@
                                     <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">CC BY-NC-SA 4.0</span>
                                 </div>
                                 <h4 class="text-base font-bold text-navy-900 mb-2">
-                                    {{ if eq .Lang "es" }}Flota de Datasets OER ($0 ZTC): Paquetes KIN / HLTH y Arquitectura Schema.org{{ else }}Dual-Namespace KIN / HLTH OER Datasets &amp; NSF AI-Ready Enabling Resource{{ end }}
+                                    {{ if eq .Lang "es" }}Flota de Datasets OER ($0 ZTC): Paquetes KIN / HLTH y Arquitectura Schema.org{{ else if eq .Lang "he" }}מאגרי קורסים פתוחים ($0 ZTC OER): חבילות KIN / HLTH ו-Schema.org{{ else }}Dual-Namespace KIN / HLTH OER Datasets &amp; NSF AI-Ready Enabling Resource{{ end }}
                                 </h4>
                                 <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                     {{ if eq .Lang "es" }}
                                         Cinco paquetes completos de cursos <code>$0 ZTC</code> verificados bajo WCAG 2.2 AA (9:1) e indexados con <code>Schema.org/Dataset</code> de 4 niveles para colegios comunitarios y consorcios estatales de <em>NSF TechAccess: AI-Ready America</em>.
+                                    {{ else if eq .Lang "he" }}
+                                        חמש חבילות קורסים מלאות בחינם (<code>$0 ZTC</code>) המאומתות ל-<code>0/0</code> שגיאות WCAG 2.2 AA (ניגודיות 9:1) ומתויגות ב-<code>Schema.org/Dataset</code> ו-<code>LRMI</code> לאימוץ אקדמי פתוח.
                                     {{ else }}
                                         Five <code>$0 ZTC</code> course datasets verified to <code>0/0</code> WCAG 2.2 AA (9:1) issues and 4-Tier <code>LRMI educationalAlignment</code>—serving as a non-competing 50-state enabling resource for <em>NSF TechAccess: AI-Ready America</em>.
                                     {{ end }}
@@ -1245,7 +1301,7 @@
                             </div>
                             <div class="flex flex-wrap items-center gap-2">
                                 <a href="/docs/Argon4_SchemaOrg_Dataset_Impact_on_CaC_and_EXW_Fleet_Report_2026-11-03.pdf" download="Argon4_SchemaOrg_Dataset_Impact_Report_PDFUA1.pdf" class="ap-action-link-dark">
-                                    {{ if eq .Lang "es" }}Informe Dataset 08 (PDF/UA-1) &rarr;{{ else }}Dataset Brief 08 (PDF/UA-1) &rarr;{{ end }}
+                                    {{ if eq .Lang "es" }}Informe Dataset 08 (PDF/UA-1) &rarr;{{ else if eq .Lang "he" }}דוח Dataset 08 (PDF/UA-1) &larr;{{ else }}Dataset Brief 08 (PDF/UA-1) &rarr;{{ end }}
                                 </a>
                                 <a href="/export/kin-101_full_course_oer_package.zip" download class="ap-action-link">KIN-101 ZIP</a>
                                 <a href="/export/hlth-150_full_course_oer_package.zip" download class="ap-action-link">HLTH-150 ZIP</a>

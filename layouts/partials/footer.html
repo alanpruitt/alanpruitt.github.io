@@ -12,13 +12,14 @@ document.addEventListener('DOMContentLoaded', () => {
     copyBtn.className = 'copy-prompt-btn';
     copyBtn.type = 'button';
     const isSpanish = document.documentElement.lang === 'es' || window.location.pathname.includes('/es/');
-    copyBtn.textContent = isSpanish ? 'Copiar Prompt' : 'Copy Prompt';
+    const isHebrew = document.documentElement.lang === 'he' || window.location.pathname.includes('/he/');
+    copyBtn.textContent = isSpanish ? 'Copiar Prompt' : (isHebrew ? 'העתקת פרומפט' : 'Copy Prompt');
 
     copyBtn.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(block.innerText);
         const originalText = copyBtn.textContent;
-        copyBtn.textContent = isSpanish ? '¡Copiado!' : 'Copied!';
+        copyBtn.textContent = isSpanish ? '¡Copiado!' : (isHebrew ? 'הועתק!' : 'Copied!');
         copyBtn.classList.add('copied');
 
         setTimeout(() => {

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Lang | default "en" }}" class="h-full scroll-smooth">
+<html lang="{{ .Lang | default "en" }}" dir="{{ if eq .Lang "he" }}rtl{{ else }}ltr{{ end }}" class="h-full scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,7 +18,7 @@
     {{- $enHref := .Permalink -}}
     {{- range .AllTranslations -}}
       {{- if eq .Lang "en" -}}{{- $enHref = .Permalink -}}{{- end }}
-    <link rel="alternate" hreflang="{{ if eq .Lang "es" }}es-MX{{ else }}en-US{{ end }}" href="{{ .Permalink }}">
+    <link rel="alternate" hreflang="{{ if eq .Lang "es" }}es-MX{{ else if eq .Lang "he" }}he-IL{{ else }}en-US{{ end }}" href="{{ .Permalink }}">
     {{- end }}
     <link rel="alternate" hreflang="x-default" href="{{ $enHref }}">
     {{- end }}
@@ -283,6 +283,24 @@
         .prose pre { margin: 1.25rem 0; padding: 1rem 1.25rem; border-radius: 0.5rem; overflow-x: auto; background-color: #0B192C !important; color: #FFFFFF !important; border: 1.5px solid #0B192C; }
         .prose pre code, .prose pre span { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.875rem; line-height: 1.55; background-color: transparent !important; color: #FFFFFF !important; border: 0 !important; padding: 0 !important; }
 
+        /* RTL Logical Overrides for Hebrew (he-IL) */
+        html[dir="rtl"] .text-left,
+        html[dir="rtl"] .prose :where(h2, h3, p, ul, ol, caption, th, td) {
+            text-align: start;
+        }
+        html[dir="rtl"] .prose :where(ul, ol) {
+            padding-left: 0;
+            padding-inline-start: 1.5rem;
+        }
+        html[dir="rtl"] .prose blockquote {
+            border-left: 0;
+            border-inline-start: 4px solid #0B192C;
+        }
+        html[dir="rtl"] .prose :not(pre) > code {
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
         /* Dark mode overrides */
         @media (prefers-color-scheme: dark) {
             body { background-color: #09090b; color: #f4f4f5; }
@@ -318,7 +336,7 @@
                   class="inline-flex min-h-[44px] items-center text-xs font-bold uppercase tracking-wider text-zinc-900 hover:text-zinc-950 dark:text-zinc-100 dark:hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-zinc-950 dark:focus-visible:outline-white"
                   style="text-decoration: none; color: inherit;"
                 >
-                  &larr; {{ if eq .Lang "es" }}Volver al Inicio{{ else }}Back to Home{{ end }}
+                  {{ if eq .Lang "he" }}&rarr; חזרה לדף הבית{{ else }}&larr; {{ if eq .Lang "es" }}Volver al Inicio{{ else }}Back to Home{{ end }}{{ end }}
                 </a>
             </nav>
 
