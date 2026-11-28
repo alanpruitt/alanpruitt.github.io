@@ -1,11 +1,59 @@
 <div class="py-12 sm:py-16" dir="rtl">
   <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8" style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 1.5rem;">
     <div style="flex: 1 1 440px; min-width: 260px;">
-      <!-- GenML 2026 International R&D, US Domicile & 15 CFR 734.7 Open-Science Statutory Scope Banner -->
-      <div style="background-color: #E8EEF5; color: #0B192C; border: 1.5px solid #0B192C; border-inline-start: 5px solid #0B192C; border-radius: 0.65rem; padding: 0.7rem 0.95rem; margin-bottom: 1rem; font-size: 0.8rem; line-height: 1.55;">
-        <strong>ברוכים הבאים לבאי כנס <a href="https://machinelearning.co.il/lp-events/genml-2026/" target="_blank" rel="noopener noreferrer" style="color: #0B192C; font-weight: 800; text-decoration: underline;">GenML 2026 (15 בדצמבר)</a> — הבהרת תחולה רגולטורית (<span dir="ltr">15 CFR &sect; 734.7 &bull; Zero-FOCI</span>):</strong>
+      <!-- GenML 2026 International R&D, US Domicile & 15 CFR 734.7 Open-Science Statutory Scope Banner (Hoverable English Modal) -->
+      <style>
+        .ap-he-scope-zone { position: relative; cursor: pointer; transition: box-shadow 0.15s ease; }
+        .ap-he-scope-zone:hover, .ap-he-scope-zone:focus-within { box-shadow: 0 0 0 2px #940925; }
+        .ap-en-scope-btn { display: inline-flex; align-items: center; justify-content: center; min-block-size: 44px; min-inline-size: 44px; padding: 0.25rem 0.65rem; margin-inline-start: 0.35rem; margin-block-start: 0.25rem; border-radius: 0.375rem; border: 1.5px solid #0B192C; background-color: #FFFFFF; color: #0B192C; font-size: 0.74rem; font-weight: 800; cursor: pointer; text-decoration: underline; }
+        .ap-en-scope-btn:hover, .ap-en-scope-btn:focus-visible { background-color: #0B192C; color: #FFFFFF; }
+        dialog.ap-en-statutory-modal { inset: 0; margin: clamp(3rem, 8vh, 5rem) auto auto auto; width: min(38rem, calc(100vw - 2rem)); max-height: calc(100vh - 5.5rem); overflow-y: auto; overscroll-behavior: contain; background-color: #FFFFFF; color: #0B192C; border: 2.5px solid #0B192C; border-inline-start: 6px solid #940925; border-radius: 0.75rem; padding: 1.15rem 1.25rem; box-shadow: 0 18px 42px rgba(11, 25, 44, 0.28); text-align: start; }
+        dialog.ap-en-statutory-modal::backdrop { background-color: rgba(11, 25, 44, 0.32); }
+        .ap-en-statutory-close { display: inline-flex; align-items: center; justify-content: center; min-block-size: 44px; min-inline-size: 44px; padding: 0.35rem 0.85rem; border-radius: 0.375rem; border: 1.5px solid #0B192C; background-color: #0B192C; color: #FFFFFF; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
+        .ap-en-statutory-close:hover, .ap-en-statutory-close:focus-visible { background-color: #940925; border-color: #940925; color: #FFFFFF; }
+      </style>
+      <div id="ap-he-hero-banner" class="ap-he-scope-zone" style="background-color: #E8EEF5; color: #0B192C; border: 1.5px solid #0B192C; border-inline-start: 5px solid #0B192C; border-radius: 0.65rem; padding: 0.7rem 0.95rem; margin-bottom: 1rem; font-size: 0.8rem; line-height: 1.55;">
+        <strong>ברוכים הבאים לבאי כנס <a href="https://machinelearning.co.il/lp-events/genml-2026/" target="_blank" rel="noopener noreferrer" style="color: #0B192C; font-weight: 800; text-decoration: underline; display: inline-flex; align-items: center; min-block-size: 44px;">GenML 2026 (15 בדצמבר)</a> — הבהרת תחולה רגולטורית (<span dir="ltr">15 CFR &sect; 734.7 &bull; Zero-FOCI</span>):</strong>
         <span>Webcognita LLC היא חברה אמריקאית רשומה בבעלות 100% של יוצא צבא ארה"ב (<code dir="ltr">SAM.gov UEI: EZ34U9KNJA17 &bull; CAGE: 4ZCN6</code>). הרצאות ושיתופי פעולה אקדמיים/מסחריים בינלאומיים מוגבלים למדע פתוח שפורסם לציבור (<code dir="ltr">15 CFR &sect; 734.7</code>, <code dir="ltr">CC BY-NC-SA 4.0</code>) ולתוכנות מדף (<code dir="ltr">COTS / EAR99</code>: <code dir="ltr">Apache 2.0 Gemma 4</code>, <code dir="ltr">WCAG 2.2 AA</code> ו-<code dir="ltr">ISO 14289-1 PDF/UA-1</code>) — ללא מידע מבוקר יצוא (<code dir="ltr">ITAR/EAR</code>), ללא <code dir="ltr">FCI/CUI</code>, וללא בעלות זרה או קבלנות משנה זרה בחוזי ממשל אמריקאיים.</span>
+        <button type="button" id="ap-en-notice-btn" class="ap-en-scope-btn" lang="en" dir="ltr" popovertarget="ap-en-statutory-modal" popovertargetaction="show" aria-expanded="false">Hover / View in English (15 CFR &sect; 734.7)</button>
       </div>
+      <dialog id="ap-en-statutory-modal" class="ap-en-statutory-modal" popover="auto" lang="en" dir="ltr" aria-labelledby="ap-en-statutory-title">
+        <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.65rem; border-bottom: 1.5px solid #CBD5E1; padding-bottom: 0.5rem;">
+          <p id="ap-en-statutory-title" style="margin: 0; font-size: 0.95rem; font-weight: 800; color: #0B192C; background-color: #FFFFFF;">
+            U.S. Statutory, FAR &amp; Export-Control Scope Notice (15 CFR &sect; 734.7 &bull; Zero-FOCI)
+          </p>
+          <button type="button" id="ap-en-statutory-close" class="ap-en-statutory-close" popovertarget="ap-en-statutory-modal" popovertargetaction="hide">Close (Esc)</button>
+        </div>
+        <p style="margin: 0 0 0.5rem 0; font-size: 0.84rem; line-height: 1.55; color: #0B192C; background-color: #FFFFFF;">
+          <strong>1. 100% U.S.-Domiciled VOSB (Zero-FOCI):</strong> <strong>Webcognita LLC</strong> (<code>SAM.gov UEI: EZ34U9KNJA17</code> &bull; <code>CAGE: 4ZCN6</code> &bull; <code>1906 S 6th Ave, Yuma, AZ 85364, USA</code>) is wholly owned and controlled by U.S. citizen and USMC / U.S. Army Counterintelligence veteran Alan Pruitt, with zero foreign ownership, control, or subcontracting on U.S. federal or SLED contracts.
+        </p>
+        <p style="margin: 0 0 0.5rem 0; font-size: 0.84rem; line-height: 1.55; color: #0B192C; background-color: #FFFFFF;">
+          <strong>2. Published Open-Science &amp; COTS Boundary (GenML 2026 — Dec. 15):</strong> International research exchanges and talks are strictly limited to published <strong>Open-Science (<code>15 CFR &sect; 734.7</code>, <code>CC BY-NC-SA 4.0</code>)</strong> and <strong>commercial off-the-shelf (<code>COTS / EAR99</code>)</strong> standards (<code>Apache 2.0 Google Gemma 4</code>, <code>WCAG 2.2 AA</code>, <code>ISO 14289-1 PDF/UA-1</code>).
+        </p>
+        <p style="margin: 0; font-size: 0.84rem; line-height: 1.55; color: #0B192C; background-color: #FFFFFF;">
+          <strong>3. CMMC 2.0 Level 1 Enclave Separation:</strong> Zero <code>ITAR</code> technical data, zero non-public <code>EAR</code> technology, and zero <code>FCI/CUI</code> (<code>FAR 52.204-21</code>) exist on this public web property or transit international borders; primary U.S. engineering workstations remain physically inside our private Arizona facility.
+        </p>
+      </dialog>
+      <script>
+        (function() {
+          const zone = document.getElementById('ap-he-hero-banner');
+          const modal = document.getElementById('ap-en-statutory-modal');
+          const trigger = document.getElementById('ap-en-notice-btn');
+          const closeBtn = document.getElementById('ap-en-statutory-close');
+          if (!zone || !modal || !trigger) return;
+          let openTimer = null, closeTimer = null, pinnedByClick = false;
+          const isOpen = () => modal.matches(':popover-open') || modal.hasAttribute('open');
+          const openModal = () => { clearTimeout(closeTimer); if (!isOpen()) { if (typeof modal.showPopover === 'function') modal.showPopover(); else modal.show(); } };
+          const scheduleClose = () => { if (pinnedByClick) return; clearTimeout(openTimer); clearTimeout(closeTimer); closeTimer = setTimeout(() => { if (isOpen() && !pinnedByClick) { if (typeof modal.hidePopover === 'function') modal.hidePopover(); else modal.close(); } }, 240); };
+          zone.addEventListener('pointerenter', (e) => { if (e.pointerType === 'touch') return; clearTimeout(closeTimer); openTimer = setTimeout(openModal, 120); });
+          zone.addEventListener('pointerleave', (e) => { if (e.pointerType === 'touch') return; scheduleClose(); });
+          modal.addEventListener('pointerenter', () => { clearTimeout(closeTimer); });
+          modal.addEventListener('pointerleave', (e) => { if (e.pointerType === 'touch') return; scheduleClose(); });
+          trigger.addEventListener('click', () => { pinnedByClick = true; openModal(); });
+          modal.addEventListener('toggle', (ev) => { const nowOpen = ev.newState === 'open'; trigger.setAttribute('aria-expanded', String(nowOpen)); if (!nowOpen) pinnedByClick = false; });
+          if (closeBtn) closeBtn.addEventListener('click', () => { pinnedByClick = false; if (isOpen()) { if (typeof modal.hidePopover === 'function') modal.hidePopover(); else modal.close(); } trigger.focus(); });
+        })();
+      </script>
 
       <h1 id="hero-heading" class="text-3xl font-extrabold tracking-tight text-zinc-950 dark:text-white sm:text-5xl">
         השבת הריבונות האקדמית והטמעת תשתית נגישה מלידה בקנה מידה מוסדי.

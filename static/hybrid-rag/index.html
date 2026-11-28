@@ -836,10 +836,28 @@
 
   <main id="main-workbench" class="container">
     <section class="hero-card" aria-labelledby="page-title">
-      <div id="he-scope-banner" class="statutory-scope-banner" lang="he" dir="rtl" hidden>
+      <div id="he-scope-banner" class="statutory-scope-banner" lang="he" dir="rtl" style="cursor:pointer;" hidden>
         <strong style="color:#002147; background-color:#FAFBF7;">ברוכים הבאים לבאי כנס <a href="https://machinelearning.co.il/lp-events/genml-2026/" target="_blank" rel="noopener noreferrer" style="color:#002147; background-color:#FAFBF7; font-weight:800;">GenML 2026 (15 בדצמבר)</a> — הבהרת תחולה רגולטורית (<span dir="ltr">15 CFR &sect; 734.7 &bull; Zero-FOCI</span>):</strong>
         תצוגה זו מוגבלת למדע פתוח שפורסם לציבור (<code>15 CFR &sect; 734.7</code>, <code>CC BY-NC-SA 4.0</code>: <code>980</code> צמתי <code>DOM GraphRAG</code> וקבלות <code>W3C PROV-O SHA-256</code>) ולתוכנות מדף פתוחות (<code>EAR99 / Apache 2.0</code>). כספות המפעיל המקומיות בארה"ב מוסתרות במצב תצוגה בינלאומי; אין באתר מידע מבוקר יצוא (<code>ITAR/EAR</code>) או מידע חוזי פדרלי (<code>FCI/CUI</code>).
+        <button type="button" id="hrag-en-notice-btn" lang="en" dir="ltr" popovertarget="hrag-en-statutory-modal" popovertargetaction="show" aria-expanded="false" style="display:inline-flex; align-items:center; justify-content:center; min-block-size:44px; min-inline-size:44px; padding:4px 10px; margin-inline-start:6px; margin-block-start:4px; border-radius:6px; border:1.5px solid #002147; background-color:#FFFFFF; color:#002147; font-size:0.75rem; font-weight:800; cursor:pointer; text-decoration:underline;">Hover / View in English (15 CFR &sect; 734.7)</button>
       </div>
+      <dialog id="hrag-en-statutory-modal" popover="auto" lang="en" dir="ltr" aria-labelledby="hrag-en-statutory-title" style="inset:0; margin:clamp(3rem,8vh,5rem) auto auto auto; width:min(38rem,calc(100vw - 2rem)); max-height:calc(100vh - 5.5rem); overflow-y:auto; overscroll-behavior:contain; background-color:#FFFFFF; color:#0B192C; border:2.5px solid #002147; border-inline-start:6px solid #940925; border-radius:12px; padding:18px 20px; box-shadow:0 18px 42px rgba(11,25,44,0.28); text-align:start;">
+        <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:12px; margin-bottom:10px; border-bottom:1.5px solid #D5D9CE; padding-bottom:8px;">
+          <p id="hrag-en-statutory-title" style="margin:0; font-size:0.95rem; font-weight:800; color:#002147; background-color:#FFFFFF;">
+            U.S. Statutory, FAR &amp; Export-Control Scope Notice (15 CFR &sect; 734.7 &bull; Zero-FOCI)
+          </p>
+          <button type="button" id="hrag-en-statutory-close" popovertarget="hrag-en-statutory-modal" popovertargetaction="hide" style="display:inline-flex; align-items:center; justify-content:center; min-block-size:44px; min-inline-size:44px; padding:6px 14px; border-radius:6px; border:1.5px solid #002147; background-color:#002147; color:#FFFFFF; font-size:0.8rem; font-weight:700; cursor:pointer;">Close (Esc)</button>
+        </div>
+        <p style="margin:0 0 8px 0; font-size:0.84rem; line-height:1.55; color:#0B192C; background-color:#FFFFFF;">
+          <strong>1. 100% U.S.-Domiciled VOSB (Zero-FOCI):</strong> <strong>Webcognita LLC</strong> (<code>SAM.gov UEI: EZ34U9KNJA17</code> &bull; <code>CAGE: 4ZCN6</code> &bull; <code>1906 S 6th Ave, Yuma, AZ 85364, USA</code>) is wholly owned and controlled by a U.S. citizen and USMC / U.S. Army Counterintelligence veteran, with zero foreign ownership, control, or subcontracting on U.S. federal or SLED contracts.
+        </p>
+        <p style="margin:0 0 8px 0; font-size:0.84rem; line-height:1.55; color:#0B192C; background-color:#FFFFFF;">
+          <strong>2. Published Open-Science &amp; EAR99 Scope (GenML 2026 — Dec. 15):</strong> In Hebrew international view, this workbench is strictly scoped to published <strong>Open-Science (<code>15 CFR &sect; 734.7</code>, <code>CC BY-NC-SA 4.0</code>: <code>980</code> <code>DOM GraphRAG</code> nodes + <code>W3C PROV-O SHA-256</code> receipts)</strong>; U.S. operator vault planes are automatically hidden.
+        </p>
+        <p style="margin:0; font-size:0.84rem; line-height:1.55; color:#0B192C; background-color:#FFFFFF;">
+          <strong>3. CMMC 2.0 Level 1 Enclave Separation:</strong> Zero <code>ITAR/EAR</code> non-public technical data and zero <code>FCI/CUI</code> (<code>FAR 52.204-21</code>) exist on this public web property or transit international borders.
+        </p>
+      </dialog>
       <p class="eyebrow" data-i18n="eyebrow">S-A-R Standard v2.2 • W3C PROV-O • Zero-Residue Edge AI</p>
       <h1 id="page-title" data-i18n="title">DOM GraphRAG &amp; Sovereign Local Hybrid RAG Workbench</h1>
       <p class="subtitle" data-i18n="subtitle">
@@ -1409,6 +1427,65 @@
         applyLanguage(btn.getAttribute('data-lang'));
       });
     });
+
+    // Hoverable English Statutory Scope Modal on #he-scope-banner (WCAG 1.4.13 Dismissible / Hoverable / Persistent)
+    (function () {
+      var zone = document.getElementById('he-scope-banner');
+      var modal = document.getElementById('hrag-en-statutory-modal');
+      var trigger = document.getElementById('hrag-en-notice-btn');
+      var closeBtn = document.getElementById('hrag-en-statutory-close');
+      if (!zone || !modal || !trigger) return;
+      var openTimer = null, closeTimer = null, pinnedByClick = false;
+      function isOpen() { return modal.matches(':popover-open') || modal.hasAttribute('open'); }
+      function openModal() {
+        clearTimeout(closeTimer);
+        if (!isOpen()) {
+          if (typeof modal.showPopover === 'function') modal.showPopover();
+          else modal.show();
+        }
+      }
+      function scheduleClose() {
+        if (pinnedByClick) return;
+        clearTimeout(openTimer);
+        clearTimeout(closeTimer);
+        closeTimer = setTimeout(function () {
+          if (isOpen() && !pinnedByClick) {
+            if (typeof modal.hidePopover === 'function') modal.hidePopover();
+            else modal.close();
+          }
+        }, 240);
+      }
+      zone.addEventListener('pointerenter', function (e) {
+        if (e.pointerType === 'touch') return;
+        clearTimeout(closeTimer);
+        openTimer = setTimeout(openModal, 120);
+      });
+      zone.addEventListener('pointerleave', function (e) {
+        if (e.pointerType === 'touch') return;
+        scheduleClose();
+      });
+      modal.addEventListener('pointerenter', function () { clearTimeout(closeTimer); });
+      modal.addEventListener('pointerleave', function (e) {
+        if (e.pointerType === 'touch') return;
+        scheduleClose();
+      });
+      trigger.addEventListener('click', function () { pinnedByClick = true; openModal(); });
+      modal.addEventListener('toggle', function (ev) {
+        var nowOpen = ev.newState === 'open';
+        trigger.setAttribute('aria-expanded', String(nowOpen));
+        if (!nowOpen) pinnedByClick = false;
+      });
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+          pinnedByClick = false;
+          if (isOpen()) {
+            if (typeof modal.hidePopover === 'function') modal.hidePopover();
+            else modal.close();
+          }
+          trigger.focus();
+        });
+      }
+    })();
 
     // Voice Dictation (en-US / es-MX / he-IL) for Public DOM GraphRAG
     var pubMicBtn = document.getElementById('pub-mic-btn');
