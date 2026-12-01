@@ -136,70 +136,27 @@ def build_curated_executive_nodes():
             ],
         },
         {
-            "id": "brief-04-project-horizon-grant",
-            "category": "briefs",
-            "badge": "BRIEF 04 • Executive Grant Brief (92 KB)",
-            "dom_path": "Architecture Briefs > Brief 04 > Project Horizon Innovation Fund Grant",
-            "title_en": "Brief 04: Project Horizon — 2026 AWC Innovation Fund Executive Grant Brief ($8,850 One-Time / $0 Recurring)",
-            "title_es": "Informe 04: Proyecto Horizon — Propuesta Ejecutiva Fondo de Innovación AWC 2026 ($8,850)",
-            "answer_en": (
-                "In plain English: Brief 04 is the executive grant proposal ($8,850 one-time hardware investment, $0.00 "
-                "recurring SaaS cost) and 100-Point Rubric Matrix establishing an air-gapped ADA Title II, WCAG 2.2 AA (9:1), "
-                "and WCAG 3.0 APCA optical telemetry testbed at Arizona Western College."
-            ),
-            "answer_es": (
-                "En palabras sencillas: El Informe 04 es la propuesta ejecutiva ($8,850 de inversión única y $0 en costos "
-                "recurrentes SaaS) para establecer un laboratorio aislado (air-gapped) de pruebas ópticas ADA Título II y "
-                "WCAG 3.0 APCA en AWC."
-            ),
-            "keywords": "brief 04 project horizon innovation fund grant 8850 ada title ii wcag 3.0 apca testbed zero recurring saas",
-            "links": [
-                {"label_en": "Download Brief 04 (PDF)", "label_es": "Descargar Informe 04 (PDF)", "url": "/docs/AWC_2026_Innovation_Fund_Project_Horizon_Executive_Memo.pdf"},
-            ],
-        },
-        {
             "id": "brief-05-wcag3-apca-norteno",
             "category": "briefs",
-            "badge": "WHITE PAPER 05 • Optical & Screen-Reader R&D (78 KB)",
-            "dom_path": "Architecture Briefs > White Paper 05 > WCAG 3.0 APCA & Norteño Phonetics",
-            "title_en": "White Paper 05: WCAG 3.0 APCA (100,000+ Lux Desert Sunlight) & Norteño-Spanish Screen-Reader Linting",
-            "title_es": "Documento Técnico 05: WCAG 3.0 APCA (100,000+ Lux) y Lector de Pantalla en Español Norteño",
+            "badge": "METHODOLOGY BRIEF 05 • APCA & Screen-Reader R&D",
+            "dom_path": "Architecture Briefs > Brief 05 > Webcognita Horizon APCA & Bilingual Phonetics",
+            "title_en": "Methodology Brief 05: Webcognita Horizon — Mathematical WCAG 3.0 APCA & Bilingual (en-US / es-MX) Screen-Reader Auditing",
+            "title_es": "Resumen Metodológico 05: Webcognita Horizon — Contraste Matemático WCAG 3.0 APCA y Lector de Pantalla Bilingüe (en-US / es-MX)",
             "answer_en": (
-                "In plain English: White Paper 05 details the optical and linguistic R&D methodology benchmarking "
-                "Bronze/Silver/Gold WCAG 3.0 APCA perceptual contrast (Lc >= 90) and our 9:1 Double-Contrast Guard under "
-                "100,000+ lux Yuma desert sunlight, alongside W3C SKOS Norteño-Spanish .imscc screen-reader phonetic linting "
-                "(preventing English TTS engines from mangling Spanish clinical terminology)."
+                "In plain English: Methodology Brief 05 details Webcognita LLC's pure-software forensic auditing and custom "
+                "remediation methodology uniting mathematical W3C WCAG 3.0 APCA perceptual contrast (SAPC-4g Lc >= 90 Gold Tier) "
+                "with WCAG 3.1.2 bilingual (en-US / es-MX) screen-reader phonetic tagging, Spanish diacritic restoration, and "
+                "math-to-speech conversion."
             ),
             "answer_es": (
-                "En palabras sencillas: El Documento Técnico 05 presenta la metodología óptica y lingüística que valida "
-                "el contraste perceptual WCAG 3.0 APCA y la guardia 9:1 bajo 100,000+ lux de sol en el desierto de Yuma, "
-                "junto con la verificación fonética para lectores de pantalla en español norteño."
+                "En palabras sencillas: El Resumen Metodológico 05 presenta la metodología de software puro de Webcognita LLC "
+                "que une el contraste perceptual matemático WCAG 3.0 APCA (Lc >= 90) con el etiquetado fonético bilingüe "
+                "(en-US / es-MX) y restauración de acentos para lectores de pantalla."
             ),
-            "keywords": "white paper 05 wcag 3.0 apca 100000 lux desert sunlight norteno spanish screen reader linting w3c skos",
+            "keywords": "methodology brief 05 webcognita horizon wcag 3.0 apca sapc-4g bilingual es-mx screen reader phonetics w3c skos",
             "links": [
-                {"label_en": "Download White Paper 05 (PDF)", "label_es": "Descargar Documento 05 (PDF)", "url": "/docs/Project_Horizon_WCAG3_APCA_and_Norteno_ScreenReader_White_Paper.pdf"},
+                {"label_en": "Download Methodology Brief 05 (PDF/UA-1)", "label_es": "Descargar Resumen 05 (PDF/UA-1)", "url": "/docs/Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief.pdf"},
                 {"label_en": "Read Essay 37 (WCAG 3.0 Cognitive Accessibility)", "label_es": "Leer Ensayo 37 (Accesibilidad Cognitiva WCAG 3.0)", "url": "/essays/essay-37-wcag-3-cognitive-accessibility/"},
-            ],
-        },
-        {
-            "id": "brief-06-edge-testbed-specs",
-            "category": "briefs",
-            "badge": "SPEC 06 • Hardware & Telemetry Spec (90 KB)",
-            "dom_path": "Architecture Briefs > Spec 06 > Air-Gapped Edge Testbed",
-            "title_en": "Spec 06: Air-Gapped Edge Testbed & Optical Telemetry Hardware Specifications",
-            "title_es": "Especificación 06: Banco de Pruebas Air-Gapped y Telemetría Óptica",
-            "answer_en": (
-                "In plain English: Spec 06 provides vendor-agnostic engineering specifications for the 16-Core / 64GB DDR5 / "
-                "16GB VRAM air-gapped workstation, dual factory-calibrated 27-inch 4K reference displays, multi-tier mobile "
-                "viewport sandbox, and 100,000+ lux digital photometer."
-            ),
-            "answer_es": (
-                "En palabras sencillas: La Especificación 06 define el hardware agnóstico de proveedor para la estación de "
-                "trabajo aislada (air-gapped), monitores de referencia 4K calibrados y fotómetro de 100,000+ lux."
-            ),
-            "keywords": "spec 06 hardware specifications air-gapped edge testbed photometer 4k reference display",
-            "links": [
-                {"label_en": "Download Spec 06 (PDF)", "label_es": "Descargar Especificación 06 (PDF)", "url": "/docs/Project_Horizon_Vendor-agnostic_Technical_Specs.pdf"},
             ],
         },
         {

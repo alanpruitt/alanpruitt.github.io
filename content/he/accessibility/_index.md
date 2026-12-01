@@ -216,12 +216,12 @@ layout: "single"
     <strong>אינטגרציה רציפה דו-שערית לפני פרסום (Dual-Gate Pre-Push CI): פעילה</strong><br>
     <span style="font-size: 0.8rem;">שער 1: <code dir="ltr">pour_audit.py</code> (<code dir="ltr">WCAG 2.2 AA &bull; 9:1</code>) &nbsp;|&nbsp; שער 2: <code dir="ltr">pdfua_audit.py</code> + <code dir="ltr">veraPDF 1.30.4</code> (<code dir="ltr">ISO 14289-1 PDF/UA-1</code>)</span>
   </div>
-  <span class="ap-ci-pill">PASS &bull; 10/10 PDFs &bull; 106/106 RULES &bull; 0 ERRORS</span>
+  <span class="ap-ci-pill">PASS &bull; 8/8 PDFs &bull; 106/106 RULES &bull; 0 ERRORS</span>
 </div>
 
 ## מחויבות לנגישות דיגיטלית הנדסית (Compliance-as-Code)
 
-אלן פרואיט ("Coach Alan") מתכנן ובונה את `alanpruitt.com`, מאגר 42 המאמרים הדו-לשוניים, 11 יישומי ה-PWA, 419 דפי הקורסים ב-Canvas LMS וכל 10 מאמרי המחקר בפורמט PDF כך שיעמדו באופן דטרמיניסטי **בשני** תקני הנגישות המובילים בעולם (הן בתאימות לתקני ארה"ב והן לתקן הבינלאומי המקביל לת"י 5568 / EN 301 549):
+אלן פרואיט ("Coach Alan") מתכנן ובונה את `alanpruitt.com`, מאגר 42 המאמרים הדו-לשוניים, 11 יישומי ה-PWA, 419 דפי הקורסים ב-Canvas LMS וכל 8 מאמרי המחקר בפורמט PDF כך שיעמדו באופן דטרמיניסטי **בשני** תקני הנגישות המובילים בעולם (הן בתאימות לתקני ארה"ב והן לתקן הבינלאומי המקביל לת"י 5568 / EN 301 549):
 
 * **תקן ADA Title II (`28 CFR Part 35`) וסעיף 508 הפדרלי (`Section 508`)**
 * **תקן WCAG 2.2 רמה AA (מגן ניגודיות כפולה `9:1`) ונגישות קוגניטיבית WCAG 3.0 APCA**
@@ -270,19 +270,9 @@ layout: "single"
         <td><a href="/docs/AWC_WPE_Novel_100_Level_Curriculum_Proposal_Portfolio.pdf" download="AWC_WPE_Novel_100_Level_Curriculum_Proposal_Portfolio_PDFUA1.pdf" class="ap-dl-btn">הורדת תיק קורסים 03 PDF/UA-1</a></td>
       </tr>
       <tr>
-        <th scope="row">מזכר 04: קרן החדשנות 2026 — Project Horizon</th>
-        <td><span class="ap-pass-pill">PASS &bull; 106/106 &bull; 0 ERRORS</span><br><code dir="ltr">sha256:3f2281117063</code></td>
-        <td><a href="/docs/AWC_2026_Innovation_Fund_Project_Horizon_Executive_Memo.pdf" download="AWC_2026_Innovation_Fund_Project_Horizon_Executive_Memo_PDFUA1.pdf" class="ap-dl-btn">הורדת מזכר 04 PDF/UA-1</a></td>
-      </tr>
-      <tr>
-        <th scope="row">נייר עמדה 05: WCAG 3.0 APCA (100k+ Lux) ולינטינג לקוראי מסך</th>
-        <td><span class="ap-pass-pill">PASS &bull; 106/106 &bull; 0 ERRORS</span><br><code dir="ltr">sha256:ddbf8b0611b4</code></td>
-        <td><a href="/docs/Project_Horizon_WCAG3_APCA_and_Norteno_ScreenReader_White_Paper.pdf" download="Project_Horizon_WCAG3_APCA_and_Norteno_ScreenReader_White_Paper_PDFUA1.pdf" class="ap-dl-btn">הורדת נייר עמדה 05 PDF/UA-1</a></td>
-      </tr>
-      <tr>
-        <th scope="row">מפרט 06: מעבדת Edge מבודדת וטלמטריה אופטית</th>
-        <td><span class="ap-pass-pill">PASS &bull; 106/106 &bull; 0 ERRORS</span><br><code dir="ltr">sha256:41e5b6b18d84</code></td>
-        <td><a href="/docs/Project_Horizon_Vendor-agnostic_Technical_Specs.pdf" download="Project_Horizon_Vendor-agnostic_Technical_Specs_PDFUA1.pdf" class="ap-dl-btn">הורדת מפרט 06 PDF/UA-1</a></td>
+        <th scope="row">מסמך מתודולוגיה 05: Webcognita Horizon APCA ודו-לשוניות</th>
+        <td><span class="ap-pass-pill">PASS &bull; 106/106 &bull; 0 ERRORS</span><br><code dir="ltr">sha256:aa973338c934</code></td>
+        <td><a href="/docs/Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief.pdf" download="Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief_PDFUA1.pdf" class="ap-dl-btn">הורדת מסמך 05 PDF/UA-1</a></td>
       </tr>
       <tr>
         <th scope="row">אוגדן 07: יומן מחקר ראשי 2026 (36 עמודים)</th>

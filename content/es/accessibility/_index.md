@@ -150,12 +150,12 @@ layout: "single"
     <strong>Integración Continua de Accesibilidad (Pre-Push CI): ACTIVA</strong><br>
     <span style="font-size: 0.8rem;">Compuerta 1: <code>pour_audit.py</code> (WCAG 2.2 AA &bull; 9:1) &nbsp;|&nbsp; Compuerta 2: <code>pdfua_audit.py</code> + <code>veraPDF 1.30.4</code> (ISO 14289-1 PDF/UA-1)</span>
   </div>
-  <span class="ap-ci-pill">APROBADO &bull; 10/10 PDFs &bull; 106/106 REGLAS &bull; 0 ERRORES</span>
+  <span class="ap-ci-pill">APROBADO &bull; 8/8 PDFs &bull; 106/106 REGLAS &bull; 0 ERRORES</span>
 </div>
 
 ## Compromiso con la Accesibilidad Digital de Doble Compuerta
 
-Alan Pruitt ("Coach Alan") audita y compila `alanpruitt.com`, sus 42 ensayos bilingües, 11 aplicaciones PWA, 419 páginas HTML en Canvas LMS y las 10 publicaciones técnicas en PDF bajo validación automatizada previa a cada despliegue:
+Alan Pruitt ("Coach Alan") audita y compila `alanpruitt.com`, sus 42 ensayos bilingües, 11 aplicaciones PWA, 419 páginas HTML en Canvas LMS y las 8 publicaciones técnicas en PDF bajo validación automatizada previa a cada despliegue:
 
 * **Título II de la ADA (`28 CFR Parte 35`) y Sección 508 Federal (`36 CFR Parte 1194`)**
 * **WCAG 2.2 Nivel AA (`Guardia de Doble Contraste 9:1`) y Accesibilidad Cognitiva WCAG 3.0** (*En palabras sencillas* / paridad Norteño-Español)
@@ -202,19 +202,9 @@ Alan Pruitt ("Coach Alan") audita y compila `alanpruitt.com`, sus 42 ensayos bil
         <td><a href="/docs/AWC_WPE_Novel_100_Level_Curriculum_Proposal_Portfolio.pdf" download="AWC_WPE_Novel_100_Level_Curriculum_Proposal_Portfolio_PDFUA1.pdf" class="ap-dl-btn">Descargar Portafolio 03 PDF/UA-1</a></td>
       </tr>
       <tr>
-        <th scope="row">Informe 04: Project Horizon Fondo de Innovación AWC 2026</th>
-        <td><span class="ap-pass-pill">APROBADO &bull; 106/106 &bull; 0 ERRORES</span><br><code>sha256:3f2281117063</code></td>
-        <td><a href="/docs/AWC_2026_Innovation_Fund_Project_Horizon_Executive_Memo.pdf" download="AWC_2026_Innovation_Fund_Project_Horizon_Executive_Memo_PDFUA1.pdf" class="ap-dl-btn">Descargar Informe 04 PDF/UA-1</a></td>
-      </tr>
-      <tr>
-        <th scope="row">White Paper 05: WCAG 3.0 APCA (100k+ Lux) y Norteño Linting</th>
-        <td><span class="ap-pass-pill">APROBADO &bull; 106/106 &bull; 0 ERRORES</span><br><code>sha256:ddbf8b0611b4</code></td>
-        <td><a href="/docs/Project_Horizon_WCAG3_APCA_and_Norteno_ScreenReader_White_Paper.pdf" download="Project_Horizon_WCAG3_APCA_and_Norteno_ScreenReader_White_Paper_PDFUA1.pdf" class="ap-dl-btn">Descargar White Paper 05 PDF/UA-1</a></td>
-      </tr>
-      <tr>
-        <th scope="row">Especificación 06: Banco de Pruebas Edge Aislado</th>
-        <td><span class="ap-pass-pill">APROBADO &bull; 106/106 &bull; 0 ERRORES</span><br><code>sha256:41e5b6b18d84</code></td>
-        <td><a href="/docs/Project_Horizon_Vendor-agnostic_Technical_Specs.pdf" download="Project_Horizon_Vendor-agnostic_Technical_Specs_PDFUA1.pdf" class="ap-dl-btn">Descargar Especificación 06 PDF/UA-1</a></td>
+        <th scope="row">Resumen Metodológico 05: Webcognita Horizon APCA y Bilingüe</th>
+        <td><span class="ap-pass-pill">APROBADO &bull; 106/106 &bull; 0 ERRORES</span><br><code>sha256:aa973338c934</code></td>
+        <td><a href="/docs/Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief.pdf" download="Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief_PDFUA1.pdf" class="ap-dl-btn">Descargar Resumen 05 PDF/UA-1</a></td>
       </tr>
       <tr>
         <th scope="row">Compendio 07: Bitácora Maestra de Investigación 2026 (36 págs.)</th>

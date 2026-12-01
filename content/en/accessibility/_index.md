@@ -150,12 +150,12 @@ layout: "single"
     <strong>Dual-Gate Pre-Push Accessibility CI: ACTIVE</strong><br>
     <span style="font-size: 0.8rem;">Gate 1: <code>pour_audit.py</code> (WCAG 2.2 AA &bull; 9:1) &nbsp;|&nbsp; Gate 2: <code>pdfua_audit.py</code> + <code>veraPDF 1.30.4</code> (ISO 14289-1 PDF/UA-1)</span>
   </div>
-  <span class="ap-ci-pill">PASS &bull; 10/10 PDFs &bull; 106/106 RULES &bull; 0 ERRORS</span>
+  <span class="ap-ci-pill">PASS &bull; 8/8 PDFs &bull; 106/106 RULES &bull; 0 ERRORS</span>
 </div>
 
 ## Commitment to Dual-Gate Digital Accessibility
 
-Alan Pruitt ("Coach Alan") engineers `alanpruitt.com`, its 42 bilingual essays, 11 companion Progressive Web Apps, 419 Canvas LMS HTML course files, and all 10 published research PDFs to satisfy **both** web and document civil-rights standards deterministically prior to deployment:
+Alan Pruitt ("Coach Alan") engineers `alanpruitt.com`, its 42 bilingual essays, 11 companion Progressive Web Apps, 419 Canvas LMS HTML course files, and all 8 published research PDFs to satisfy **both** web and document civil-rights standards deterministically prior to deployment:
 
 * **DOJ ADA Title II Final Rule (`28 CFR Part 35`) & Revised Federal Section 508 (`36 CFR Part 1194`)**
 * **WCAG 2.2 Level AA (`9:1 Double-Contrast Guard`) & WCAG 3.0 APCA / Cognitive Accessibility** (*In Plain English* / Norteño-Spanish parity)
@@ -204,19 +204,9 @@ Conventional "Tagged PDF" exports routinely pass Adobe Acrobat's 32-item heurist
         <td><a href="/docs/AWC_WPE_Novel_100_Level_Curriculum_Proposal_Portfolio.pdf" download="AWC_WPE_Novel_100_Level_Curriculum_Proposal_Portfolio_PDFUA1.pdf" class="ap-dl-btn">Download Portfolio 03 PDF/UA-1</a></td>
       </tr>
       <tr>
-        <th scope="row">Brief 04: Project Horizon 2026 AWC Innovation Fund Memo</th>
-        <td><span class="ap-pass-pill">PASS &bull; 106/106 &bull; 0 ERRORS</span><br><code>sha256:3f2281117063</code></td>
-        <td><a href="/docs/AWC_2026_Innovation_Fund_Project_Horizon_Executive_Memo.pdf" download="AWC_2026_Innovation_Fund_Project_Horizon_Executive_Memo_PDFUA1.pdf" class="ap-dl-btn">Download Brief 04 PDF/UA-1</a></td>
-      </tr>
-      <tr>
-        <th scope="row">White Paper 05: WCAG 3.0 APCA (100k+ Lux) &amp; Norte&ntilde;o Linting</th>
-        <td><span class="ap-pass-pill">PASS &bull; 106/106 &bull; 0 ERRORS</span><br><code>sha256:ddbf8b0611b4</code></td>
-        <td><a href="/docs/Project_Horizon_WCAG3_APCA_and_Norteno_ScreenReader_White_Paper.pdf" download="Project_Horizon_WCAG3_APCA_and_Norteno_ScreenReader_White_Paper_PDFUA1.pdf" class="ap-dl-btn">Download White Paper 05 PDF/UA-1</a></td>
-      </tr>
-      <tr>
-        <th scope="row">Spec 06: Air-Gapped Edge Testbed &amp; Optical Telemetry Specs</th>
-        <td><span class="ap-pass-pill">PASS &bull; 106/106 &bull; 0 ERRORS</span><br><code>sha256:41e5b6b18d84</code></td>
-        <td><a href="/docs/Project_Horizon_Vendor-agnostic_Technical_Specs.pdf" download="Project_Horizon_Vendor-agnostic_Technical_Specs_PDFUA1.pdf" class="ap-dl-btn">Download Spec 06 PDF/UA-1</a></td>
+        <th scope="row">Methodology Brief 05: Webcognita Horizon APCA &amp; Bilingual Auditing</th>
+        <td><span class="ap-pass-pill">PASS &bull; 106/106 &bull; 0 ERRORS</span><br><code>sha256:aa973338c934</code></td>
+        <td><a href="/docs/Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief.pdf" download="Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief_PDFUA1.pdf" class="ap-dl-btn">Download Brief 05 PDF/UA-1</a></td>
       </tr>
       <tr>
         <th scope="row">Compendium 07: Master Research Log 2026 Compendium (36 pp.)</th>
