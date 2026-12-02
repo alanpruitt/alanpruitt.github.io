@@ -47,8 +47,9 @@ jobs:
         run: |
           mkdir -p public
           cp -r essays public/ 2>/dev/null || true
+          find public/essays -maxdepth 1 -name '*.md' -delete 2>/dev/null || true
           cp -r articles public/ 2>/dev/null || true
-          hugo --minify
+          hugo --minify --buildFuture
           mkdir -p public/.well-known
           cp static/.well-known/security.txt public/.well-known/security.txt
           touch public/.nojekyll

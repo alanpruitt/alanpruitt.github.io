@@ -14,7 +14,7 @@
       {{- if eq .Language.Lang "en" -}}{{- $defaultHref = .Permalink -}}{{- end -}}
     <xhtml:link
                 rel="alternate"
-                hreflang="{{ if eq .Language.Lang "es" }}es-MX{{ else }}en-US{{ end }}"
+                hreflang="{{ if eq .Language.Lang "es" }}es-MX{{ else if eq .Language.Lang "he" }}he-IL{{ else }}en-US{{ end }}"
                 href="{{ .Permalink }}"
                 />
     {{- end }}

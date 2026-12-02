@@ -14,6 +14,7 @@ Disallow: /distribution/
 Disallow: /research-log/entries-archive.html
 Disallow: /tests/
 Disallow: /template.html
+Disallow: /*.md$
 
 User-agent: OAI-SearchBot
 Allow: /

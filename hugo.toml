@@ -75,7 +75,7 @@ defaultContentLanguageInSubdir = false
 [outputs]
   home = ["HTML", "JSON", "RSS"]
   page = ["HTML"]
-  section = ["HTML", "RSS"]
+  section = ["HTML"]
 
 [markup.goldmark.renderer]
   unsafe = true
