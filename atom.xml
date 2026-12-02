@@ -3,11 +3,18 @@
   <title>Alan Pruitt — Curriculum-as-Code, Digital Accessibility &amp; Sovereign Edge AI Essays</title>
   <link href="https://alanpruitt.com/atom.xml" rel="self" />
   <link href="https://alanpruitt.com/" />
-  <updated>2026-11-25T15:00:00.000Z</updated>
+  <updated>2026-12-02T14:45:00.000Z</updated>
   <id>https://alanpruitt.com/</id>
   <author>
     <name>Alan Pruitt</name>
   </author>
+  <entry>
+    <title>Essay 43: What If I Waited Months to Prototype? – Rapid Sovereign Edge AI &amp; Deterministic AI Solution Architecture on Air-Gapped Apple Silicon</title>
+    <link href="https://alanpruitt.com/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon/" />
+    <id>https://alanpruitt.com/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon/</id>
+    <updated>2026-12-02T14:45:00.000Z</updated>
+    <summary>How I combined agentic CLI/IDE orchestration with local Google Gemma 4 inference on air-gapped Apple Silicon (M1/M2) to ship a zero-login, Section 508 &amp; 9:1 ADA Title II compliant Progressive Web Application in a single sprint.</summary>
+  </entry>
   <entry>
     <title>Essay 42: What If I Didn&apos;t Log the Telemetry? – Automating ADA Title II, Section 508, and Super Intelligence (SI / AI) Compliance-as-Code</title>
     <link href="https://alanpruitt.com/essays/essay-42-compliance-as-code-and-master-research-log/" />

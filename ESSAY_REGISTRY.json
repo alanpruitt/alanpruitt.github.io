@@ -1,10 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-02T14:18:54Z",
-  "published_count": 42,
-  "max_published_number": 42,
+  "generated_at": "2026-12-02T14:54:38Z",
+  "published_count": 43,
+  "max_published_number": 43,
   "staged_numbers": [
-    43,
     44,
     45,
     46,
@@ -17,16 +16,6 @@
   ],
   "next_new_essay_number": 53,
   "staged_essays": [
-    {
-      "essay_number": 43,
-      "status": "staged",
-      "title": "Essay 43: What If I Waited Months to Prototype? – Rapid Sovereign Edge AI & Deterministic AI Solution Architecture on Air-Gapped Apple Silicon",
-      "slug": "essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon",
-      "staged_file": "docs/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon.md",
-      "substack_kit": "docs/essays/essay-43-substack.md",
-      "linkedin_kit": "docs/essays/essay-43-linkedin.md",
-      "word_count": 1904
-    },
     {
       "essay_number": 44,
       "status": "staged",
@@ -706,6 +695,20 @@
       "linkedin_kit": "content/en/distribution/essay-42-linkedin.md",
       "substack_live_url": null,
       "word_count": 1262
+    },
+    {
+      "essay_number": 43,
+      "status": "published",
+      "title": "Essay 43: What If I Waited Months to Prototype? – Rapid Sovereign Edge AI & Deterministic AI Solution Architecture on Air-Gapped Apple Silicon",
+      "date": "2026-12-02",
+      "slug": "essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon",
+      "canonical_url": "https://alanpruitt.com/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon/",
+      "en_file": "content/en/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon.md",
+      "es_file": "content/es/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon.md",
+      "substack_kit": "content/en/distribution/essay-43-substack.md",
+      "linkedin_kit": "content/en/distribution/essay-43-linkedin.md",
+      "substack_live_url": null,
+      "word_count": 1904
     }
   ]
 }

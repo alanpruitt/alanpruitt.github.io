@@ -536,7 +536,7 @@ function run() {
   // 2. Run Hugo SSG (--minify --noBuildLock) so canonical Hugo layouts, bilingual sitemaps, and index.xml win
   const hugoBin = existsSync('/opt/homebrew/bin/hugo') ? '/opt/homebrew/bin/hugo' : 'hugo';
   console.log(`[*] Running Hugo SSG (${hugoBin} --minify --noBuildLock)...`);
-  execFileSync(hugoBin, ['--minify', '--noBuildLock'], { cwd: DIST_DIR, stdio: 'inherit' });
+  execFileSync(hugoBin, ['--minify', '--buildFuture', '--noBuildLock'], { cwd: DIST_DIR, stdio: 'inherit' });
   cpSync(resolve(DIST_DIR, 'public'), DIST_DIR, { recursive: true });
 
   // 2b. Refresh Sequential Essay Registry & Substack Parity Ledger
