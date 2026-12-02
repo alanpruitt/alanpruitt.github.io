@@ -8,6 +8,7 @@ description: "A Solution Architecture field report on rapid Sovereign Edge AI (1
 summary: "How I combined agentic CLI/IDE orchestration with local Google Gemma 4 inference on air-gapped Apple Silicon (M1/M2) to ship a zero-login, Section 508 & 9:1 ADA Title II compliant Progressive Web Application in a single sprint."
 translationKey: "essay-43"
 slug: "essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon"
+substack_url: "https://alanpruitt.substack.com/p/essay-43-what-if-i-waited-months"
 categories: ["sovereign-edge-ai", "ada-title-ii", "workforce-ai-literacy"]
 tags: ["Sovereign Edge AI (15 U.S.C. 9401(3))", "15 U.S.C. 9401(3)", "Solution Architecture", "Enterprise Architecture", "Google Gemma 4", "Apple Silicon", "Air-Gapped AI", "Section 508 Compliance", "ADA Title II", "gail2026.dev", "NSF TechAccess: AI-Ready America", "U.S. DOL ETA Advisory TEN No. 07-25", "Curriculum-as-Code (CaC)", "Digital Accessibility"]
 aliases:

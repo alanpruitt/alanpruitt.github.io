@@ -8,6 +8,7 @@ description: "Reporte técnico sobre prototipado EdTech rápido combinando Googl
 summary: "Cómo combiné Google Antigravity CLI/IDE con mi entorno local Google Gemma 4 / Gemini en Apple Silicon aislado (M1/M2) para transformar una brecha curricular en tiempo real en gail2026.dev — una PWA gratuita ($0 ZTC) con contraste 9:1 — en una sola jornada."
 translationKey: "essay-43"
 slug: "essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon"
+substack_url: "https://alanpruitt.substack.com/p/essay-43-what-if-i-waited-months"
 categories: ["curriculum-as-code", "sovereign-edge-ai", "ada-title-ii"]
 tags: ["Antigravity CLI", "Antigravity IDE", "Gemma 4", "Google Gemma 4", "Apple Silicon", "IA Soberana", "Prototipado Rápido", "EdTech", "gail2026.dev", "Curriculum-as-Code", "NSF TechAccess: AI-Ready America", "U.S. DOL ETA Advisory TEN No. 07-25", "Curriculum-as-Code (CaC)", "Digital Accessibility"]
 keywords:

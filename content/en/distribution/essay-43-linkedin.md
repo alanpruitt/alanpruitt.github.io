@@ -62,11 +62,12 @@ Swipe the PDF below and check the first comment for the live GAIL 2026 Edge PWA 
 Explore Essay 43 ("What If I Waited Months to Prototype?") and test the live zero-login 4-Tier Edge PWA:
 
 • Canonical Essay 43 (alanpruitt.com): https://alanpruitt.com/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon/
+• Substack Newsletter Edition: https://alanpruitt.substack.com/p/essay-43-what-if-i-waited-months
 • Live GAIL 2026 4-Tier Edge PWA ($0 ZTC • 9:1 WCAG 2.2 AA): https://gail2026.dev/
 • Canonical SSoT JSON Endpoint (v1.3.0): https://alanpruitt.com/data/gail2026.json
 • Spanish Canonical Edition (ES): https://alanpruitt.com/es/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon/
-• Curriculum-as-Code (2018–2026) Origin Hub: https://alanpruitt.com/curriculum-as-code/
-• Webcognita LLC (VOSB • UEI: EZ34U9KNJA17 • CAGE: 4ZCN6) Federal Capabilities Statement: https://www.webcognita.com/capabilities-statement.html
+• Curriculum-as-Code (2018-2026) Origin Hub: https://alanpruitt.com/curriculum-as-code/
+• Webcognita LLC (Small Business • VOSB • UEI: EZ34U9KNJA17 • CAGE: 4ZCN6) Federal Capabilities Statement: https://www.webcognita.com/capabilities-statement.html
 ```
 
 ---
@@ -99,6 +100,7 @@ Inspect the attached Capabilities Statement. Direct links to Technical Brief 43 
 Technical Brief 43 & live zero-PII demonstration links:
 
 • Technical Essay 43 (EN + Español): https://alanpruitt.com/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon/
+• Substack Newsletter Edition: https://alanpruitt.substack.com/p/essay-43-what-if-i-waited-months
 • Live GAIL 2026 4-Tier Edge PWA ($0 ZTC • WCAG 2.2 AA 9:1): https://gail2026.dev/
 • Webcognita LLC 1-Page Tagged PDF/UA Capabilities Statement (UEI: EZ34U9KNJA17 • CAGE: 4ZCN6 • AZ SOS Trade Name #9260023): https://www.webcognita.com/capabilities-statement.html
 ```
