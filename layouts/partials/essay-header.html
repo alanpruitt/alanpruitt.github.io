@@ -9,7 +9,7 @@
 {{ $yearStr := .Date.Format "2006" }}
 {{ $apaDate := .Date.Format "2006, January 2" }}
 {{ $inText := printf "(Pruitt, %s)" $yearStr }}
-{{ $fullRef := printf "Pruitt, A. (%s). %s. In Curriculum-as-Code & Sovereign AI Strategy Essays. %s" $apaDate .Title .Permalink }}
+{{ $fullRef := printf "Pruitt, A. (%s). %s. In Curriculum-as-Code, Digital Accessibility & Sovereign Edge AI Essays. %s" $apaDate .Title .Permalink }}
 {{ $combinedCopy := printf "In-Text Citation (APA 7): %s\nAPA 7 Reference: %s" $inText $fullRef }}
 {{ $citeLabel := cond (eq .Lang "es") "Citar APA 7" "Cite APA 7" }}
 {{ $hideLabel := cond (eq .Lang "es") "Ocultar APA 7" "Hide APA 7" }}

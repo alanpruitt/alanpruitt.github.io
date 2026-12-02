@@ -4,15 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="CzTdgB5WJ_UjWFg7HpV9VOOACNmsgHQP1mFMI2b_tls" />
-    <title>{{ .Title }} | Alan Pruitt (Coach Alan) — Curriculum Architect &amp; Sovereign AI Strategist</title>
+    <title>{{ .Title }} | Alan Pruitt — Curriculum-as-Code, Digital Accessibility &amp; Sovereign Edge AI</title>
     <meta name="description" content="{{ .Description | default .Summary }}">
-    <meta name="keywords" content="Alan Pruitt, Coach Alan, Curriculum-as-Code, S-A-R Standard, U.S. DOL ETA Advisory TEN No. 07-25 AI Literacy Framework, Automated WCAG 2.2 AA 9:1 Double-Contrast Guard, WCAG 3.0 Cognitive Accessibility Continuous Integration for Higher Education, ADA Title II Compliance, NSF TechAccess: AI-Ready America, NSF AI-Ready America Enabling Resource, K-16 Dual-Enrollment Deliverables, $0 ZTC OER, Non-Competing 50-State Enabling Resource, Webcognita LLC VOSB, SAM.gov UEI EZ34U9KNJA17, CAGE 4ZCN6, Air-Gapped Sovereign Edge AI, Google Gemma 4 Carbon 4, Google Antigravity Gemini 4 Neon, Google Gemini Certified Faculty, Google AI Professional Certificate, Google Cloud Launchpad for Veterans, The University of Arizona Designated Campus Colleague DCC, Arizona Western College, The Clinical Framing Protocol, Pattern Rule Solve, 2025 US SBA Veteran Champion, 2023 MBDA Advocate of the Year, 2021 NADO Impact Award, USMC Counterintelligence Veteran, {{ .Title }}">
+    {{- $essayKw := .Params.keywords | default .Site.Params.defaultKeywords -}}
+    <meta name="keywords" content="{{ delimit $essayKw ", " }}, Alan Pruitt, Webcognita LLC, Curriculum-as-Code (CaC), Compliance-as-Code, Digital Accessibility, ADA Title II, Section 508, WCAG 2.2 AA, WCAG 3.0 APCA, ISO 14289-1 (PDF/UA-1), Sovereign Edge AI (15 U.S.C. 9401(3)), Local Hybrid RAG, SQLite FTS5, BM25, Reciprocal Rank Fusion, Knowledge Graphs, Python, GraphQL, Antigravity CLI, Open Educational Resources (OER), Zero Textbook Cost (ZTC), Canvas LMS, U.S. DOL ETA TEN No. 07-25, NSF TechAccess (NSF 26-508), Veteran-Owned Small Business (VOSB), Small Business (SB), SAM.gov UEI EZ34U9KNJA17, CAGE 4ZCN6, Yuma, Arizona, {{ .Title }}">
     <meta name="author" content="Alan Pruitt">
     <link rel="canonical" href="{{ .Permalink }}">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%230B192C'/></svg>">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="me" href="https://orcid.org/0009-0002-5038-7111">
+    <link rel="me" href="https://zenodo.org/communities/curriculum-as-code">
+    <link rel="me" href="https://zenodo.org/communities/webcognita">
     <link rel="me" href="https://www.linkedin.com/in/alanpruitt/">
     <link rel="me" href="https://github.com/alanpruitt">
+    <link rel="me" href="https://me.developers.google.com/u/alanpruitt">
     <link rel="me" href="https://substack.com/@alanpruitt/">
     <link rel="me" href="https://alanpruitt.substack.com/">
     <link rel="me" href="https://www.webcognita.com/">
@@ -29,20 +34,20 @@
       "mainEntityOfPage": {{ .Permalink | jsonify }},
       {{ with .Params.substack_url }}"sameAs": {{ . | jsonify }},{{ end }}
       "inLanguage": "{{ .Lang | default "en" }}",
-      "keywords": [
-        "Curriculum-as-Code (S-A-R Standard)",
-        "U.S. DOL ETA Advisory TEN No. 07-25 AI Literacy Framework",
-        "Automated WCAG 2.2 AA (9:1 Double-Contrast Guard) & WCAG 3.0 Cognitive Accessibility Continuous Integration for Higher Education",
-        "NSF TechAccess: AI-Ready America",
-        "NSF AI-Ready America Enabling Resource & K–16 Dual-Enrollment Deliverables",
-        "Non-Competing 50-State Enabling Resource",
-        "Air-Gapped Sovereign Edge AI (Google Gemma 4 / Carbon 4 & Clean-Room Gemini 4 Neon)",
-        "Webcognita LLC (VOSB • SAM.gov UEI: EZ34U9KNJA17 • CAGE: 4ZCN6)"
-      ],
+      "keywords": {{ ($essayKw | default (slice "Curriculum-as-Code (CaC)" "Compliance-as-Code" "Digital Accessibility" "ADA Title II (28 CFR Part 35)" "Section 508" "WCAG 2.2 AA" "WCAG 3.0 APCA" "ISO 14289-1 (PDF/UA-1)" "Sovereign Edge AI (15 U.S.C. 9401(3))" "Local Hybrid RAG" "SQLite FTS5 BM25 Reciprocal Rank Fusion" "U.S. DOL ETA TEN No. 07-25" "NSF TechAccess (NSF 26-508)" "Webcognita LLC (Small Business • VOSB • UEI: EZ34U9KNJA17 • CAGE: 4ZCN6)")) | jsonify | safeJS }},
       "about": [
         {
           "@type": "Thing",
-          "name": "Curriculum-as-Code (S-A-R Standard — Scalable / Auditable / Repeatable)"
+          "name": "Curriculum-as-Code (CaC) & S-A-R Standard (DOI: 10.5281/zenodo.24170270)",
+          "sameAs": "https://doi.org/10.5281/zenodo.24170270"
+        },
+        {
+          "@type": "Thing",
+          "name": "Digital Accessibility: ADA Title II (28 CFR Part 35), Section 508, WCAG 2.2 AA (9:1), WCAG 3.0 APCA & ISO 14289-1 (PDF/UA-1)"
+        },
+        {
+          "@type": "Thing",
+          "name": "Sovereign Edge AI (15 U.S.C. 9401(3)) & Local Hybrid RAG (SQLite FTS5 / BM25 / Reciprocal Rank Fusion / DOM GraphRAG)"
         },
         {
           "@type": "Thing",
@@ -51,20 +56,8 @@
         },
         {
           "@type": "Thing",
-          "name": "Automated WCAG 2.2 AA (9:1 Double-Contrast Guard) & WCAG 3.0 Cognitive Accessibility Continuous Integration for Higher Education"
-        },
-        {
-          "@type": "Thing",
-          "name": "NSF TechAccess: AI-Ready America",
+          "name": "NSF TechAccess: AI-Ready America (NSF 26-508) — Non-Competing 50-State Enabling Partner",
           "sameAs": "https://www.nsf.gov/funding/initiatives/ai-ready"
-        },
-        {
-          "@type": "Thing",
-          "name": "NSF AI-Ready America Enabling Resource & K–16 Dual-Enrollment Deliverables"
-        },
-        {
-          "@type": "Thing",
-          "name": "Non-Competing 50-State Enabling Resource"
         }
       ],
       "author": {
@@ -72,14 +65,16 @@
         "@id": "https://alanpruitt.com/#person",
         "name": "Alan Pruitt",
         "jobTitle": [
-          "Founder, Principal & Chief Curriculum Architect — Webcognita LLC (VOSB)",
-          "Exercise Science Adjunct Faculty (Contract-Only / Stipend-Only) — Arizona Western College",
-          "Generative AI Strategist & Designated Campus Colleague (Strictly Volunteer / Unpaid) — The University of Arizona"
+          "Founder & Principal Consultant | Webcognita LLC (Small Business • VOSB • SAM.gov Self-Certified • UEI: EZ34U9KNJA17 • CAGE: 4ZCN6)",
+          "Adjunct Faculty (WPE Program) & Curriculum Architect (100% Online / Asynchronous) | Arizona Western College (HSI)",
+          "Designated Campus Colleague (DCC) & Generative AI Strategist | The University of Arizona (Yuma Campus)"
         ],
         "url": "https://alanpruitt.com/",
         "sameAs": [
+          "https://orcid.org/0009-0002-5038-7111",
           "https://www.linkedin.com/in/alanpruitt/",
           "https://www.webcognita.com/",
+          "https://www.webcognita.com/capabilities-statement.html",
           "https://substack.com/@alanpruitt/",
           "https://alanpruitt.substack.com/",
           "https://github.com/alanpruitt"

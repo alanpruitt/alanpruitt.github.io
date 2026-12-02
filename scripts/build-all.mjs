@@ -100,8 +100,57 @@ function renderMarkdown(md) {
     }).join('\n');
 }
 
+const DEFAULT_SEO_KEYWORDS = [
+  'Alan Pruitt',
+  'Webcognita LLC',
+  'Curriculum-as-Code (CaC)',
+  'Compliance-as-Code',
+  'Systems Architecture',
+  'EdTech Strategy',
+  'Generative AI Strategy',
+  'Google Gemini Certified Faculty',
+  'Digital Accessibility',
+  'ADA Title II',
+  'Section 508',
+  'WCAG 2.2 AA',
+  'WCAG 3.0 APCA',
+  'ISO 14289-1 (PDF/UA-1)',
+  'Accessibility Auditing',
+  'CI/CD Compliance',
+  'Zero-Drift Engineering',
+  'Sovereign Edge AI (15 U.S.C. 9401(3))',
+  'Local Hybrid RAG',
+  'SQLite FTS5',
+  'BM25',
+  'Reciprocal Rank Fusion',
+  'Knowledge Graphs',
+  'Python',
+  'GraphQL',
+  'Markdown',
+  'GitHub',
+  'Antigravity CLI',
+  'Open Educational Resources (OER)',
+  'Zero Textbook Cost (ZTC)',
+  'Kinesiology',
+  'Exercise Science',
+  'Canvas LMS',
+  'Nutritional Sciences',
+  'Culinary Medicine',
+  'USDA FoodData Central',
+  'Workforce AI Readiness',
+  'U.S. DOL ETA TEN No. 07-25',
+  'NSF TechAccess (NSF 26-508)',
+  'Veteran-Owned Small Business (VOSB)',
+  'Small Business (SB)',
+  'Federal Contracting (GovCon)',
+  'SLED Procurement',
+  'GSA SmartPay 3',
+  'Yuma, Arizona'
+];
+
 function generateStaticHtml(article) {
-  const { title, summary, canonicalUrl, body } = article;
+  const { title, summary, canonicalUrl, body, keywords } = article;
+  const kwList = Array.from(new Set([...(Array.isArray(keywords) ? keywords : []), ...DEFAULT_SEO_KEYWORDS]));
   
   // Split at the Academic Citation & Attribution section header to isolate it
   const parts = body.split(/(?:##\s+Academic Citation|##\s+Citación\s+Académica)/i);
@@ -117,8 +166,10 @@ function generateStaticHtml(article) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${escapeXml(title)} | Coach Alan</title>
+  <title>${escapeXml(title)} | Alan Pruitt — Curriculum-as-Code, Digital Accessibility &amp; Sovereign Edge AI</title>
   <meta name="description" content="${escapeXml(summary || title)}">
+  <meta name="keywords" content="${escapeXml(kwList.join(', '))}">
+  <meta name="author" content="Alan Pruitt">
   <link rel="canonical" href="${canonicalUrl}">
   
   <!-- Feed Discovery -->
@@ -291,7 +342,7 @@ function buildAtom(essays) {
 
   return `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Alan Pruitt (Coach Alan) — Curriculum-as-Code &amp; Sovereign AI Essays</title>
+  <title>Alan Pruitt — Curriculum-as-Code, Digital Accessibility &amp; Sovereign Edge AI Essays</title>
   <link href="${SITE_ORIGIN}/atom.xml" rel="self" />
   <link href="${SITE_ORIGIN}/" />
   <updated>${updated}</updated>
@@ -315,9 +366,9 @@ function buildRss(essays) {
   return `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Coach Alan Pruitt — Essays &amp; Curriculum Architecture</title>
+    <title>Alan Pruitt — Curriculum-as-Code, Digital Accessibility &amp; Sovereign Edge AI</title>
     <link>${SITE_ORIGIN}</link>
-    <description>Algorithmic pedagogy, curriculum architecture, and generative AI strategy.</description>
+    <description>Curriculum-as-Code (CaC), Digital Accessibility (ADA Title II / Section 508 / WCAG 2.2 AA / PDF/UA-1), Sovereign Edge AI (15 U.S.C. 9401(3)) &amp; Local Hybrid RAG.</description>
     <language>en-us</language>
     <atom:link href="${SITE_ORIGIN}/rss.xml" rel="self" type="application/rss+xml" />
 ${items}
@@ -328,10 +379,10 @@ ${items}
 function generateJsonFeed(essays) {
   return JSON.stringify({
     version: "https://jsonfeed.org/version/1.1",
-    title: "Coach Alan | Curriculum-as-Code Essays",
+    title: "Alan Pruitt | Curriculum-as-Code, Digital Accessibility & Sovereign Edge AI Essays",
     home_page_url: "https://alanpruitt.com/",
     feed_url: "https://alanpruitt.com/feed.json",
-    description: "Algorithmic pedagogy, CaC frameworks, and sovereign AI strategies.",
+    description: "Curriculum-as-Code (CaC), Compliance-as-Code, Digital Accessibility (WCAG 2.2 AA / PDF/UA-1), Sovereign Edge AI (15 U.S.C. 9401(3)), and Local Hybrid RAG.",
     items: essays.map(e => ({
       id: e.canonicalUrl,
       url: e.canonicalUrl,
@@ -434,7 +485,8 @@ function run() {
     const essayData = {
       title: metadata.title || `Essay: ${primarySlug}`,
       slug: primarySlug,
-      summary: metadata.summary || '',
+      summary: metadata.summary || metadata.description || '',
+      keywords: Array.isArray(metadata.keywords) ? metadata.keywords : [],
       date,
       canonicalUrl,
       body: markdownBody,

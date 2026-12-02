@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-25T16:13:38Z",
+  "generated_at": "2026-12-02T14:18:54Z",
   "published_count": 42,
   "max_published_number": 42,
   "staged_numbers": [
@@ -10,44 +10,47 @@
     46,
     47,
     48,
-    49
+    49,
+    50,
+    51,
+    52
   ],
-  "next_new_essay_number": 50,
+  "next_new_essay_number": 53,
   "staged_essays": [
     {
       "essay_number": 43,
       "status": "staged",
-      "title": "Essay 43: What If I Waited Months to Prototype? – Rapid Sovereign Super Intelligence (SI) & Edge AI Solution Architecture on Air-Gapped Apple Silicon",
+      "title": "Essay 43: What If I Waited Months to Prototype? – Rapid Sovereign Edge AI & Deterministic AI Solution Architecture on Air-Gapped Apple Silicon",
       "slug": "essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon",
       "staged_file": "docs/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon.md",
       "substack_kit": "docs/essays/essay-43-substack.md",
       "linkedin_kit": "docs/essays/essay-43-linkedin.md",
-      "word_count": 1848
+      "word_count": 1904
     },
     {
       "essay_number": 44,
       "status": "staged",
-      "title": "Essay 44: What If I Didn't Air-Gap the Stack? – Compound Super Intelligence (SI) & Sovereign Edge AI Architecture for FERPA, HIPAA, and Federal Data Privacy",
+      "title": "Essay 44: What If I Didn't Air-Gap the Stack? – Two-Lane Sovereign Edge AI & Deterministic AI Architecture for FERPA, HIPAA, and Federal Data Privacy",
       "slug": "essay-44-what-if-i-didnt-air-gap-the-stack",
       "staged_file": "docs/essays/essay-44-what-if-i-didnt-air-gap-the-stack.md",
       "substack_kit": "docs/essays/essay-44-substack.md",
       "linkedin_kit": "docs/essays/essay-44-linkedin.md",
-      "word_count": 1719
+      "word_count": 1723
     },
     {
       "essay_number": 45,
       "status": "staged",
-      "title": "Essay 45: What If I Didn't Sanitize Before Searching? – Revisiting Google I/O's 'Search, Don't Sort' for Sovereign Local Hybrid RAG and Super Intelligence (SI)",
+      "title": "Essay 45: What If I Didn't Sanitize Before Searching? – Revisiting Google I/O's 'Search, Don't Sort' for Sovereign Local Hybrid RAG and Deterministic AI (15 U.S.C. 9401(3))",
       "slug": "essay-45-what-if-i-didnt-sanitize-before-searching",
       "staged_file": "docs/essays/essay-45-what-if-i-didnt-sanitize-before-searching.md",
       "substack_kit": "docs/essays/essay-45-substack.md",
       "linkedin_kit": "docs/essays/essay-45-linkedin.md",
-      "word_count": 1945
+      "word_count": 1949
     },
     {
       "essay_number": 46,
       "status": "staged",
-      "title": "Essay 46 (Staged Brief): What If I Bought a Drag-and-Drop SaaS Wrapper Instead? – Solving the $0-CAPEX Sovereign Local Hybrid RAG Pain Point Under EO 14434 Super Intelligence (SI)",
+      "title": "Essay 46 (Staged Brief): What If I Bought a Drag-and-Drop SaaS Wrapper Instead? – Solving the $0-CAPEX Sovereign Local Hybrid RAG Pain Point Under 15 U.S.C. 9401(3) Sovereign Edge AI",
       "slug": "essay-46-zero-capex-local-hybrid-rag-brief",
       "staged_file": "docs/essays/essay-46-zero-capex-local-hybrid-rag-brief.md",
       "substack_kit": null,
@@ -57,12 +60,12 @@
     {
       "essay_number": 47,
       "status": "staged",
-      "title": "Essay 47: What If I Didn't Scope the Pathway? – Responsible Institutional GraphRAG and Workforce Super Intelligence (SI / AI) Governance Under U.S. DOL TEN No. 07-25",
+      "title": "Essay 47: What If I Didn't Scope the Pathway? – Responsible Institutional GraphRAG and Workforce Sovereign Edge AI Governance Under U.S. DOL TEN No. 07-25",
       "slug": "essay-47-what-if-i-didnt-scope-the-pathway",
       "staged_file": "docs/essays/essay-47-what-if-i-didnt-scope-the-pathway.md",
       "substack_kit": "docs/essays/essay-47-substack.md",
       "linkedin_kit": "docs/essays/essay-47-linkedin.md",
-      "word_count": 2192
+      "word_count": 2196
     },
     {
       "essay_number": 48,
@@ -72,7 +75,7 @@
       "staged_file": "docs/essays/essay-48-govcon-radar-hybrid-rag-brief.md",
       "substack_kit": null,
       "linkedin_kit": null,
-      "word_count": 555
+      "word_count": 564
     },
     {
       "essay_number": 49,
@@ -82,7 +85,37 @@
       "staged_file": "docs/essays/essay-49-what-if-i-didnt-harden-the-moat.md",
       "substack_kit": "docs/essays/essay-49-substack.md",
       "linkedin_kit": "docs/essays/essay-49-linkedin.md",
-      "word_count": 1861
+      "word_count": 1860
+    },
+    {
+      "essay_number": 50,
+      "status": "staged",
+      "title": "Essay 50: What If I Pasted One More UI Screenshot? – Solving the 2027 Canvas UI and ADA Title II Double-Cliff in One Curriculum-as-Code Pass",
+      "slug": "essay-50-what-if-i-pasted-one-more-ui-screenshot",
+      "staged_file": "docs/essays/essay-50-what-if-i-pasted-one-more-ui-screenshot.md",
+      "substack_kit": "docs/essays/essay-50-substack.md",
+      "linkedin_kit": "docs/essays/essay-50-linkedin.md",
+      "word_count": 923
+    },
+    {
+      "essay_number": 51,
+      "status": "staged",
+      "title": "Essay 51: What If I Let the Model Translate the Warning? – Uniting the Digital Twin (iiRDS), the Language Twin (W3C SKOS), and Authoritative Pre-Filtering",
+      "slug": "essay-51-what-if-i-let-the-model-translate-the-warning",
+      "staged_file": "docs/essays/essay-51-what-if-i-let-the-model-translate-the-warning.md",
+      "substack_kit": "docs/essays/essay-51-substack.md",
+      "linkedin_kit": "docs/essays/essay-51-linkedin.md",
+      "word_count": 942
+    },
+    {
+      "essay_number": 52,
+      "status": "staged",
+      "title": "Essay 52: What If I Waited for the Evening News to Mobilize? – Wiring a Sub-15-Minute FEMA Disaster Response Registry (FAR 26.205) All-Hazards Sentinel & 106/106 PDF/UA-1 Go-Bag Compiler",
+      "slug": "essay-52-what-if-i-waited-for-the-evening-news-to-mobilize",
+      "staged_file": "docs/essays/essay-52-what-if-i-waited-for-the-evening-news-to-mobilize.md",
+      "substack_kit": "docs/essays/essay-52-substack.md",
+      "linkedin_kit": "docs/essays/essay-52-linkedin.md",
+      "word_count": 1290
     }
   ],
   "published_essays": [
@@ -447,11 +480,8 @@
       "es_file": "content/es/essays/essay-26.md",
       "substack_kit": null,
       "linkedin_kit": null,
-      "substack_live_url": "https://alanpruitt.substack.com/p/navigating-compliance-upstream-the",
-      "word_count": 570,
-      "substack_word_count": 521,
-      "substack_has_canonical_backlink": false,
-      "substack_has_disclaimer": false
+      "substack_live_url": null,
+      "word_count": 570
     },
     {
       "essay_number": 27,
@@ -478,11 +508,8 @@
       "es_file": "content/es/essays/essay-28.md",
       "substack_kit": null,
       "linkedin_kit": null,
-      "substack_live_url": "https://alanpruitt.substack.com/p/navigating-ada-title-ii-conformance",
-      "word_count": 687,
-      "substack_word_count": 238,
-      "substack_has_canonical_backlink": true,
-      "substack_has_disclaimer": false
+      "substack_live_url": null,
+      "word_count": 687
     },
     {
       "essay_number": 29,
@@ -537,11 +564,8 @@
       "es_file": null,
       "substack_kit": null,
       "linkedin_kit": null,
-      "substack_live_url": "https://alanpruitt.substack.com/p/from-retrofit-to-architecture-operationalizing",
-      "word_count": 737,
-      "substack_word_count": 727,
-      "substack_has_canonical_backlink": false,
-      "substack_has_disclaimer": false
+      "substack_live_url": null,
+      "word_count": 737
     },
     {
       "essay_number": 33,
@@ -554,11 +578,8 @@
       "es_file": null,
       "substack_kit": null,
       "linkedin_kit": null,
-      "substack_live_url": "https://alanpruitt.substack.com/p/what-happens-when-you-stop-renting",
-      "word_count": 1023,
-      "substack_word_count": 1030,
-      "substack_has_canonical_backlink": false,
-      "substack_has_disclaimer": false
+      "substack_live_url": null,
+      "word_count": 1023
     },
     {
       "essay_number": 34,
@@ -571,11 +592,8 @@
       "es_file": null,
       "substack_kit": null,
       "linkedin_kit": null,
-      "substack_live_url": "https://alanpruitt.substack.com/p/from-gsu-demo-day-to-vibe-coding",
-      "word_count": 782,
-      "substack_word_count": 780,
-      "substack_has_canonical_backlink": false,
-      "substack_has_disclaimer": false
+      "substack_live_url": null,
+      "word_count": 782
     },
     {
       "essay_number": 35,
@@ -588,11 +606,8 @@
       "es_file": null,
       "substack_kit": null,
       "linkedin_kit": null,
-      "substack_live_url": "https://alanpruitt.substack.com/p/what-if-i-didnt-automate-accessibility",
-      "word_count": 428,
-      "substack_word_count": 446,
-      "substack_has_canonical_backlink": false,
-      "substack_has_disclaimer": false
+      "substack_live_url": null,
+      "word_count": 428
     },
     {
       "essay_number": 36,
@@ -605,11 +620,8 @@
       "es_file": null,
       "substack_kit": null,
       "linkedin_kit": null,
-      "substack_live_url": "https://alanpruitt.substack.com/p/what-if-i-didnt-standardize-the-loop",
-      "word_count": 771,
-      "substack_word_count": 618,
-      "substack_has_canonical_backlink": false,
-      "substack_has_disclaimer": false
+      "substack_live_url": null,
+      "word_count": 771
     },
     {
       "essay_number": 37,
@@ -622,11 +634,8 @@
       "es_file": null,
       "substack_kit": null,
       "linkedin_kit": null,
-      "substack_live_url": "https://alanpruitt.substack.com/p/what-if-i-didnt-future-proofing-my",
-      "word_count": 467,
-      "substack_word_count": 484,
-      "substack_has_canonical_backlink": false,
-      "substack_has_disclaimer": false
+      "substack_live_url": null,
+      "word_count": 467
     },
     {
       "essay_number": 38,
@@ -639,11 +648,8 @@
       "es_file": null,
       "substack_kit": "content/en/distribution/essay-38-substack.md",
       "linkedin_kit": "content/en/distribution/essay-38-linkedin.md",
-      "substack_live_url": "https://alanpruitt.substack.com/p/essay-38-what-if-i-didnt-build-the",
-      "word_count": 1247,
-      "substack_word_count": 952,
-      "substack_has_canonical_backlink": true,
-      "substack_has_disclaimer": true
+      "substack_live_url": null,
+      "word_count": 1247
     },
     {
       "essay_number": 39,
@@ -656,11 +662,8 @@
       "es_file": "content/es/essays/essay-39-automate-the-threshold.md",
       "substack_kit": "content/en/distribution/essay-39-substack.md",
       "linkedin_kit": "content/en/distribution/essay-39-linkedin.md",
-      "substack_live_url": "https://alanpruitt.substack.com/p/what-if-i-didnt-automate-the-threshold",
-      "word_count": 943,
-      "substack_word_count": 630,
-      "substack_has_canonical_backlink": false,
-      "substack_has_disclaimer": true
+      "substack_live_url": null,
+      "word_count": 943
     },
     {
       "essay_number": 40,
@@ -687,11 +690,8 @@
       "es_file": "content/es/essays/essay-41-super-intelligence-eo-14434-sovereign-hybrid-rag.md",
       "substack_kit": "content/en/distribution/essay-41-substack.md",
       "linkedin_kit": "content/en/distribution/essay-41-linkedin.md",
-      "substack_live_url": "https://alanpruitt.substack.com/p/essay-41-what-if-i-didnt-bridge-the",
-      "word_count": 1785,
-      "substack_word_count": 945,
-      "substack_has_canonical_backlink": true,
-      "substack_has_disclaimer": true
+      "substack_live_url": null,
+      "word_count": 1785
     },
     {
       "essay_number": 42,
@@ -704,11 +704,8 @@
       "es_file": "content/es/essays/essay-42-compliance-as-code-and-master-research-log.md",
       "substack_kit": "content/en/distribution/essay-42-substack.md",
       "linkedin_kit": "content/en/distribution/essay-42-linkedin.md",
-      "substack_live_url": "https://alanpruitt.substack.com/p/what-if-i-didnt-log-the-telemetry",
-      "word_count": 1262,
-      "substack_word_count": 958,
-      "substack_has_canonical_backlink": true,
-      "substack_has_disclaimer": true
+      "substack_live_url": null,
+      "word_count": 1262
     }
   ]
 }

@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="CzTdgB5WJ_UjWFg7HpV9VOOACNmsgHQP1mFMI2b_tls" />
-    <title>{{ .Title }} | Alan Pruitt (Coach Alan) — Super Intelligence (SI) &amp; Sovereign AI Strategist</title>
-    <meta name="description" content="{{ .Description | default "Alan Pruitt (Coach Alan) — Super Intelligence (SI) & Sovereign AI Strategist, Curriculum Architect, USMC Veteran & Founder of Webcognita LLC (VOSB)." }}">
+    <title>{{ .Title }} | Alan Pruitt — Curriculum-as-Code, Digital Accessibility &amp; Sovereign Edge AI</title>
+    <meta name="description" content="{{ .Description | default "Alan Pruitt — Curriculum-as-Code (CaC), Digital Accessibility (WCAG 2.2 AA / WCAG 3.0 APCA / ISO 14289-1 PDF/UA-1) & Sovereign Edge AI Architect (15 U.S.C. 9401(3)) | Founder & Principal Consultant, Webcognita LLC (Small Business • VOSB • UEI: EZ34U9KNJA17 • CAGE: 4ZCN6)." }}">
     {{- $kw := .Params.keywords | default .Site.Params.defaultKeywords -}}
     {{- if $kw }}
     <meta name="keywords" content="{{ delimit $kw ", " }}">
@@ -55,7 +55,7 @@
       "@context": "https://schema.org",
       "@type": "WebPage",
       "name": {{ .Title | jsonify | safeJS }},
-      "description": {{ (.Description | default "Alan Pruitt (Coach Alan) — Super Intelligence (SI) & Sovereign AI Strategist, Curriculum Architect, USMC Veteran & Founder of Webcognita LLC (VOSB).") | jsonify | safeJS }},
+      "description": {{ (.Description | default "Alan Pruitt — Curriculum-as-Code (CaC), Digital Accessibility (WCAG 2.2 AA / WCAG 3.0 APCA / ISO 14289-1 PDF/UA-1) & Sovereign Edge AI Architect (15 U.S.C. 9401(3)) | Founder & Principal Consultant, Webcognita LLC (Small Business • VOSB • UEI: EZ34U9KNJA17 • CAGE: 4ZCN6).") | jsonify | safeJS }},
       {{- with (.Params.keywords | default .Site.Params.defaultKeywords) }}
       "keywords": {{ . | jsonify | safeJS }},
       {{- end }}

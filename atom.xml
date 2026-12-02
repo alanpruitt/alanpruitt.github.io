@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Alan Pruitt (Coach Alan) — Curriculum-as-Code &amp; Sovereign AI Essays</title>
+  <title>Alan Pruitt — Curriculum-as-Code, Digital Accessibility &amp; Sovereign Edge AI Essays</title>
   <link href="https://alanpruitt.com/atom.xml" rel="self" />
   <link href="https://alanpruitt.com/" />
   <updated>2026-11-25T15:00:00.000Z</updated>
@@ -41,14 +41,14 @@
     <link href="https://alanpruitt.com/essays/essay-38-dom-graphrag-and-prov-o-curriculum-as-code/" />
     <id>https://alanpruitt.com/essays/essay-38-dom-graphrag-and-prov-o-curriculum-as-code/</id>
     <updated>2026-11-01T17:00:00.000Z</updated>
-    <summary>Essay 38: What If I Didn&apos;t Build the Graph? – Why Curriculum-as-Code Transcends Flat Docs-as-Code with DOM GraphRAG &amp; W3C PROV-O</summary>
+    <summary>A counterfactual examination of why flat vector RAG fails clinical higher education—and how I engineered DOM GraphRAG, W3C PROV-O provenance receipts, Born-Accessible 9:1 XAI scorecards, and W3C SKOS bilingual ontologies to protect academic sovereignty.</summary>
   </entry>
   <entry>
     <title>Essay 37: What If I Didn&apos;t? – Future-Proofing My Course Fleet with WCAG 3.0 Cognitive Accessibility</title>
     <link href="https://alanpruitt.com/essays/essay-37-wcag-3-cognitive-accessibility/" />
     <id>https://alanpruitt.com/essays/essay-37-wcag-3-cognitive-accessibility/</id>
     <updated>2026-09-24T16:00:00.000Z</updated>
-    <summary>Essay 37: What If I Didn&apos;t? – Future-Proofing My Course Fleet with WCAG 3.0 Cognitive Accessibility</summary>
+    <summary>Reducing student cognitive load across a multi-course kinesiology and clinical nutrition fleet through deterministic WCAG 3.0 cognitive accessibility, In Plain English callouts, and Norteño-Spanish scaffolding.</summary>
   </entry>
   <entry>
     <title>Essay 36: What If I Didn&apos;t Standardize the Loop? – Deterministic Clinical Problem Framing in Higher Education</title>
@@ -62,7 +62,7 @@
     <link href="https://alanpruitt.com/essays/essay-35/" />
     <id>https://alanpruitt.com/essays/essay-35/</id>
     <updated>2026-09-18T17:40:00.000Z</updated>
-    <summary>Essay 35: What If I Didn&apos;t Automate Accessibility? – Curriculum-as-Code &amp; Continuous Integration</summary>
+    <summary>How automated GitHub Actions linters and Curriculum-as-Code turn ADA Title II and WCAG 2.2 AA (9:1 Double-Contrast Guard) accessibility compliance into a continuous integration baseline.</summary>
   </entry>
   <entry>
     <title>Essay 34: From GSU Demo Day to Vibe-Coding – What Happens When You Stop Scrolling and Start Building</title>
@@ -90,35 +90,35 @@
     <link href="https://alanpruitt.com/essays/essay-30-the-logic-grid/" />
     <id>https://alanpruitt.com/essays/essay-30-the-logic-grid/</id>
     <updated>2026-09-03T17:00:00.000Z</updated>
-    <summary>The Logic Grid: Why Good Assessment Looks Like Sudoku (and How the Clinical Framing Protocol Solves the AI Crisis)</summary>
+    <summary>How a warm-up routine in an adult GED classroom exposed the core flaw of generative AI in higher education--and gave rise to the Clinical Framing Protocol.</summary>
   </entry>
   <entry>
     <title>Essay 31: Beyond the Slide Deck — Architecture as Professional Development</title>
     <link href="https://alanpruitt.com/essays/essay-31-beyond-the-slide-deck/" />
     <id>https://alanpruitt.com/essays/essay-31-beyond-the-slide-deck/</id>
     <updated>2026-09-03T00:00:00.000Z</updated>
-    <summary>Essay 31: Beyond the Slide Deck — Architecture as Professional Development</summary>
+    <summary>Why institutional GenAI professional development must evolve from ephemeral slide decks into born-accessible, auditable, and platform-agnostic software architectures.</summary>
   </entry>
   <entry>
     <title>Essay 29: The Upstream Shift — Why Post-Production Accessibility Is a Failure of Architectural Design</title>
     <link href="https://alanpruitt.com/essays/essay-29/" />
     <id>https://alanpruitt.com/essays/essay-29/</id>
     <updated>2026-08-29T16:30:00.000Z</updated>
-    <summary>Essay 29: The Upstream Shift — Why Post-Production Accessibility Is a Failure of Architectural Design</summary>
+    <summary>Why higher education&apos;s reliance on post-semester remediation and retrofit overlays fails ADA Title II, and how shifting accessibility upstream solves the crisis.</summary>
   </entry>
   <entry>
     <title>Essay 28: Beyond Performative Compliance — ADA Title II, Living Conformance Statements, and Automated Institutional Governance</title>
     <link href="https://alanpruitt.com/essays/essay-28/" />
     <id>https://alanpruitt.com/essays/essay-28/</id>
     <updated>2026-08-28T15:00:00.000Z</updated>
-    <summary>Essay 28: Beyond Performative Compliance — ADA Title II, Living Conformance Statements, and Automated Institutional Governance</summary>
+    <summary>Why static accessibility disclaimers fail the ADA Title II mandate, and how higher-ed leadership can deploy living, CI/CD-backed conformance statements.</summary>
   </entry>
   <entry>
     <title>Essay 25: The Accessibility Checker Parity Illusion: Schema Divergence &amp; CaC</title>
     <link href="https://alanpruitt.com/essays/essay-25/" />
     <id>https://alanpruitt.com/essays/essay-25/</id>
     <updated>2026-08-27T15:00:00.000Z</updated>
-    <summary>Essay 25: The Accessibility Checker Parity Illusion: Schema Divergence &amp; CaC</summary>
+    <summary>Why proprietary LMS accessibility checkers create false confidence, how schema divergence masks non-compliance, and how Curriculum-as-Code restores audit parity.</summary>
   </entry>
   <entry>
     <title>Essay 27: Curriculum-as-Code, ADA Title II Compliance, and Fleet-Wide Accessibility Refactoring</title>
@@ -160,7 +160,7 @@
     <link href="https://alanpruitt.com/essays/23-the-accessibility-checker-parity-illusion/" />
     <id>https://alanpruitt.com/essays/23-the-accessibility-checker-parity-illusion/</id>
     <updated>2026-08-19T00:00:00.000Z</updated>
-    <summary>The Accessibility Checker Parity Illusion: Schema Divergence &amp; Curriculum-as-Code</summary>
+    <summary>Why Canvas LMS, Microsoft Office, and Adobe PDF accessibility checkers lack structural parity, and why Markdown Curriculum-as-Code is the only deterministic path to WCAG 2.2 AA.</summary>
   </entry>
   <entry>
     <title>Essay 26: Navigating Compliance Upstream – The Curriculum-as-Code POUR-Audit Framework</title>
@@ -181,14 +181,14 @@
     <link href="https://alanpruitt.com/essays/17-resolving-array-parsing-script-failures/" />
     <id>https://alanpruitt.com/essays/17-resolving-array-parsing-script-failures/</id>
     <updated>2026-08-14T00:00:00.000Z</updated>
-    <summary>Essay 17: Engineering Resilience: Resolving False-Positive Contrast Errors and Array Parsing Script Failures via Curriculum-as-Code</summary>
+    <summary>How automated accessibility checkers fail under WYSIWYG visual-editor DOM pollution and how Curriculum-as-Code resolves array parsing failures at the source.</summary>
   </entry>
   <entry>
     <title>Essay 18: The Illusion of the Feed — Upstream SSoT and Feed Link Rot Governance</title>
     <link href="https://alanpruitt.com/essays/18-the-illusion-of-the-feed/" />
     <id>https://alanpruitt.com/essays/18-the-illusion-of-the-feed/</id>
     <updated>2026-08-14T00:00:00.000Z</updated>
-    <summary>Essay 18: The Illusion of the Feed — Upstream SSoT and Feed Link Rot Governance</summary>
+    <summary>Why relying on live external web links and dynamic social media widgets inside an LMS introduces compounding link rot, and how upstream Single Source of Truth (SSoT) configuration control ensures durable course architectures.</summary>
   </entry>
   <entry>
     <title>Essay 16: Canvas LMS 3-Track Self-Guided AI Branch and Bilingual Scaffolding</title>
@@ -202,104 +202,104 @@
     <link href="https://alanpruitt.com/essays/essay-15/" />
     <id>https://alanpruitt.com/essays/essay-15/</id>
     <updated>2026-08-12T00:00:00.000Z</updated>
-    <summary>Essay 15: Algorithmic Pedagogy &amp; Continuous Integration — Engineering Zero-Regression Learning Environments</summary>
+    <summary>How Continuous Integration (CI) and Algorithmic Pedagogy treat learning outcomes, prerequisite graphs, and WCAG 2.2 AA compliance rules as executable source code to prevent version decay across higher education.</summary>
   </entry>
   <entry>
     <title>The AI Safety Auditor Pattern in Applied Kinesiology</title>
     <link href="https://alanpruitt.com/essays/10-ai-safety-auditor-pattern/" />
     <id>https://alanpruitt.com/essays/10-ai-safety-auditor-pattern/</id>
     <updated>2026-08-11T00:00:00.000Z</updated>
-    <summary>The AI Safety Auditor Pattern in Applied Kinesiology</summary>
+    <summary>Moving beyond passive AI quiz masters to deterministic clinical safety auditors in health science education using structured delimiter protocols.</summary>
   </entry>
   <entry>
     <title>The Two-Part Scaffold Framework: Bridging Simulation &amp; Research-Grade Application</title>
     <link href="https://alanpruitt.com/essays/11-two-part-scaffold-framework/" />
     <id>https://alanpruitt.com/essays/11-two-part-scaffold-framework/</id>
     <updated>2026-08-11T00:00:00.000Z</updated>
-    <summary>The Two-Part Scaffold Framework: Bridging Simulation &amp; Research-Grade Application</summary>
+    <summary>Designing hybrid kinesiology laboratory modules that combine digital AI simulation gating with onsite research-grade cycle ergometry and tactile physiological testing.</summary>
   </entry>
   <entry>
     <title>The Clinical Framing Protocol Architecture: Pattern, Rule, and Solve in Coded Instruction</title>
     <link href="https://alanpruitt.com/essays/12-mission-loop-architecture/" />
     <id>https://alanpruitt.com/essays/12-mission-loop-architecture/</id>
     <updated>2026-08-11T00:00:00.000Z</updated>
-    <summary>The Clinical Framing Protocol Architecture: Pattern, Rule, and Solve in Coded Instruction</summary>
+    <summary>Structuring deterministic health science problem-solving pipelines that enforce pattern identification, rule citation, and audited intervention.</summary>
   </entry>
   <entry>
     <title>The Vibe-Coding Paradigm: Speed, Intuition, and Full-Stack Execution in Instructional Engineering</title>
     <link href="https://alanpruitt.com/essays/13-vibe-coding-paradigm/" />
     <id>https://alanpruitt.com/essays/13-vibe-coding-paradigm/</id>
     <updated>2026-08-11T00:00:00.000Z</updated>
-    <summary>The Vibe-Coding Paradigm: Speed, Intuition, and Full-Stack Execution in Instructional Engineering</summary>
+    <summary>How domain expertise and AI-driven full-stack execution collapse the distance between pedagogical vision and live production applications.</summary>
   </entry>
   <entry>
     <title>The Guided Learning Trifecta: AI Simulation, Clinical Application, and Deterministic Auditing</title>
     <link href="https://alanpruitt.com/essays/14-guided-learning-trifecta/" />
     <id>https://alanpruitt.com/essays/14-guided-learning-trifecta/</id>
     <updated>2026-08-11T00:00:00.000Z</updated>
-    <summary>The Guided Learning Trifecta: AI Simulation, Clinical Application, and Deterministic Auditing</summary>
+    <summary>Combining Google&apos;s Guided Learning principles with Curriculum-as-Code to create a three-tier execution pipeline for high-stakes health science education.</summary>
   </entry>
   <entry>
     <title>Immutable Learning Analytics &amp; Privacy-First Telemetry</title>
     <link href="https://alanpruitt.com/essays/09-immutable-learning-analytics/" />
     <id>https://alanpruitt.com/essays/09-immutable-learning-analytics/</id>
     <updated>2026-08-06T00:00:00.000Z</updated>
-    <summary>Immutable Learning Analytics &amp; Privacy-First Telemetry</summary>
+    <summary>Evolving learning analytics from passive LMS surveillance to sovereign, privacy-first event telemetry and client-side anonymous performance data.</summary>
   </entry>
   <entry>
     <title>Practical AI in Canvas: Supporting Course Design, Content Creation, and Student Engagement</title>
     <link href="https://alanpruitt.com/essays/06-canvas-ai-course-design/" />
     <id>https://alanpruitt.com/essays/06-canvas-ai-course-design/</id>
     <updated>2026-08-04T00:00:00.000Z</updated>
-    <summary>Practical AI in Canvas: Supporting Course Design, Content Creation, and Student Engagement</summary>
+    <summary>Practical strategies, native feature workflows, and responsible implementation models for leveraging AI inside the Canvas LMS ecosystem.</summary>
   </entry>
   <entry>
     <title>Continuous Integration for Pedagogy: Writing Automated Unit Tests for Learning Outcomes</title>
     <link href="https://alanpruitt.com/essays/07-continuous-integration-pedagogy/" />
     <id>https://alanpruitt.com/essays/07-continuous-integration-pedagogy/</id>
     <updated>2026-08-04T00:00:00.000Z</updated>
-    <summary>Continuous Integration for Pedagogy: Writing Automated Unit Tests for Learning Outcomes</summary>
+    <summary>How applying CI pipeline linting, AST mapping, and automated prerequisite graph validation guarantees instructional integrity before code hits production.</summary>
   </entry>
   <entry>
     <title>Sovereign Localization: Automating Multi-Lingual &amp; Multi-Dialect Course Pipelines</title>
     <link href="https://alanpruitt.com/essays/08-bilingual-localization-pipelines/" />
     <id>https://alanpruitt.com/essays/08-bilingual-localization-pipelines/</id>
     <updated>2026-08-04T00:00:00.000Z</updated>
-    <summary>Sovereign Localization: Automating Multi-Lingual &amp; Multi-Dialect Course Pipelines</summary>
+    <summary>Architecting Git-driven i18n/l10n pipelines for higher education that maintain strict 1:1 pedagogical parity across English and Spanish course shells without third-party data egress.</summary>
   </entry>
   <entry>
     <title>Shifting from AI Fear to Strategic Assessment Design</title>
     <link href="https://alanpruitt.com/essays/01-ai-assessment-design/" />
     <id>https://alanpruitt.com/essays/01-ai-assessment-design/</id>
     <updated>2026-07-30T00:00:00.000Z</updated>
-    <summary>Shifting from AI Fear to Strategic Assessment Design</summary>
+    <summary>How Curriculum-as-Code paradigms transform educators from passive task checkers into problem architects by auditing cognitive processes rather than standard answers.</summary>
   </entry>
   <entry>
     <title>Curriculum-as-Code: Treating Educational Content Like Software Development</title>
     <link href="https://alanpruitt.com/essays/02-curriculum-as-code/" />
     <id>https://alanpruitt.com/essays/02-curriculum-as-code/</id>
     <updated>2026-07-30T00:00:00.000Z</updated>
-    <summary>Curriculum-as-Code: Treating Educational Content Like Software Development</summary>
+    <summary>Why proprietary Learning Management Systems fail modern institutional compliance and how Git version control, plain-text Markdown, and automated CI/CD validation redefine instructional engineering.</summary>
   </entry>
   <entry>
     <title>Air-Gapped &amp; Sovereign AI: Local Intelligence in High-Compliance Environments</title>
     <link href="https://alanpruitt.com/essays/03-air-gapped-sovereign-ai/" />
     <id>https://alanpruitt.com/essays/03-air-gapped-sovereign-ai/</id>
     <updated>2026-07-30T00:00:00.000Z</updated>
-    <summary>Air-Gapped &amp; Sovereign AI: Local Intelligence in High-Compliance Environments</summary>
+    <summary>Why relying on third-party cloud APIs poses unacceptable regulatory risks for educational data, and how edge-native open weights ensure absolute privacy and operational permanence.</summary>
   </entry>
   <entry>
     <title>Architecting Born-Accessible Higher Ed: ADA Title II &amp; Curriculum-as-Code</title>
     <link href="https://alanpruitt.com/essays/04-ada-title-ii-accessibility/" />
     <id>https://alanpruitt.com/essays/04-ada-title-ii-accessibility/</id>
     <updated>2026-07-30T00:00:00.000Z</updated>
-    <summary>Architecting Born-Accessible Higher Ed: ADA Title II &amp; Curriculum-as-Code</summary>
+    <summary>Under Title II of the ADA and Section 508 of the Rehabilitation Act, digital accessibility is a strict legal mandate for every content author. Here is how Curriculum-as-Code paradigms replace reactive remediation with automated compliance.</summary>
   </entry>
   <entry>
     <title>Instructional Engineering: Transforming Curriculum into Version-Controlled Source Code</title>
     <link href="https://alanpruitt.com/essays/05-instructional-engineering/" />
     <id>https://alanpruitt.com/essays/05-instructional-engineering/</id>
     <updated>2026-07-30T00:00:00.000Z</updated>
-    <summary>Instructional Engineering: Transforming Curriculum into Version-Controlled Source Code</summary>
+    <summary>How applying continuous integration, modular component design, and plain-text single sources of truth redefines modern instructional architecture.</summary>
   </entry>
 </feed>

@@ -88,8 +88,10 @@ function generateStaticHtml(article) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${title} | Coach Alan</title>
+  <title>${title} | Alan Pruitt — Curriculum-as-Code, Digital Accessibility &amp; Sovereign Edge AI</title>
   <meta name="description" content="${summary || title}">
+  <meta name="keywords" content="Alan Pruitt, Webcognita LLC, Curriculum-as-Code (CaC), Compliance-as-Code, Systems Architecture, EdTech Strategy, Generative AI Strategy, Google Gemini Certified Faculty, Digital Accessibility, ADA Title II, Section 508, WCAG 2.2 AA, WCAG 3.0 APCA, ISO 14289-1 (PDF/UA-1), Accessibility Auditing, CI/CD Compliance, Zero-Drift Engineering, Sovereign Edge AI (15 U.S.C. 9401(3)), Local Hybrid RAG, SQLite FTS5, BM25, Reciprocal Rank Fusion, Knowledge Graphs, Python, GraphQL, Markdown, GitHub, Antigravity CLI, Open Educational Resources (OER), Zero Textbook Cost (ZTC), Kinesiology, Exercise Science, Canvas LMS, Nutritional Sciences, Culinary Medicine, USDA FoodData Central, Workforce AI Readiness, U.S. DOL ETA TEN No. 07-25, NSF TechAccess (NSF 26-508), Veteran-Owned Small Business (VOSB), Small Business (SB), Federal Contracting (GovCon), SLED Procurement, GSA SmartPay 3, Yuma, Arizona">
+  <meta name="author" content="Alan Pruitt">
   <link rel="canonical" href="${canonicalUrl}">
   
   <!-- OpenGraph Metadata -->

@@ -1,9 +1,9 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "Coach Alan | Curriculum-as-Code Essays",
+  "title": "Alan Pruitt | Curriculum-as-Code, Digital Accessibility & Sovereign Edge AI Essays",
   "home_page_url": "https://alanpruitt.com/",
   "feed_url": "https://alanpruitt.com/feed.json",
-  "description": "Algorithmic pedagogy, CaC frameworks, and sovereign AI strategies.",
+  "description": "Curriculum-as-Code (CaC), Compliance-as-Code, Digital Accessibility (WCAG 2.2 AA / PDF/UA-1), Sovereign Edge AI (15 U.S.C. 9401(3)), and Local Hybrid RAG.",
   "items": [
     {
       "id": "https://alanpruitt.com/essays/essay-42-compliance-as-code-and-master-research-log/",
