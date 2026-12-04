@@ -18,6 +18,8 @@ keywords:
 
 Deploying turnkey **Curriculum-as-Code (CaC)** pipelines, air-gapped local RAG coaching engines, and zero-cost OER course fleets that satisfy **NSF TechAccess: AI-Ready America**, **U.S. DOL ETA TEN No. 07-25** (Issued February 13, 2026), and federal **ADA Title II (`28 CFR Part 35`)** accessibility mandates out of the box.
 
+> **Institutional Separation & Non-Endorsement Notice:** This architecture and enabling-partner capability brief are authored and operated independently by **Alan Pruitt, B.S.** through **Webcognita LLC** (`SAM.gov UEI: EZ34U9KNJA17` • `CAGE: 4ZCN6`, 1906 S 6th Ave, Yuma, AZ 85364) on private commercial hardware outside institutional duties (`A.R.S. § 38-503`), and do not represent official policy or endorsement by Arizona Western College or The University of Arizona.
+
 ---
 
 ## Core Infrastructure: Curriculum-as-Code (CaC) & The S-A-R Standard
@@ -151,11 +153,11 @@ Author: Coach Alan Pruitt (Webcognita LLC • VOSB • SAM.gov UEI: EZ34U9KNJA17
 import re
 
 TARGET_COURSES = {
-    "EXW101": {"oer_namespace": "KIN-101", "fall26_pro_id": 38773, "dev_id": 42044, "sp27_pro_id": 41088},
-    "EXW150": {"oer_namespace": "HLTH-150", "fall26_pro_id": 39322, "dev_id": 38147, "sp27_pro_id": 41625},
+    "EXW101": {"oer_namespace": "KIN-101", "fall26_pro_id": "ENV_EXW101_FALL26_PRO", "dev_id": 42044, "sp27_pro_id": "ENV_EXW101_SP27_PRO"},
+    "EXW150": {"oer_namespace": "HLTH-150", "fall26_pro_id": "ENV_EXW150_FALL26_PRO", "dev_id": 38147, "sp27_pro_id": "ENV_EXW150_SP27_PRO"},
     "EXW210": {"oer_namespace": "KIN-210", "dev_id": 42045},
     "EXW245": {"oer_namespace": "KIN-245", "dev_id": 38148},
-    "EXW265": {"oer_namespace": "KIN-265", "fall26_pro_id": 38769, "dev_id": 38156, "sp27_pro_id": 41083},
+    "EXW265": {"oer_namespace": "KIN-265", "fall26_pro_id": "ENV_EXW265_FALL26_PRO", "dev_id": 38156, "sp27_pro_id": "ENV_EXW265_SP27_PRO"},
 }
 
 
@@ -180,11 +182,11 @@ Author: Coach Alan Pruitt (Webcognita LLC • VOSB • SAM.gov UEI: EZ34U9KNJA17
 """
 
 CANVAS_3STAGE_PIPELINE_MATRIX = {
-    "EXW101": {"oer_namespace": "KIN-101", "stage1_fall26_pro": 38773, "stage2_dev_8wk": 42044, "stage2_dev_16wk": 38157, "stage3_sp27_pro": 41088},
-    "EXW150": {"oer_namespace": "HLTH-150", "stage1_fall26_pro": 39322, "stage2_dev": 38147, "stage3_sp27_pro": 41625},
+    "EXW101": {"oer_namespace": "KIN-101", "stage1_fall26_pro": "ENV_EXW101_FALL26_PRO", "stage2_dev_8wk": 42044, "stage2_dev_16wk": 38157, "stage3_sp27_pro": "ENV_EXW101_SP27_PRO"},
+    "EXW150": {"oer_namespace": "HLTH-150", "stage1_fall26_pro": "ENV_EXW150_FALL26_PRO", "stage2_dev": 38147, "stage3_sp27_pro": "ENV_EXW150_SP27_PRO"},
     "EXW210": {"oer_namespace": "KIN-210", "stage2_dev_warm_standby": 42045},
     "EXW245": {"oer_namespace": "KIN-245", "stage2_dev": 38148},
-    "EXW265": {"oer_namespace": "KIN-265", "stage1_fall26_pro": 38769, "stage2_dev": 38156, "stage3_sp27_pro": 41083},
+    "EXW265": {"oer_namespace": "KIN-265", "stage1_fall26_pro": "ENV_EXW265_FALL26_PRO", "stage2_dev": 38156, "stage3_sp27_pro": "ENV_EXW265_SP27_PRO"},
     "EXW-DEMO": {"oer_namespace": "EXW-DEMO-HUB", "showcase_id": 42051},
 }
 ```
@@ -204,11 +206,11 @@ Author: Coach Alan Pruitt (Webcognita LLC • VOSB • SAM.gov UEI: EZ34U9KNJA17
 """
 
 ACTIVE_SHELLS = {
-    "EXW101": {"oer_namespace": "KIN-101", "fall26_pro_id": 38773, "dev_8wk_id": 42044, "sp27_pro_id": 41088},
-    "EXW150": {"oer_namespace": "HLTH-150", "fall26_pro_id": 39322, "dev_id": 38147, "sp27_pro_id": 41625},
+    "EXW101": {"oer_namespace": "KIN-101", "fall26_pro_id": "ENV_EXW101_FALL26_PRO", "dev_8wk_id": 42044, "sp27_pro_id": "ENV_EXW101_SP27_PRO"},
+    "EXW150": {"oer_namespace": "HLTH-150", "fall26_pro_id": "ENV_EXW150_FALL26_PRO", "dev_id": 38147, "sp27_pro_id": "ENV_EXW150_SP27_PRO"},
     "EXW210": {"oer_namespace": "KIN-210", "dev_warm_standby_id": 42045},
     "EXW245": {"oer_namespace": "KIN-245", "dev_id": 38148},
-    "EXW265": {"oer_namespace": "KIN-265", "fall26_pro_id": 38769, "dev_id": 38156, "sp27_pro_id": 41083},
+    "EXW265": {"oer_namespace": "KIN-265", "fall26_pro_id": "ENV_EXW265_FALL26_PRO", "dev_id": 38156, "sp27_pro_id": "ENV_EXW265_SP27_PRO"},
 }
 ```
 

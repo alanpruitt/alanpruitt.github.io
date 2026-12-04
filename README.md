@@ -7,7 +7,7 @@
 
 # Alan Pruitt (Coach Alan) — Curriculum Architect & Sovereign AI Strategist
 
-> Personal portfolio, 40-essay research corpus, and sovereign **Curriculum-as-Code (CaC)** repository of **Alan Pruitt (Coach Alan)** — Founder & Chief Curriculum Architect of **Webcognita LLC** (`VOSB` • `SAM.gov UEI: EZ34U9KNJA17` • `CAGE: 4ZCN6`), Exercise Science Adjunct Faculty at **Arizona Western College (AWC)**, Generative AI Strategist & Designated Campus Colleague (`DCC`) at **The University of Arizona**, **Google Gemini Certified Faculty**, **Google Cloud Launchpad for Veterans** participant, and **USMC Veteran**.
+> Personal portfolio, 43-essay research corpus, and sovereign **Curriculum-as-Code (CaC)** repository of **Alan Pruitt, B.S. (Coach Alan)** — Founder & Chief Curriculum Architect of **Webcognita LLC** (`VOSB` • `SAM.gov UEI: EZ34U9KNJA17` • `CAGE: 4ZCN6`), Exercise Science Adjunct Faculty at **Arizona Western College (AWC)**, Generative AI Strategist & Designated Campus Colleague (`DCC`) at **The University of Arizona**, **Google Gemini Certified Faculty**, verified graduate of **[Google Launchpad for Veterans — Gen AI Leader Edition](https://www.webcognita.com/docs/Google_Launchpad_for_Veterans_GenAI_Leader_Certificate.pdf)** (*Google Cloud Learning Services*, Nov 12–13, 2026), and **USMC Veteran**.
 
 - **Live Portfolio:** [https://alanpruitt.com](https://alanpruitt.com) ([Español / Norteño-Spanish](https://alanpruitt.com/es/))
 - **ORCID Researcher Identifier:** [https://orcid.org/0009-0002-5038-7111](https://orcid.org/0009-0002-5038-7111) (`0009-0002-5038-7111`)
@@ -72,7 +72,11 @@
 
 ---
 
-## 4. Curriculum-as-Code Essay Series (Essays 01–40)
+## 4. Curriculum-as-Code Essay Series (Essays 01–43)
+
+- **[Essay 43: What If I Waited Months to Prototype? – Rapid Sovereign Edge AI & Deterministic AI Solution Architecture on Air-Gapped Apple Silicon](https://alanpruitt.com/essays/essay-43-rapid-edtech-prototyping-antigravity-carbon4-apple-silicon/):** Same-day clean-room EdTech & workforce PWA prototyping (`gail2026.dev`) uniting Google Antigravity CLI/IDE, local Google Gemma 4 / Ollama inference (`15 U.S.C. 9401(3)`), `W3C SKOS` bilingual English/Norteño-Spanish ontology, `U.S. DOL ETA TEN No. 07-25`, `NSF TechAccess (NSF 26-508)`, `W3C PROV-O`, and `9:1` ADA Title II / Section 508 Compliance-as-Code.
+- **[Essay 42: What If I Didn't Log the Telemetry? – Automating ADA Title II, Section 508, and Super Intelligence (SI / AI) Compliance-as-Code](https://alanpruitt.com/essays/essay-42-compliance-as-code-and-master-research-log/):** Continuous 48-hour Independent Verification and Validation (IV&V) telemetry pipeline uniting W3C WCAG 2.2 AA (9:1 contrast) / WCAG 3.0 APCA, Revised Section 508, Executive Order 14434 Super Intelligence (`SI`), local Sovereign Hybrid RAG (`SQLite FTS5 BM25 + 768-dim RRF`), and the 92-entry Master Research Log Observatory.
+- **[Essay 41: What If I Didn't Bridge the Nomenclature? – Operationalizing Executive Order 14434 Super Intelligence (SI), U.S. DOL TEN No. 07-25, and Sovereign Local Hybrid RAG](https://alanpruitt.com/essays/essay-41-super-intelligence-eo-14434-sovereign-hybrid-rag/):** Dual-horizon retrieval and Curriculum-as-Code governance bridging Executive Order 14434 Super Intelligence (`SI`, `91 FR 63129`), `15 U.S.C. 9401(3)` statutory `AI`, U.S. DOL TEN No. 07-25, ADA Title II / Section 508, and zero-CAPEX Sovereign Local Hybrid RAG (`hybrid-rag.dev` + `webcognita.com/govcon-radar/`).
 
 - **[Essay 40: What If I Didn't Operationalize the Framework? – Turning U.S. DOL ETA Advisory TEN No. 07-25 into Born-Accessible Curriculum-as-Code](https://alanpruitt.com/essays/essay-40-federal-workforce-ai-literacy/):** Operationalizing all 5 Foundational AI Content Areas and 7 Community College Delivery Design Principles of U.S. DOL TEN No. 07-25 via Curriculum-as-Code (S-A-R v2.2), air-gapped Edge AI, and 9:1 ADA Title II Compliance as Code.
 - **[Essay 39: What If I Didn't Automate the Threshold?](https://alanpruitt.com/essays/essay-39-automate-the-threshold/):** Why programmatic Canvas rubric validation, 10-7-0 zero-floor thresholds, and air-gapped Edge AI workflows eliminate manual LMS point inflation.

@@ -22,7 +22,7 @@
       </div>
       <div class="text-center my-auto">
         <div class="inline-block p-3 rounded-2xl bg-slate-800/80 border border-slate-700 mb-4 shadow-inner">
-          <svg class="w-10 h-10 sm:w-14 sm:h-14 text-emerald-400 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+          <svg class="w-10 h-10 sm:w-14 sm:h-14 text-emerald-400 mx-auto" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
           </svg>
         </div>
@@ -70,7 +70,7 @@
       <div class="my-auto grid grid-cols-2 gap-4 sm:gap-8">
         <div class="bg-red-950/30 border border-red-800/60 p-4 sm:p-6 rounded-xl">
           <div class="flex items-center gap-2 text-red-400 font-bold text-xs sm:text-base mb-2">
-            <span class="text-lg">❌</span> Unauthenticated Consumer AI
+            <span class="font-mono text-[10px] uppercase px-1.5 py-0.5 rounded bg-red-950 border border-red-700 text-red-200">[PROHIBITED]</span> Unauthenticated Consumer AI
           </div>
           <ul class="text-[11px] sm:text-xs text-red-200/80 space-y-1.5 list-disc pl-4">
             <li>Prompts & documents ingested for public model training.</li>
@@ -80,7 +80,7 @@
         </div>
         <div class="bg-emerald-950/30 border border-emerald-800/60 p-4 sm:p-6 rounded-xl">
           <div class="flex items-center gap-2 text-emerald-400 font-bold text-xs sm:text-base mb-2">
-            <span class="text-lg">✅</span> NetID Enterprise Portals
+            <span class="font-mono text-[10px] uppercase px-1.5 py-0.5 rounded bg-emerald-950 border border-emerald-700 text-emerald-200">[APPROVED]</span> NetID Enterprise Portals
           </div>
           <ul class="text-[11px] sm:text-xs text-emerald-200/80 space-y-1.5 list-disc pl-4">
             <li>Google Gemini Enterprise, U of A GenAI, Copilot.</li>
@@ -170,12 +170,12 @@
       <div class="my-auto text-center">
         <h3 class="text-lg sm:text-2xl font-bold text-white mb-3">The Human Sanitization Protocol</h3>
         <div class="max-w-xl mx-auto bg-slate-800/90 border border-slate-700 p-4 rounded-xl text-left text-xs text-slate-300 space-y-2">
-          <p class="text-red-300 font-bold">❌ Strip all Personally Identifiable Information (PII) before input:</p>
-          <p class="text-slate-300 pl-4">• Student full names, NetIDs, Student IDs, email addresses.<br>• Identifiable personal anecdotes or unique medical/clinical details.</p>
-          <p class="text-emerald-300 font-bold mt-2">✅ Safe Context: Sanitized course outlines, prompts, generic rubrics.</p>
+          <p class="text-red-300 font-bold">[PROHIBITED] Strip all Personally Identifiable Information (PII) before input:</p>
+          <p class="text-slate-300 pl-4">&bull; Student full names, NetIDs, Student IDs, email addresses.<br>&bull; Identifiable personal anecdotes or unique medical/clinical details.</p>
+          <p class="text-emerald-300 font-bold mt-2">[SAFE CONTEXT] Sanitized course outlines, prompts, generic rubrics.</p>
         </div>
       </div>
-      <p class="text-center text-xs text-amber-300 border-t border-slate-800 pt-3">⚠️ FERPA Warning: Stored student outputs can become official records. Maintain ephemeral chat sessions.</p>
+      <p class="text-center text-xs text-amber-300 border-t border-slate-800 pt-3">FERPA Notice: Stored student outputs can become official records. Maintain ephemeral chat sessions.</p>
     </div>
 
     <!-- SLIDE 8: Delimiter Prompt Scaffold -->
@@ -204,19 +204,20 @@
       </div>
       <div class="my-auto overflow-x-auto">
         <table class="w-full text-left text-[10px] sm:text-xs border-collapse">
+          <caption class="sr-only">Institutional AI Data Routing Matrix by Security Classification</caption>
           <thead>
             <tr class="border-b border-slate-700 text-slate-300">
-              <th class="py-1.5 px-2">Data Classification</th>
-              <th class="py-1.5 px-2">Consumer AI</th>
-              <th class="py-1.5 px-2">Enterprise AI (Gemini)</th>
-              <th class="py-1.5 px-2 text-emerald-400">U of A Soteria</th>
+              <th scope="col" class="py-1.5 px-2">Data Classification</th>
+              <th scope="col" class="py-1.5 px-2">Consumer AI</th>
+              <th scope="col" class="py-1.5 px-2">Enterprise AI (Gemini)</th>
+              <th scope="col" class="py-1.5 px-2 text-emerald-400">U of A Soteria</th>
             </tr>
           </thead>
           <tbody class="text-slate-300 divide-y divide-slate-800">
-            <tr><td class="py-1 px-2 font-semibold">Instructional Drafts</td><td class="text-red-400">❌ Prohibited</td><td class="text-emerald-400 font-bold">✅ Approved</td><td class="text-emerald-400">✅ Approved</td></tr>
-            <tr><td class="py-1 px-2 font-semibold">Sanitized Student Work</td><td class="text-red-400">❌ Prohibited</td><td class="text-emerald-400 font-bold">✅ De-identified</td><td class="text-emerald-400">✅ Approved</td></tr>
-            <tr><td class="py-1 px-2 font-semibold">HIPAA / Clinical Data</td><td class="text-red-400">❌ Prohibited</td><td class="text-red-400">❌ Prohibited</td><td class="text-emerald-400 font-bold">✅ Exclusive</td></tr>
-            <tr><td class="py-1 px-2 font-semibold">Restricted (SSN / ITAR)</td><td class="text-red-400 font-bold">❌ NEVER</td><td class="text-red-400 font-bold">❌ NEVER</td><td class="text-red-400 font-bold">❌ NEVER</td></tr>
+            <tr><th scope="row" class="py-1 px-2 font-semibold text-left">Instructional Drafts</th><td class="text-red-400">Prohibited</td><td class="text-emerald-400 font-bold">Approved</td><td class="text-emerald-400">Approved</td></tr>
+            <tr><th scope="row" class="py-1 px-2 font-semibold text-left">Sanitized Student Work</th><td class="text-red-400">Prohibited</td><td class="text-emerald-400 font-bold">De-identified Only</td><td class="text-emerald-400">Approved</td></tr>
+            <tr><th scope="row" class="py-1 px-2 font-semibold text-left">HIPAA / Clinical Data</th><td class="text-red-400">Prohibited</td><td class="text-red-400">Prohibited</td><td class="text-emerald-400 font-bold">Exclusive</td></tr>
+            <tr><th scope="row" class="py-1 px-2 font-semibold text-left">Restricted (SSN / ITAR)</th><td class="text-red-400 font-bold">NEVER</td><td class="text-red-400 font-bold">NEVER</td><td class="text-red-400 font-bold">NEVER</td></tr>
           </tbody>
         </table>
       </div>

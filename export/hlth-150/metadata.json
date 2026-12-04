@@ -19,8 +19,8 @@
   "description": "Standardized ZTC OER module package for HLTH-150 (Nutrition for Exercise & Sport: Performance Nutrition & Dietary Guidelines) incorporating Curriculum-as-Code publishing, the Clinical Framing Protocol (Pattern / Rule / Solve), 2025–2030 Dietary Guidelines for Americans (\"Real Food\" Focus) as the Academic Single Source of Truth (SSoT), and the U.S. Department of Labor AI Literacy Framework (TEN No. 07-25) with WCAG 2.2 AA (9:1 Double-Contrast Guard) compliance.",
   "url": "https://alanpruitt.com/export/hlth-150/metadata.json",
   "sameAs": [
-    "https://www.oercommons.org/courses/hlth-150",
-    "https://exwdemo.dev"
+    "https://exwdemo.dev",
+    "https://zenodo.org/communities/curriculum-as-code"
   ],
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -77,8 +77,9 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Arizona Western College — Matador Wellness Center Clinical AI Residency",
-    "url": "https://alanpruitt.com/"
+    "@id": "https://www.webcognita.com/#organization",
+    "name": "Webcognita LLC",
+    "url": "https://www.webcognita.com/"
   },
   "audience": {
     "@type": "EducationalAudience",

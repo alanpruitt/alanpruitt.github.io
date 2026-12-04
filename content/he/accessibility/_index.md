@@ -309,5 +309,5 @@ layout: "single"
 
 מסגרות הנגישות, הקוד הפתוח (`CC BY-NC-SA 4.0`) והמחקרים באתר זה משקפים מחקר והנדסה עצמאיים של אלן פרואיט ואינם מהווים עמדה רשמית של Arizona Western College או של The University of Arizona. לדיווח על חסם נגישות או לתיאום שיתוף פעולה מחקרי:
 
-**Alan Pruitt**  
-דוא"ל: `alan.pruitt@gmail.com` • נושא: `Accessibility Feedback - alanpruitt.com`
+**Alan Pruitt, B.S. | Webcognita LLC**  
+דוא"ל: `alan@webcognita.com` • נושא: `Accessibility Feedback - alanpruitt.com`

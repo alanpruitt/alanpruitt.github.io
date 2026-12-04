@@ -8,8 +8,8 @@ description: "Política de privacidad, arquitectura sin rastreo y prácticas de 
 
 ## Alcance, Fecha de Entrada en Vigor y Entidades Cubiertas
 
-* **Fecha de Entrada en Vigor:** 10 de noviembre de 2026
-* **Entidades Cubiertas:** `alanpruitt.com` (Manifiesto Educativo y Publicación de Ensayos), `webcognita.com` (Consultoría y Activos Digitales de Webcognita LLC) y utilidades educativas complementarias ejecutadas en el navegador (incluyendo `exwtoolkit.com`).
+* **Fecha de Entrada en Vigor:** 4 de diciembre de 2026
+* **Entidades Cubiertas:** `alanpruitt.com` (Manifiesto Educativo, Ensayos y Ciencia Abierta), `webcognita.com` (Servicios Profesionales Personalizados, Auditorías y Capacitación en Vivo de Webcognita LLC) y utilidades educativas complementarias ejecutadas en el navegador (incluyendo `exwtoolkit.com`).
 
 ---
 
@@ -25,15 +25,15 @@ Webcognita LLC (empresa propiedad de veteranos, VOSB) y Alan Pruitt ("nosotros" 
 
 Recopilamos únicamente los datos esenciales necesarios para entregar contenido estático y cumplir con transacciones profesionales de consultoría o educación:
 
-* **Telemetría Técnica Pasiva:** Cuando visita `alanpruitt.com` o `webcognita.com`, los registros estándar de servidor procesados a través de nuestra infraestructura de alojamiento estático y distribución perimetral (incluyendo GitHub Pages y enrutamiento DNS/TLS de Cloudflare) pueden registrar automáticamente datos básicos de conexión, como su dirección IP, tipo de navegador, sistema operativo y marcas de tiempo de acceso. Estos datos se utilizan exclusivamente para seguridad de red, enrutamiento y mantenimiento de disponibilidad.
-* **Comunicaciones Directas del Usuario:** Si se comunica con nosotros directamente por correo electrónico o adquiere servicios profesionales o productos digitales a través de Webcognita LLC, recopilamos los datos de contacto necesarios (como su nombre, afiliación institucional y dirección de correo electrónico) únicamente para responder a sus consultas o procesar su pedido.
+* **Telemetría Técnica Pasiva:** Cuando visita `alanpruitt.com` o `webcognita.com`, los registros estándar de servidor procesados a través de nuestra infraestructura de alojamiento estático y DNS/TLS autoritativo (GitHub Pages / Fastly CDN y Namecheap con `DNSSEC`) pueden registrar automáticamente datos básicos de conexión, como su dirección IP, tipo de navegador, sistema operativo y marcas de tiempo de acceso. Estos datos se utilizan exclusivamente para seguridad de red, enrutamiento y mantenimiento de disponibilidad.
+* **Comunicaciones Directas del Usuario:** Si se comunica con nosotros directamente por correo electrónico o contrata servicios profesionales personalizados de Webcognita LLC (programación a medida, auditoría forense, remediación de archivos, manuales estratégicos o capacitación en vivo), recopilamos únicamente los datos de contacto institucionales necesarios para responder a su consulta o ejecutar un Alcance de Trabajo (SOW).
 * **Simuladores en el Navegador sin Datos Personales (Zero-PII):** Las calculadoras interactivas y los simuladores educativos (como la Calculadora de ROI de ADA Título II en `alanpruitt.com` y las herramientas de enseñanza clínica en `exwtoolkit.com`) se ejecutan íntegramente en la memoria local de su navegador. Ningún dato ingresado, signo vital simulado ni modelo financiero institucional se transmite ni almacena en nuestros servidores.
 
 ---
 
 ### 3. Procesamiento de Pagos mediante Stripe (`webcognita.com`)
 
-Todas las transacciones financieras de los servicios de Webcognita LLC (como talleres, paquetes de herramientas digitales o contratos de consultoría) se procesan de forma segura a través de **Stripe, Inc.**
+Todas las transacciones con tarjeta institucional de compra para los servicios profesionales de Webcognita LLC (auditorías forenses, remediación de archivos, programación a medida, manuales estratégicos y capacitación en vivo) se procesan de forma segura a través de **Stripe, Inc.**
 
 * **Cero Almacenamiento en Servidor:** Los números de tarjetas de crédito, datos bancarios y credenciales financieras sensibles **nunca tocan nuestros servidores web**.
 * **Cumplimiento Normativo:** Todos los flujos de pago se gestionan íntegramente dentro de entornos de pago tokenizados y seguros de Stripe que cumplen con los estrictos estándares de seguridad PCI-DSS. Conservamos únicamente los registros de transacciones necesarios para la contabilidad fiscal y el cumplimiento corporativo.
@@ -65,7 +65,7 @@ Usted tiene derecho a solicitar el acceso, la corrección o la eliminación de c
 
 Para consultas sobre privacidad, solicitudes de eliminación de datos o preguntas relacionadas con esta política, comuníquese con:
 
-* **Director Principal:** Alan Pruitt
-* **Organización:** Webcognita LLC (Veteran-Owned Small Business)
-* **Anexo de Cumplimiento Institucional:** [Anexo de Procesamiento de Datos (DPA)](/es/dpa/) • [Anexo de Propiedad Intelectual y OER](/es/ip-oer/) • [Términos de Servicio](/es/terms/)
-* **Correo Electrónico de Contacto:** `alan.pruitt@gmail.com`
+* **Director Principal:** Alan Pruitt, B.S.
+* **Organización:** Webcognita LLC (Veteran-Owned Small Business • `SAM.gov UEI: EZ34U9KNJA17` • `CAGE: 4ZCN6`)
+* **Anexo de Cumplimiento Institucional:** [Anexo de Procesamiento de Datos (DPA)](/es/dpa/) • [Anexo de Propiedad Intelectual y OER](/es/ip-oer/) • [Términos de Servicio](/es/terms/) • [Directorio Corporativo Webcognita](https://www.webcognita.com/contact.html)
+* **Correo Oficial de Privacidad y Contrataciones:** `alan@webcognita.com`

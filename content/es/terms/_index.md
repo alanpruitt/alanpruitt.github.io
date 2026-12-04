@@ -1,88 +1,92 @@
 ---
 title: "Términos de Servicio"
 date: 2026-11-10T08:00:00-07:00
+lastmod: 2026-12-04T10:45:00-07:00
 draft: false
 layout: "single"
-description: "Términos de Servicio, acuerdos de consultoría, licencias de propiedad intelectual y avisos regulatorios para Webcognita LLC, webcognita.com y alanpruitt.com."
+description: "Términos de Servicio, contratos de servicios profesionales personalizados, propiedad intelectual y avisos regulatorios para Webcognita LLC, webcognita.com y alanpruitt.com."
 ---
 
 ## Alcance, Fecha de Entrada en Vigor y Propiedades Aplicables
 
-* **Fecha de Entrada en Vigor:** 10 de noviembre de 2026
+* **Fecha de Entrada en Vigor:** 4 de diciembre de 2026
 * **Entidad:** Webcognita LLC (empresa propiedad de veteranos, VOSB) y Alan Pruitt ("nosotros" o "nuestro")
-* **Propiedades Aplicables:** `webcognita.com` (Consultoría, Talleres y Productos Digitales de Webcognita LLC), `alanpruitt.com` (Manifiesto Educativo, Ensayos y Arquitectura Abierta) y utilidades educativas complementarias (incluyendo `exwtoolkit.com`).
+* **Propiedades Aplicables:** `webcognita.com` (Servicios Profesionales Personalizados, Auditorías Forenses y Capacitación en Vivo de Webcognita LLC), `alanpruitt.com` (Manifiesto Educativo, Ensayos y Arquitectura Abierta de Referencia) y utilidades educativas abiertas sin inicio de sesión (incluyendo `exwtoolkit.com`).
 
 ---
 
 ### 1. Aceptación de los Términos y Separación Institucional
 
-Al acceder a `webcognita.com` o `alanpruitt.com`, adquirir productos digitales o contratar a Webcognita LLC para servicios de consultoría profesional, talleres de arquitectura de inteligencia artificial o servicios educativos, usted acepta quedar vinculado por estos Términos de Servicio. Si no está de acuerdo con alguna parte de estos términos, no debe utilizar nuestros servicios ni adquirir nuestros productos.
+Al acceder a `webcognita.com` o `alanpruitt.com`, o al contratar a Webcognita LLC para servicios profesionales personalizados bajo un Alcance de Trabajo (Statement of Work, SOW) u Orden de Compra, usted acepta quedar vinculado por estos Términos de Servicio.
 
-* **Aviso de Separación Institucional:** Webcognita LLC y `alanpruitt.com` son operados de manera independiente por Alan Pruitt. Los ensayos publicados, contratos de consultoría y paquetes de herramientas digitales representan trabajo independiente y no reflejan las posiciones oficiales, políticas ni avales de Arizona Western College ni de ninguna institución asociada. Ninguna institución educativa es parte de ninguna transacción comercial o acuerdo de consultoría celebrado con Webcognita LLC, a menos que se formalice explícitamente mediante un Alcance de Trabajo (SOW) institucional.
-
----
-
-### 2. Servicios de Consultoría Profesional
-
-Para cualquier consultoría individual, auditoría técnica, sesión estratégica institucional o proyecto personalizado proporcionado por Webcognita LLC:
-
-* **Alcance del Trabajo:** Los entregables específicos, cronogramas y precios se definirán en un Alcance de Trabajo (Statement of Work, SOW) o acuerdo de facturación independiente.
-* **Responsabilidades del Cliente:** Los clientes aceptan proporcionar acceso oportuno a la documentación necesaria, cooperación y retroalimentación requerida para completar satisfactoriamente el proyecto.
-* **Programación y Cancelaciones:** Las sesiones de consultoría programadas deben cancelarse o reprogramarse con al menos 24 horas de anticipación. Las sesiones perdidas sin aviso previo pueden implicar la pérdida del honorario de la sesión a nuestra discreción.
+* **Aviso de Separación Institucional:** Webcognita LLC y `alanpruitt.com` son operados de manera independiente por Alan Pruitt desde su sede comercial privada en Yuma, Arizona. Los ensayos publicados, marcos de ciencia abierta y contratos de servicios profesionales representan trabajo independiente y no reflejan las posiciones oficiales, políticas ni avales de Arizona Western College, The University of Arizona ni de ninguna institución asociada. Ninguna institución educativa es parte de una transacción comercial con Webcognita LLC salvo que se formalice explícitamente mediante un Alcance de Trabajo (SOW) u Orden de Compra institucional.
 
 ---
 
-### 3. Productos Digitales y Licencias Comerciales
+### 2. Cinco Líneas Exclusivas de Servicios Profesionales (Cero Venta de Software Enlatado o Hardware)
 
-Cuando adquiere un producto digital comercial, paquete de herramientas, recurso curricular o plantilla de Webcognita LLC:
+Webcognita LLC opera exclusivamente como firma de servicios profesionales no gravables (`A.R.S. § 42-5061(A)(1)` • Ciudad de Yuma `#SERV-051803`). Todo contrato institucional, gubernamental o comercial se limita estrictamente a cinco líneas de servicios profesionales:
 
-* **Concesión de Licencia:** Se le otorga una licencia no exclusiva, intransferible y revocable para descargar y utilizar el activo digital para su uso personal, operaciones comerciales internas o el contexto institucional específico indicado al momento de la compra.
-* **Restricciones:** No está permitido revender, redistribuir, sublicenciar ni publicar abiertamente nuestras plantillas comerciales propietarias, códigos fuente o marcos de consultoría como productos comerciales independientes sin autorización expresa por escrito.
-* **Ventas Finales:** Debido a la naturaleza de descarga inmediata de los productos digitales, todas las ventas de paquetes de herramientas digitales, código y guías son definitivas, salvo que se indique lo contrario por escrito o lo exija la legislación aplicable de protección al consumidor.
+1. **Programación Informática a Medida:** Compiladores Curriculum-as-Code (`CaC`), integración API GraphQL/REST en Canvas LMS e ingeniería RAG Híbrido local sin salida a la nube (`NAICS 541511` / `541512`).
+2. **Auditoría Forense de Accesibilidad:** Evaluaciones programáticas de cumplimiento bajo `ADA Título II` (`28 CFR Parte 35`), `Sección 508`, `WCAG 2.2 AA` (Guardia de Doble Contraste `9:1`), `WCAG 3.0 APCA` e `ISO 14289-1 (PDF/UA-1)`.
+3. **Remediación Personalizada de Archivos:** Remediación estructural verificada de documentos HTML, Markdown y `PDF/UA-1` (`veraPDF 106/106`) del cliente.
+4. **Manuales Estratégicos y Gobernanza:** Guías personalizadas de gobernanza de IA, `U.S. DOL ETA TEN N.º 07-25`, soberanía `FERPA` y preparación técnica (`NAICS 541611` / `541690`).
+5. **Capacitación de Personal en Vivo:** Talleres sincrónicos de alfabetización en IA y diseño instruccional para docentes y equipos institucionales (`NAICS 611420` / `611430` / `611710`).
+
+Webcognita LLC **no** vende, revende, arrienda ni licencia suscripciones de software preescrito ("enlatado" / SaaS) ni equipos físicos de hardware (`ADOR Ruling TPR 93-48`).
 
 ---
 
-### 4. Pagos y Facturación
+### 3. Alcances de Trabajo (SOW), Entregables Personalizados y Programación
 
-* **Procesamiento por Terceros:** Todos los pagos se procesan de forma segura a través de **Stripe, Inc.** Al enviar la información de pago, usted autoriza a Stripe y a Webcognita LLC a realizar el cargo en el método de pago designado por el monto total de su compra.
-* **Cambios de Precios:** Webcognita LLC se reserva el derecho de modificar los precios de los niveles de consultoría o productos digitales en cualquier momento. Los cambios de precios no afectarán los contratos de consultoría activos prepagados ni las compras digitales anteriores.
+* **Alcance del Trabajo:** Los entregables específicos, criterios de aceptación, cronogramas y honorarios fijos se rigen por un Alcance de Trabajo (SOW) u Orden de Compra firmada.
+* **Responsabilidades del Cliente:** El cliente acepta facilitar acceso oportuno a los documentos en alcance y retroalimentación técnica necesaria para ejecutar el servicio profesional.
+* **Derechos sobre Entregables:** La titularidad y licencia operativa interna del cliente sobre los entregables personalizados, junto con la reserva de Propiedad Intelectual Preexistente de Webcognita LLC (`FAR 12.212`), se rigen por el [Anexo de Propiedad Intelectual y OER](/es/ip-oer/) y el SOW aplicable.
+* **Programación y Cancelaciones:** Las sesiones estratégicas y talleres en vivo deben reprogramarse con al menos 24 horas de anticipación.
+
+---
+
+### 4. Pagos, Tarjetas Institucionales de Compra y Facturación
+
+* **Órdenes de Compra, ACH y Tarjetas Gubernamentales (`GSA SmartPay 3` / P-Cards):** Las entidades públicas e instituciones educativas pueden efectuar pagos vía transferencia ACH/EFT (`SAM.gov` / `AZ APP` / `PIEE WAWF`) o facturación tokenizada mediante **Stripe, Inc.** compatible con tarjetas institucionales bajo umbrales de microcompra y adquisición simplificada.
+* **Actualización de Tarifas:** Las tarifas de referencia pueden actualizarse prospectivamente sin afectar Órdenes de Compra o Alcances de Trabajo vigentes.
 
 ---
 
 ### 5. Derechos de Propiedad Intelectual y Recursos Educativos Abiertos (OER)
 
-* **Propiedad Intelectual Propietaria y Escritos Originales:** Todos los ensayos originales, arquitecturas de software, herramientas comerciales y marcos metodológicos (incluyendo el Protocolo de Encuadre Clínico [Patrón / Regla / Solución], el Estándar S-A-R y los flujos de Curriculum-as-Code) publicados en `webcognita.com` y `alanpruitt.com` siguen siendo propiedad intelectual de Webcognita LLC y Alan Pruitt. Queda prohibida su reproducción o redistribución comercial sin permiso por escrito.
-* **Recursos Educativos Abiertos (`CC BY 4.0`):** Los paquetes curriculares públicos y conjuntos de datos académicos designados explícitamente bajo la licencia **Creative Commons Atribución 4.0 Internacional (`CC BY 4.0`)** pueden compartirse y adaptarse con fines educativos y de investigación, siempre que se otorgue el crédito correspondiente a Alan Pruitt (`alanpruitt.com`).
-* **Propiedad Intelectual del Cliente:** Usted conserva la plena titularidad de cualquier código propietario, dato institucional o documento que suministre a Webcognita LLC con el propósito de un contrato de consultoría.
+* **Propiedad Intelectual Preexistente y Escritos Originales:** Todas las arquitecturas de software, compiladores CI/CD de accesibilidad, motores RAG Híbrido y marcos metodológicos (incluyendo el Protocolo de Encuadre Clínico [`Patrón / Regla / Solución`], el Estándar S-A-R y los motores Curriculum-as-Code) permanecen bajo la titularidad exclusiva de Webcognita LLC y Alan Pruitt (`FAR 12.212` / `FAR 52.227-19`). Queda prohibida su reventa o redistribución comercial sin autorización escrita.
+* **Recursos Educativos Abiertos (`CC BY-NC-SA 4.0`):** Los documentos técnicos, ensayos, paquetes curriculares públicos y conjuntos de datos académicos en `alanpruitt.com` se publican bajo licencia **Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (`CC BY-NC-SA 4.0`)** para uso educativo y de investigación no comercial otorgando crédito a Alan Pruitt (`alanpruitt.com`), salvo que un entregable financiado por subvención federal exija explícitamente `CC BY 4.0` conforme a `2 CFR § 200.315` / `29 CFR § 2900.13` (véase el [Anexo de Propiedad Intelectual y OER](/es/ip-oer/)).
+* **Propiedad Intelectual del Cliente:** El cliente conserva la plena titularidad de cualquier documento, programa de estudio o dato institucional suministrado a Webcognita LLC para fines de auditoría, remediación o consultoría.
 
 ---
 
 ### 6. Avisos Legales y Limitación de Responsabilidad
 
-* **Activos Digitales "Tal Cual" ("As-Is"):** Los productos digitales, marcos educativos, calculadoras y fragmentos de código se proporcionan "tal cual" y "según disponibilidad", sin garantías de ningún tipo, ya sean expresas o implícitas.
-* **Sin Asesoría Legal, Regulatoria ni Médica:** Las matrices de cumplimiento arquitectónico, puntos de referencia de ROI (incluyendo las herramientas de modelado del Título II de la ADA `28 CFR Parte 35` y `WCAG 2.2 AA` / `WCAG 3.0`) y las calculadoras educativas (`exwtoolkit.com`) se proporcionan únicamente con fines de ingeniería estratégica y modelado instruccional. No constituyen asesoría legal formal, certificación regulatoria, consejo médico ni diagnóstico clínico. Las instituciones y los profesionales deben verificar la implementación dentro de sus propios marcos de gobernanza legal y clínica.
-* **Resultados de Consultoría:** Si bien aplicamos las mejores prácticas de la industria y experiencia profesional en todos los proyectos de consultoría, los resultados técnicos e institucionales dependen de variables externas; por lo tanto, no garantizamos resultados financieros específicos, adjudicación de subvenciones ni implementaciones de software de terceros libres de errores.
-* **Limitación de Responsabilidad:** En la medida máxima permitida por la ley, la responsabilidad total acumulada de Webcognita LLC por cualquier reclamación derivada de estos términos o de nuestros servicios no excederá el monto total pagado por usted a Webcognita LLC por el producto o servicio específico en cuestión durante los seis meses anteriores.
+* **Utilidades Públicas de Referencia "Tal Cual" ("As-Is"):** Los ensayos, artículos técnicos y simuladores abiertos ejecutados en el navegador (`exwtoolkit.com`, `alanpruitt.com/roi-calculator/`) se ofrecen como demostraciones públicas "tal cual" sin garantías expresas ni implícitas.
+* **Sin Asesoría Legal, Regulatoria ni Médica:** Las matrices de cumplimiento arquitectónico, modelos de ROI (`ADA Título II 28 CFR Parte 35`, `Sección 508`, `WCAG 2.2 AA / 3.0`) y simuladores educativos tienen fines exclusivos de ingeniería e instrucción y no constituyen asesoría jurídica formal ni consejo médico.
+* **Limitación de Responsabilidad:** En la medida máxima permitida por la legislación aplicable de contrataciones, la responsabilidad total acumulada de Webcognita LLC derivada de un contrato de servicios profesionales no excederá los honorarios efectivamente pagados bajo el Alcance de Trabajo específico durante los seis meses previos.
 
 ---
 
 ### 7. Ley Aplicable
 
-Estos Términos de Servicio se regirán e interpretarán de conformidad con las leyes del Estado de Arizona y de los Estados Unidos de América, sin dar efecto a ningún principio sobre conflicto de leyes.
+Salvo cuando la normativa federal de adquisiciones (`FAR`) o la legislación estatal de contratación pública exijan jurisdicción específica en un contrato público firmado, estos Términos se rigen por las leyes del Estado de Arizona y de los Estados Unidos de América.
 
 ---
 
 ### 8. Modificaciones de los Términos
 
-Nos reservamos el derecho de actualizar o modificar estos Términos de Servicio en cualquier momento. Cuando realicemos cambios sustanciales, actualizaremos la "Fecha de Entrada en Vigor" en la parte superior de esta página. Su uso continuado de nuestros sitios web o servicios después de cualquier actualización constituye su aceptación de los términos revisados.
+Podemos actualizar estos Términos de Servicio periódicamente indicando la nueva "Fecha de Entrada en Vigor" en la parte superior.
 
 ---
 
 ### 9. Información de Contacto
 
-Para preguntas, permisos, notificaciones legales o consultas relacionadas con estos Términos de Servicio, comuníquese con:
+Para contrataciones, Alcances de Trabajo (SOW), permisos o notificaciones legales, comuníquese con:
 
-* **Director Principal:** Alan Pruitt
-* **Organización:** Webcognita LLC (Veteran-Owned Small Business)
-* **Anexo de Cumplimiento Institucional:** [Anexo de Procesamiento de Datos (DPA)](/es/dpa/) • [Anexo de Propiedad Intelectual y OER](/es/ip-oer/) • [Política de Privacidad](/es/privacy/)
-* **Correo Electrónico de Contacto:** `alan.pruitt@gmail.com`
+* **Director Principal:** Alan Pruitt, B.S.
+* **Organización:** Webcognita LLC (Veteran-Owned Small Business • `SAM.gov UEI: EZ34U9KNJA17` • `CAGE: 4ZCN6`)
+* **Sede y Horario Estándar de Operación:** `1906 S 6th Ave, Yuma, AZ 85364` • `Lunes a Viernes, 8:00 AM – 5:00 PM MST (Arizona)`
+* **Anexos de Cumplimiento Institucional:** [Anexo de Procesamiento de Datos (DPA)](/es/dpa/) • [Anexo de Propiedad Intelectual y OER](/es/ip-oer/) • [Política de Privacidad](/es/privacy/) • [Directorio Corporativo Webcognita](https://www.webcognita.com/contact.html)
+* **Correo Oficial de Contrataciones y Avisos Legales:** `alan@webcognita.com`

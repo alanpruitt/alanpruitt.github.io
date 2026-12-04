@@ -28,7 +28,7 @@ description: "Cláusulas contractuales estándar sobre propiedad intelectual pre
 
 ### 2. Propiedad Intelectual Institucional del Cliente y Entregables Personalizados
 
-1. **Titularidad de la Propiedad Intelectual del Cliente:** El Cliente conserva la titularidad única y exclusiva de todos los materiales institucionales preexistentes, logotipos, marcas registradas, plantillas de programas de estudio y datos institucionales propietarios suministrados al Proveedor con el propósito de ejecutar la consultoría o el desarrollo de productos digitales ("Propiedad Intelectual del Cliente").
+1. **Titularidad de la Propiedad Intelectual del Cliente:** El Cliente conserva la titularidad única y exclusiva de todos los materiales institucionales preexistentes, logotipos, marcas registradas, plantillas de programas de estudio y datos institucionales propietarios suministrados al Proveedor con el propósito de ejecutar el Alcance de Trabajo (SOW) de servicios profesionales personalizados ("Propiedad Intelectual del Cliente").
 2. **Entregables Personalizados y Trabajo por Encargo ("Work-for-Hire"):** Salvo que se especifique lo contrario en un Alcance de Trabajo explícito y firmado, los materiales curriculares personalizados, la documentación específica o los activos digitales creados a medida que hayan sido explícitamente encargados y pagados por el Cliente bajo una estructura de tarifas comerciales designada se licenciarán o cederán al Cliente según lo acordado por escrito. A falta de una cesión expresa por escrito, una vez efectuado el pago total de los honorarios aplicables, se otorga al Cliente una licencia perpetua, no exclusiva, intransferible y libre de regalías para usar, adaptar y distribuir dichos entregables personalizados únicamente para las operaciones educativas y administrativas internas del Cliente.
 3. **Propiedad Intelectual del Proveedor Integrada:** En la medida en que cualquier entregable personalizado incorpore o dependa de componentes integrados de la Propiedad Intelectual Preexistente del Proveedor (tales como plantillas de componentes HTML/CSS accesibles, estructuras de rúbricas o calculadoras ejecutadas en el navegador), el Proveedor conserva la plena titularidad de dicha Propiedad Intelectual y otorga al Cliente una licencia perpetua, no exclusiva y libre de regalías para utilizar dichos componentes integrados únicamente como parte del material curricular entregado. El Cliente no podrá extraer, revender ni sublicenciar la Propiedad Intelectual del Proveedor integrada como un producto o servicio comercial independiente.
 
@@ -54,8 +54,8 @@ description: "Cláusulas contractuales estándar sobre propiedad intelectual pre
 
 Este Anexo de Propiedad Intelectual y Licencias OER complementa los [Términos de Servicio de Webcognita LLC](/es/terms/), la [Política de Privacidad](/es/privacy/) y el [Anexo de Procesamiento de Datos (DPA)](/es/dpa/).
 
-* **Proveedor:** Webcognita LLC (Veteran-Owned Small Business • 100% Sole-Member LLC)
-* **Director Principal:** Alan Pruitt
+* **Proveedor:** Webcognita LLC (Veteran-Owned Small Business • 100% Sole-Member LLC • `SAM.gov UEI: EZ34U9KNJA17` • `CAGE: 4ZCN6`)
+* **Director Principal:** Alan Pruitt, B.S.
 * **Sede y Horario Estándar de Operación:** `1906 S 6th Ave, Yuma, AZ 85364` • `Lunes a Viernes, 8:00 AM – 5:00 PM MST (Arizona)`
 * **URL Canónica del Anexo IP y OER:** `https://alanpruitt.com/es/ip-oer/`
-* **Correo Electrónico de Contacto:** `alan.pruitt@gmail.com`
+* **Correo Oficial de Propiedad Intelectual y Contrataciones:** `alan@webcognita.com` ([Directorio Corporativo Webcognita](https://www.webcognita.com/contact.html))

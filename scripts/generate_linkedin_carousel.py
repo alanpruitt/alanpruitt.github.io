@@ -53,7 +53,7 @@ def wrap_text(text, max_width, font_name, font_size, c):
 def create_carousel():
     # Square format: 15 inches x 15 inches at 72 DPI = 1080x1080 px
     page_size = (1080, 1080)
-    pdf_path = "essay_37_linkedin_carousel.pdf"
+    pdf_path = "scratch/essay_37_linkedin_carousel.pdf"
     
     c = NumberedCanvas(pdf_path, pagesize=page_size)
     

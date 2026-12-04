@@ -177,9 +177,9 @@ Alan Pruitt ("Coach Alan") audita y compila `alanpruitt.com`, sus 42 ensayos bil
     </thead>
     <tbody>
       <tr>
-        <th scope="row">42 Ensayos Bilingües, 11 PWAs y 419 Páginas HTML EXW</th>
+        <th scope="row">43 Ensayos Bilingües, 11 PWAs y 419 Páginas HTML EXW</th>
         <td><span class="ap-pass-pill">APROBADO &bull; 0 ERRORES</span><br><code>pour_audit.py</code> (WCAG 2.2 AA &bull; &ge;9:1)</td>
-        <td><a href="/es/essays/" class="ap-dl-btn">Explorar 42 Ensayos HTML</a></td>
+        <td><a href="/es/essays/" class="ap-dl-btn">Explorar 43 Ensayos HTML</a></td>
       </tr>
       <tr>
         <th scope="row">White Paper 00: Origen y Evolución de Curriculum-as-Code</th>
@@ -225,7 +225,7 @@ Alan Pruitt ("Coach Alan") audita y compila `alanpruitt.com`, sus 42 ensayos bil
   </table>
 </div>
 
-*Los anexos corporativos de contratación federal y estatal (Declaración de Capacidades, CV Principal y Memorando CMMC Nivel 1) están igualmente verificados con `106/106` reglas `veraPDF` (`0` errores) en el [Registro Dual de Accesibilidad de Webcognita LLC](https://www.webcognita.com/accessibility.html#pdfua-ledger).*
+*Los anexos corporativos de contratación federal y estatal (Declaración de Capacidades, CV Principal, Resumen Cyber Forward y Memorando CMMC Nivel 1) están igualmente verificados con `106/106` reglas `veraPDF` (`0` errores) en el [Registro Dual de Accesibilidad de Webcognita LLC](https://www.webcognita.com/accessibility.html#pdfua-ledger).*
 
 ---
 
@@ -233,5 +233,5 @@ Alan Pruitt ("Coach Alan") audita y compila `alanpruitt.com`, sus 42 ensayos bil
 
 Los marcos y auditorías publicados aquí corresponden a la investigación independiente de Alan Pruitt y no representan posturas oficiales de Arizona Western College ni de The University of Arizona. Para reportar cualquier barrera digital:
 
-**Alan Pruitt**  
-Correo electrónico: `alan.pruitt@gmail.com` • Asunto: `Retroalimentación de Accesibilidad - alanpruitt.com`
+**Alan Pruitt, B.S. | Webcognita LLC**  
+Correo electrónico: `alan@webcognita.com` • Asunto: `Retroalimentación de Accesibilidad - alanpruitt.com`

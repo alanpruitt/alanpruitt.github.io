@@ -28,7 +28,7 @@ description: "Standard contract clauses defining pre-existing intellectual prope
 
 ### 2. Institutional Client Intellectual Property and Custom Deliverables
 
-1. **Client IP Ownership:** Customer retains sole and exclusive ownership of all pre-existing institutional materials, logos, trademarks, syllabus templates, and proprietary institutional data supplied to Provider for the purpose of executing the consulting engagement or digital product build ("Customer IP").
+1. **Client IP Ownership:** Customer retains sole and exclusive ownership of all pre-existing institutional materials, logos, trademarks, syllabus templates, and proprietary institutional data supplied to Provider for the purpose of executing the custom professional services Statement of Work ("Customer IP").
 2. **Custom Deliverables & Work-for-Hire:** Unless otherwise specified in an explicit, signed Statement of Work, custom courseware, specific curriculum documentation, or bespoke digital assets explicitly commissioned and paid for by the Customer under a designated commercial fee structure shall be licensed or assigned to the Customer as agreed upon in writing. In the absence of an express written assignment, upon full payment of all applicable fees, Customer is granted a perpetual, non-exclusive, non-transferable, royalty-free license to use, adapt, and distribute such custom deliverables solely for the Customer's internal educational and administrative operations.
 3. **Embedded Provider IP:** To the extent that any custom deliverable incorporates or relies upon embedded components of Pre-Existing Provider IP (such as accessible HTML/CSS component templates, rubric structures, or client-side calculator embeds), Provider retains full ownership of such Provider IP and grants the Customer a perpetual, non-exclusive, royalty-free license to use those embedded components solely as integrated within the delivered courseware. Customer may not extract, resell, or sublicense embedded Provider IP as a standalone commercial product or service.
 
@@ -54,8 +54,8 @@ description: "Standard contract clauses defining pre-existing intellectual prope
 
 This Intellectual Property and OER Licensing Rider supplements the [Webcognita LLC Terms of Service](/terms/), [Privacy Policy](/privacy/), and [Data Processing Addendum (DPA)](/dpa/).
 
-* **Provider:** Webcognita LLC (100% Veteran-Owned, Sole-Member Small Business • VOSB)
-* **Principal:** Alan Pruitt
+* **Provider:** Webcognita LLC (100% Veteran-Owned, Sole-Member Small Business • VOSB • `SAM.gov UEI: EZ34U9KNJA17` • `CAGE: 4ZCN6`)
+* **Principal:** Alan Pruitt, B.S.
 * **Headquarters & Standard Operating Hours:** `1906 S 6th Ave, Yuma, AZ 85364` • `Monday–Friday, 8:00 AM – 5:00 PM MST (Arizona)`
 * **Canonical IP & OER Rider URL:** `https://alanpruitt.com/ip-oer/`
-* **Contact Email:** `alan.pruitt@gmail.com`
+* **Official IP & Contracting Email:** `alan@webcognita.com` ([Webcognita Contact Directory](https://www.webcognita.com/contact.html))

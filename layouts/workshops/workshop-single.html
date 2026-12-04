@@ -271,19 +271,25 @@ pre, code, .prompt-box, .capstone-box, textarea {
                 </nav>
 
                 {{ if .IsTranslated }}
+                {{- $enUrl := .RelPermalink -}}
+                {{- $esUrl := .RelPermalink -}}
+                {{- range .AllTranslations -}}
+                    {{- if eq .Lang "en" -}}{{- $enUrl = .RelPermalink -}}{{- end -}}
+                    {{- if eq .Lang "es" -}}{{- $esUrl = .RelPermalink -}}{{- end -}}
+                {{- end -}}
                 <nav class="flex items-center rounded-lg border border-zinc-200 bg-zinc-50 p-1 dark:border-zinc-800 dark:bg-zinc-900 gap-1" aria-label="Language Switcher">
                     <a 
-                      href="" 
-                      class="min-h-[32px] min-w-[32px] flex items-center justify-center rounded px-2 text-xs font-bold uppercase transition {{ if eq .Lang "en" }}bg-white text-zinc-950 shadow-sm dark:bg-zinc-800 dark:text-white{{ else }}text-zinc-500 hover:text-zinc-900 dark:hover:text-white{{ end }}"
-                      aria-label="Switch to English"
+                      href="{{ $enUrl }}" 
+                      class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded px-2 text-xs font-bold uppercase transition {{ if eq .Lang "en" }}bg-white text-zinc-950 shadow-sm dark:bg-zinc-800 dark:text-white{{ else }}text-zinc-500 hover:text-zinc-900 dark:hover:text-white{{ end }}"
+                      aria-label="EN — Switch to English"
                       style="text-decoration: none; color: inherit;"
                     >
                       EN
                     </a>
                     <a 
-                      href="" 
-                      class="min-h-[32px] min-w-[32px] flex items-center justify-center rounded px-2 text-xs font-bold uppercase transition {{ if eq .Lang "es" }}bg-white text-zinc-950 shadow-sm dark:bg-zinc-800 dark:text-white{{ else }}text-zinc-500 hover:text-zinc-900 dark:hover:text-white{{ end }}"
-                      aria-label="Cambiar a Español"
+                      href="{{ $esUrl }}" 
+                      class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded px-2 text-xs font-bold uppercase transition {{ if eq .Lang "es" }}bg-white text-zinc-950 shadow-sm dark:bg-zinc-800 dark:text-white{{ else }}text-zinc-500 hover:text-zinc-900 dark:hover:text-white{{ end }}"
+                      aria-label="ES — Cambiar a Español"
                       style="text-decoration: none; color: inherit;"
                     >
                       ES
@@ -293,16 +299,19 @@ pre, code, .prompt-box, .capstone-box, textarea {
             </div>
 
             <!-- Title & Description Header -->
-            {{ partial "header.html" . }}
+            <header class="mb-6">
+                <h1 class="text-2xl font-extrabold tracking-tight text-zinc-950 dark:text-white sm:text-4xl text-left">{{ .Title }}</h1>
+                {{ with .Description }}<p class="mt-2 text-base text-zinc-700 dark:text-zinc-300 text-left">{{ . }}</p>{{ end }}
+            </header>
 
             <!-- Facilitator Metadata Card -->
-                        <div class="facilitator-card" style="border: 1.5px solid #002147; border-radius: 0.5rem; padding: 1.25rem; background-color: #FFF9F0; margin: 1.5rem 0 2rem 0;">
+            <div class="facilitator-card" style="border: 1.5px solid #002147; border-radius: 0.5rem; padding: 1.25rem; background-color: #FFF9F0; margin: 1.5rem 0 2rem 0;">
     <span class="facilitator-label" style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #002147; letter-spacing: 0.05em; display: block; margin-bottom: 0.25rem;">Workshop Facilitator</span>
-    <div class="facilitator-name" style="font-size: 1.25rem; font-weight: 800; color: #002147;">Alan Pruitt</div>
+    <div class="facilitator-name" style="font-size: 1.25rem; font-weight: 800; color: #002147;">Alan Pruitt, B.S.</div>
     <div class="facilitator-title" style="font-size: 0.95rem; font-weight: 600; color: #52525b; margin-bottom: 0.75rem;">Generative AI Strategist &amp; Designated Campus Colleague (DCC &mdash; Strictly Volunteer / Unpaid Courtesy Affiliation)</div>
     <div class="facilitator-meta" style="font-size: 0.875rem; color: #27272a; line-height: 1.6;">
         <strong>Duration:</strong> 60 Minutes<br>
-        <strong>Unpaid Academic DCC Contact:</strong> <a href="mailto:alanpruitt@arizona.edu" style="color: #002147; font-weight: 600; text-decoration: underline;">alanpruitt@arizona.edu</a> <span>(Commercial / Federal Contracting: <a href="mailto:alan.pruitt@gmail.com" style="color: #002147; font-weight: 600; text-decoration: underline;">Webcognita LLC &mdash; alan.pruitt@gmail.com</a>)</span><br>
+        <strong>Unpaid Academic DCC Contact (Internal U of A Inquiries Only):</strong> <a href="mailto:alanpruitt@arizona.edu" style="color: #002147; font-weight: 600; text-decoration: underline;">alanpruitt@arizona.edu</a> <span>(External Commercial / Federal Contracting: <a href="mailto:alan@webcognita.com" style="color: #002147; font-weight: 600; text-decoration: underline;">Webcognita LLC &mdash; alan@webcognita.com</a>)</span><br>
         <strong>Institutional Alignment:</strong> <a href="https://responsibleai.arizona.edu/tools-support/u-gen-ai" target="_blank" rel="noopener noreferrer" style="color: #002147; font-weight: 600; text-decoration: underline;">The University of Arizona Responsible AI Initiative | U of A GenAI</a>
     </div>
 </div>

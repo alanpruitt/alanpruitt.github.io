@@ -8,9 +8,9 @@ description: "Anexo de Procesamiento de Datos (DPA), cláusula de cumplimiento F
 
 ## Cláusula de Cumplimiento Institucional y Gobernanza de IA
 
-* **Fecha de Entrada en Vigor:** 10 de noviembre de 2026
+* **Fecha de Entrada en Vigor:** 4 de diciembre de 2026
 * **Entidad:** Webcognita LLC (empresa propiedad de veteranos, VOSB) y Alan Pruitt ("Proveedor", "nosotros" o "nuestro")
-* **Aplicable A:** Todas las instituciones educativas, colegios comunitarios, universidades, agencias públicas de desarrollo laboral y entidades gubernamentales ("Cliente" o "Institución") que celebren un Contrato Maestro de Servicios, Alcance de Trabajo (SOW), Orden de Compra o licencia de productos digitales con Webcognita LLC.
+* **Aplicable A:** Todas las instituciones educativas, colegios comunitarios, universidades, agencias públicas de desarrollo laboral y entidades gubernamentales ("Cliente" o "Institución") que celebren un Contrato Maestro de Servicios, Alcance de Trabajo (SOW), Orden de Compra u orden de servicios profesionales personalizados con Webcognita LLC.
 
 ---
 
@@ -42,8 +42,8 @@ Este Anexo de Procesamiento de Datos ("DPA") complementa los [Términos de Servi
 
 Webcognita LLC mantiene un inventario mínimo y transparente de proveedores de infraestructura autorizados utilizados para entregar activos web estáticos, documentación y facturación:
 
-* **Alojamiento Estático y Control de Versiones:** GitHub Pages / GitHub Enterprise (Alojamiento de activos estáticos, repositorios con control de versiones y despliegue automatizado CI/CD).
-* **Enrutamiento Perimetral DNS y Seguridad TLS:** Cloudflare, Inc. (Resolución DNS, mitigación DDoS y cifrado de transporte TLS/HTTPS obligatorio).
+* **Alojamiento Estático, CDN y Control de Versiones:** GitHub Pages / Fastly CDN (Cifrado obligatorio de transporte `TLS 1.3` / `Let's Encrypt` HTTPS, alojamiento de activos estáticos, repositorios con control de versiones y despliegue automatizado CI/CD).
+* **DNS Autoritativo con DNSSEC y Correo Corporativo Autenticado:** Namecheap, Inc. (Resolución DNS firmada con `DNSSEC`, restricción criptográfica `CAA` y correo corporativo con `DKIM RSA 2048 bits`, `SPF`, `DMARC p=reject; sp=reject; adkim=s` y `RFC 8460 TLS-RPT` alineado con `CISA BOD 18-01`).
 * **Procesamiento de Pagos (Si Aplica):** Stripe, Inc. (Manejo tokenizado de transacciones financieras conforme a PCI-DSS Nivel 1; las credenciales de tarjetas de pago nunca tocan los servidores de Webcognita LLC).
 * **Obligaciones de los Subprocesadores:** Webcognita LLC sujeta a todos los subprocesadores autorizados a estándares de protección de datos y seguridad no menos restrictivos que los descritos en este DPA. Se notificará por escrito a la Institución antes de incorporar cualquier nuevo subprocesador que maneje datos institucionales.
 
@@ -76,7 +76,8 @@ Este DPA se regirá e interpretará de conformidad con las leyes federales de lo
 
 Al celebrar un Contrato Maestro de Servicios, Orden de Compra o Alcance de Trabajo con Webcognita LLC, el firmante garantiza que es un representante autorizado de Webcognita LLC y que los compromisos descritos en este Anexo de Procesamiento de Datos son legalmente vinculantes para la organización.
 
-* **Proveedor:** Webcognita LLC (Veteran-Owned Small Business)
-* **Director Principal:** Alan Pruitt
+* **Proveedor:** Webcognita LLC (Veteran-Owned Small Business • `SAM.gov UEI: EZ34U9KNJA17` • `CAGE: 4ZCN6`)
+* **Director Principal:** Alan Pruitt, B.S.
+* **Sede y Horario Estándar de Operación:** `1906 S 6th Ave, Yuma, AZ 85364` • `Lunes a Viernes, 8:00 AM – 5:00 PM MST (Arizona)`
 * **URL Canónica del DPA:** `https://alanpruitt.com/es/dpa/`
-* **Correo Electrónico de Contacto:** `alan.pruitt@gmail.com`
+* **Correo Oficial de Seguridad y Contrataciones:** `alan@webcognita.com` ([Directorio Corporativo Webcognita](https://www.webcognita.com/contact.html))

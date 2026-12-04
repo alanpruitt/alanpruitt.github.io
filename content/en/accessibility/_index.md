@@ -179,9 +179,9 @@ Conventional "Tagged PDF" exports routinely pass Adobe Acrobat's 32-item heurist
     </thead>
     <tbody>
       <tr>
-        <th scope="row">42 Bilingual Essays, 11 PWAs &amp; 419 EXW Canvas HTML Pages</th>
+        <th scope="row">43 Bilingual Essays, 11 PWAs &amp; 419 EXW Canvas HTML Pages</th>
         <td><span class="ap-pass-pill">PASS &bull; 0 VIOLATIONS</span><br><code>pour_audit.py</code> (WCAG 2.2 AA &bull; &ge;9:1)</td>
-        <td><a href="/essays/" class="ap-dl-btn">Browse 42-Essay HTML Archive</a></td>
+        <td><a href="/essays/" class="ap-dl-btn">Browse 43-Essay HTML Archive</a></td>
       </tr>
       <tr>
         <th scope="row">Origin White Paper 00: Origin &amp; Evolution of Curriculum-as-Code</th>
@@ -227,7 +227,7 @@ Conventional "Tagged PDF" exports routinely pass Adobe Acrobat's 32-item heurist
   </table>
 </div>
 
-*Corporate Federal & SLED Procurement PDFs (Capabilities Statement, Principal CV, and CMMC Level 1 MFR) are similarly verified at `106/106` `veraPDF` rules (`0` errors) on the [Webcognita LLC Dual-Gate Accessibility Ledger](https://www.webcognita.com/accessibility.html#pdfua-ledger).*
+*Corporate Federal & SLED Procurement PDFs (Capabilities Statement, Principal CV, Cyber Forward Assurance Brief, and CMMC Level 1 MFR) are similarly verified at `106/106` `veraPDF` rules (`0` errors) on the [Webcognita LLC Dual-Gate Accessibility Ledger](https://www.webcognita.com/accessibility.html#pdfua-ledger).*
 
 ---
 
@@ -243,5 +243,5 @@ Conventional "Tagged PDF" exports routinely pass Adobe Acrobat's 32-item heurist
 
 The accessibility frameworks, audits, and essays on this site reflect independent research and engineering by Alan Pruitt and do not constitute official legal representations of Arizona Western College or The University of Arizona. To report any digital barrier:
 
-**Alan Pruitt**  
-Email: `alan.pruitt@gmail.com` • Subject: `Accessibility Feedback - alanpruitt.com`
+**Alan Pruitt, B.S. | Webcognita LLC**  
+Email: `alan@webcognita.com` • Subject: `Accessibility Feedback - alanpruitt.com`

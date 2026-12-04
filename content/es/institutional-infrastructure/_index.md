@@ -18,6 +18,8 @@ keywords:
 
 Desplegamos pipelines llave en mano de **Curriculum-as-Code (CaC)**, motores locales de auditoría RAG aislados de la nube (air-gapped) y flotas de cursos abiertos OER de costo cero (`$0 ZTC`) que cumplen de inmediato con **NSF TechAccess: AI-Ready America**, **U.S. DOL ETA TEN No. 07-25** (emitido el 13 de febrero de 2026) y el **Título II de la ADA (`28 CFR Parte 35`)**.
 
+> **Aviso de Separación Institucional y No Respaldo:** Esta arquitectura de referencia y ficha de habilitación técnica son desarrolladas y operadas de manera independiente por **Alan Pruitt, B.S.** a través de **Webcognita LLC** (`SAM.gov UEI: EZ34U9KNJA17` • `CAGE: 4ZCN6`, 1906 S 6th Ave, Yuma, AZ 85364) en infraestructura privada fuera de horarios y funciones institucionales (`A.R.S. § 38-503`), y no representan políticas oficiales ni avales de Arizona Western College ni de The University of Arizona.
+
 ---
 
 ## Infraestructura Central: Curriculum-as-Code (CaC) y el Estándar S-A-R
@@ -73,7 +75,7 @@ Para satisfacer a acreditadores institucionales (HLC), juntas estatales de fuerz
 1. **Habilitar el Aprendizaje Experiencial:** Simulaciones táctiles de casos clínicos en `exwtoolkit.com` combinadas con auditoría de prompts P-T-C-F en vivo.
 2. **Integrar el Aprendizaje en Contexto:** Fundamentado en la fisiología del calor extremo y la demografía regional (**Yuma, AZ e Imperial Valley, CA** en contexto de Institución al Servicio de los Hispanos - HSI).
 3. **Desarrollar Habilidades Humanas Complementarias (El Protocolo Centauro):** Entrena al estudiante como **Arquitecto y Piloto** (*Encuadre de Problemas y Juicio Clínico*) y posiciona a la IA estrictamente como **Motor y Calculadora Clínica** (*Procesamiento y Cálculo*).
-4. **Abordar Prerrequisitos y Acceso Equitativo:** Cada módulo inicia con un recuadro bilingüe **In Plain English / En Palabras Sencillas**, materiales OER CC BY 4.0 de costo cero (`$0 ZTC`) y simuladores web sin suscripciones comerciales.
+4. **Abordar Prerrequisitos y Acceso Equitativo:** Cada módulo inicia con un recuadro bilingüe **In Plain English / En Palabras Sencillas**, materiales OER CC BY-NC-SA 4.0 de costo cero (`$0 ZTC`) y simuladores web sin suscripciones comerciales.
 5. **Crear Rutas de Aprendizaje Continuo:** Mapeo dual desde estándares de inscripción doble K-16 (`CCSS` y `WA.ELA`) hasta catálogos de transferencia nacional (`KIN` y `HLTH`) y credenciales laborales.
 6. **Preparar Roles Habilitadores:** Capacita a profesionales de salud aliada, bienestar y ciencias del ejercicio para gobernar con seguridad herramientas de apoyo clínico basadas en IA.
 7. **Diseñar para la Agilidad:** Registro central de estándares (`01_INFRASTRUCTURE/educational_alignment_registry.json`) que recompila los 5 cursos y 10 paquetes OER en segundos cuando se actualizan las guías federales.
@@ -151,11 +153,11 @@ Author: Coach Alan Pruitt (Webcognita LLC • VOSB • SAM.gov UEI: EZ34U9KNJA17
 import re
 
 TARGET_COURSES = {
-    "EXW101": {"oer_namespace": "KIN-101", "fall26_pro_id": 38773, "dev_id": 42044, "sp27_pro_id": 41088},
-    "EXW150": {"oer_namespace": "HLTH-150", "fall26_pro_id": 39322, "dev_id": 38147, "sp27_pro_id": 41625},
+    "EXW101": {"oer_namespace": "KIN-101", "fall26_pro_id": "ENV_EXW101_FALL26_PRO", "dev_id": 42044, "sp27_pro_id": "ENV_EXW101_SP27_PRO"},
+    "EXW150": {"oer_namespace": "HLTH-150", "fall26_pro_id": "ENV_EXW150_FALL26_PRO", "dev_id": 38147, "sp27_pro_id": "ENV_EXW150_SP27_PRO"},
     "EXW210": {"oer_namespace": "KIN-210", "dev_id": 42045},
     "EXW245": {"oer_namespace": "KIN-245", "dev_id": 38148},
-    "EXW265": {"oer_namespace": "KIN-265", "fall26_pro_id": 38769, "dev_id": 38156, "sp27_pro_id": 41083},
+    "EXW265": {"oer_namespace": "KIN-265", "fall26_pro_id": "ENV_EXW265_FALL26_PRO", "dev_id": 38156, "sp27_pro_id": "ENV_EXW265_SP27_PRO"},
 }
 
 
@@ -180,11 +182,11 @@ Author: Coach Alan Pruitt (Webcognita LLC • VOSB • SAM.gov UEI: EZ34U9KNJA17
 """
 
 CANVAS_3STAGE_PIPELINE_MATRIX = {
-    "EXW101": {"oer_namespace": "KIN-101", "stage1_fall26_pro": 38773, "stage2_dev_8wk": 42044, "stage2_dev_16wk": 38157, "stage3_sp27_pro": 41088},
-    "EXW150": {"oer_namespace": "HLTH-150", "stage1_fall26_pro": 39322, "stage2_dev": 38147, "stage3_sp27_pro": 41625},
+    "EXW101": {"oer_namespace": "KIN-101", "stage1_fall26_pro": "ENV_EXW101_FALL26_PRO", "stage2_dev_8wk": 42044, "stage2_dev_16wk": 38157, "stage3_sp27_pro": "ENV_EXW101_SP27_PRO"},
+    "EXW150": {"oer_namespace": "HLTH-150", "stage1_fall26_pro": "ENV_EXW150_FALL26_PRO", "stage2_dev": 38147, "stage3_sp27_pro": "ENV_EXW150_SP27_PRO"},
     "EXW210": {"oer_namespace": "KIN-210", "stage2_dev_warm_standby": 42045},
     "EXW245": {"oer_namespace": "KIN-245", "stage2_dev": 38148},
-    "EXW265": {"oer_namespace": "KIN-265", "stage1_fall26_pro": 38769, "stage2_dev": 38156, "stage3_sp27_pro": 41083},
+    "EXW265": {"oer_namespace": "KIN-265", "stage1_fall26_pro": "ENV_EXW265_FALL26_PRO", "stage2_dev": 38156, "stage3_sp27_pro": "ENV_EXW265_SP27_PRO"},
     "EXW-DEMO": {"oer_namespace": "EXW-DEMO-HUB", "showcase_id": 42051},
 }
 ```
@@ -204,11 +206,11 @@ Author: Coach Alan Pruitt (Webcognita LLC • VOSB • SAM.gov UEI: EZ34U9KNJA17
 """
 
 ACTIVE_SHELLS = {
-    "EXW101": {"oer_namespace": "KIN-101", "fall26_pro_id": 38773, "dev_8wk_id": 42044, "sp27_pro_id": 41088},
-    "EXW150": {"oer_namespace": "HLTH-150", "fall26_pro_id": 39322, "dev_id": 38147, "sp27_pro_id": 41625},
+    "EXW101": {"oer_namespace": "KIN-101", "fall26_pro_id": "ENV_EXW101_FALL26_PRO", "dev_8wk_id": 42044, "sp27_pro_id": "ENV_EXW101_SP27_PRO"},
+    "EXW150": {"oer_namespace": "HLTH-150", "fall26_pro_id": "ENV_EXW150_FALL26_PRO", "dev_id": 38147, "sp27_pro_id": "ENV_EXW150_SP27_PRO"},
     "EXW210": {"oer_namespace": "KIN-210", "dev_warm_standby_id": 42045},
     "EXW245": {"oer_namespace": "KIN-245", "dev_id": 38148},
-    "EXW265": {"oer_namespace": "KIN-265", "fall26_pro_id": 38769, "dev_id": 38156, "sp27_pro_id": 41083},
+    "EXW265": {"oer_namespace": "KIN-265", "fall26_pro_id": "ENV_EXW265_FALL26_PRO", "dev_id": 38156, "sp27_pro_id": "ENV_EXW265_SP27_PRO"},
 }
 ```
 

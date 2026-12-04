@@ -1,8 +1,30 @@
-MIT License
+ALAN PRUITT & WEBCOGNITA LLC — DUAL-LANE OPEN-SCIENCE (CC BY-NC-SA 4.0) & COMMERCIAL BACKGROUND IP NOTICE
+Copyright (c) 2026 Alan Pruitt & Webcognita LLC (SAM.gov UEI: EZ34U9KNJA17 • CAGE: 4ZCN6).
+All Commercial Rights Reserved.
 
-Copyright (c) 2026 Alan Pruitt / Webcognita LLC
+1. OPEN-SCIENCE WHITE PAPERS, ESSAYS & ACADEMIC OER BOUNDARY (CC BY-NC-SA 4.0)
+   Unless otherwise noted in an individual file header or federal grant deliverable,
+   published open-science white papers, architectural essays, CERN Zenodo publications,
+   and static Zero-Textbook-Cost ($0 ZTC) Open Educational Resource (OER) curriculum
+   exports hosted on https://alanpruitt.com/ (including alanpruitt.com/export/ and
+   alanpruitt.com/cac-studio/) are licensed for non-commercial academic, educational,
+   and research use under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+   International License (CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/),
+   and incorporate public-domain U.S. Government datasets and standards (17 U.S.C. § 105).
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction limitation rights to use, copy, modify, 
-merge, publish, distribute, sublicense, and/or sell copies of the Software...
+2. COMMERCIAL COMPUTER SOFTWARE & BACKGROUND IP DEVELOPED EXCLUSIVELY AT PRIVATE EXPENSE
+   (FAR 12.212 / FAR 52.227-19 / DFARS 227.7202)
+   All underlying proprietary software architectures, CI/CD accessibility and PDF/UA-1
+   compilers, automated grading and orchestration engines, local Hybrid RAG pipelines,
+   and Webcognita LLC Commercial Off-the-Shelf (COTS) reference workbenches (including
+   webcognita.com, hybrid-rag.dev, mdtodocs.app, exwdemo.dev, exwtoolkit.com,
+   paga2018.dev, flavorarchitect.dev, arquitectodelsabor.dev, and gail2026.dev) were
+   conceived, authored, and funded 100% at private expense by Alan Pruitt / Webcognita LLC
+   on private commercial hardware with zero university, state, or federal grant funds
+   and zero institutional claim or encumbrance.
+
+   Under no circumstances does this repository grant open-source commercial resale,
+   white-labeling, SaaS redistribution, or sublicensing rights to Webcognita LLC
+   software or consulting frameworks. All commercial and public-sector engagements
+   are delivered strictly as custom professional services under an executed Statement
+   of Work (SOW) with Webcognita LLC (https://www.webcognita.com/ip-oer/).

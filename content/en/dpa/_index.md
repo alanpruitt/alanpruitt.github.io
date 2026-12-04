@@ -8,9 +8,9 @@ description: "Data Processing Addendum (DPA), FERPA compliance rider, ADA Title 
 
 ## Institutional Compliance & AI Governance Rider
 
-* **Effective Date:** November 10, 2026
+* **Effective Date:** December 4, 2026
 * **Entity:** Webcognita LLC (a Veteran-Owned Small Business) and Alan Pruitt ("Provider," "we," or "our")
-* **Applicable To:** All educational institutions, community colleges, universities, public workforce agencies, and government contracting bodies ("Customer" or "Institution") entering into a Master Services Agreement, Statement of Work (SOW), Purchase Order, or digital product licensing agreement with Webcognita LLC.
+* **Applicable To:** All educational institutions, community colleges, universities, public workforce agencies, and government contracting bodies ("Customer" or "Institution") entering into a Master Services Agreement, Statement of Work (SOW), Purchase Order, or custom professional services task order with Webcognita LLC.
 
 ---
 
@@ -42,8 +42,8 @@ This Data Processing Addendum ("DPA") supplements the [Webcognita LLC Terms of S
 
 Webcognita LLC maintains a minimal, transparent inventory of authorized infrastructure providers utilized in delivering static web assets, documentation, and billing:
 
-* **Static Hosting & Version Control:** GitHub Pages / GitHub Enterprise (Static asset hosting, version-controlled repositories, and automated CI/CD deployment).
-* **Edge DNS & TLS Security Routing:** Cloudflare, Inc. (DNS resolution, DDoS mitigation, and enforced TLS/HTTPS transport encryption).
+* **Static Hosting, CDN & Version Control:** GitHub Pages / Fastly CDN (Enforced `TLS 1.3` / `Let's Encrypt` HTTPS transport encryption, static asset hosting, version-controlled repositories, and automated CI/CD deployment).
+* **Authoritative DNS, DNSSEC & Authenticated Electronic Mail:** Namecheap, Inc. (`DNSSEC`-signed authoritative DNS resolution, `CAA` Certificate Authority Authorization, and `2048-bit RSA DKIM` / `SPF` / strict `DMARC p=reject; sp=reject; adkim=s` / `RFC 8460 TLS-RPT` corporate mail security aligned with `CISA BOD 18-01`).
 * **Payment Processing (If Applicable):** Stripe, Inc. (Tokenized PCI-DSS Level 1 compliant financial transaction handling; payment card credentials never touch Webcognita LLC servers).
 * **Sub-Processor Obligations:** Webcognita LLC binds all authorized sub-processors to data protection and security standards no less restrictive than those outlined in this DPA. The Institution will be provided written notice prior to the addition of any new sub-processor that processes institutional data.
 
@@ -76,8 +76,8 @@ This DPA shall be governed by and construed in accordance with the federal laws 
 
 By entering into a Master Services Agreement, Purchase Order, or Statement of Work with Webcognita LLC, the signatory warrants that they are an authorized representative of Webcognita LLC, and that the commitments outlined in this Data Processing Addendum are legally binding upon the organization.
 
-* **Provider:** Webcognita LLC (100% Veteran-Owned, Sole-Member Small Business • VOSB)
-* **Principal:** Alan Pruitt
+* **Provider:** Webcognita LLC (100% Veteran-Owned, Sole-Member Small Business • VOSB • `SAM.gov UEI: EZ34U9KNJA17` • `CAGE: 4ZCN6`)
+* **Principal:** Alan Pruitt, B.S.
 * **Headquarters & Standard Operating Hours:** `1906 S 6th Ave, Yuma, AZ 85364` • `Monday–Friday, 8:00 AM – 5:00 PM MST (Arizona)`
 * **Canonical DPA URL:** `https://alanpruitt.com/dpa/`
-* **Contact Email:** `alan.pruitt@gmail.com`
+* **Official Security, Breach & Contracting Email:** `alan@webcognita.com` ([Webcognita Contact Directory](https://www.webcognita.com/contact.html))
