@@ -472,6 +472,154 @@
             background-color: #FFFFFF;
             color: #0B192C;
         }
+        /* Pass 2: Fast-Track Purchasing, CO/COR Evaluation Benchmark & Flagship Tiering */
+        .ap-eval-grid {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+        @media (min-width: 768px) {
+            .ap-eval-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+        .ap-eval-card {
+            background-color: #FFFFFF;
+            color: #0B192C;
+            border: 1.5px solid #0B192C;
+            border-radius: 0.75rem;
+            padding: 0.95rem 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+        .ap-eval-step {
+            display: inline-flex;
+            align-self: flex-start;
+            align-items: center;
+            padding: 0.2rem 0.55rem;
+            border-radius: 0.375rem;
+            background-color: #0B192C;
+            color: #FAFBF7;
+            font-family: 'Fira Code', ui-monospace, monospace;
+            font-size: 0.68rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+        .ap-fast-track {
+            background-color: #0B192C;
+            color: #FAFBF7;
+            border: 2px solid #0B192C;
+            border-radius: 0.875rem;
+            padding: 1.25rem;
+        }
+        .ap-ft-grid {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            gap: 0.65rem;
+            margin: 0.9rem 0 1rem 0;
+        }
+        @media (min-width: 640px) {
+            .ap-ft-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (min-width: 1024px) {
+            .ap-ft-grid {
+                grid-template-columns: repeat(5, minmax(0, 1fr));
+            }
+        }
+        .ap-ft-tile {
+            background-color: #FFFFFF;
+            color: #0B192C;
+            border: 1.5px solid #CBD5E1;
+            border-radius: 0.625rem;
+            padding: 0.65rem 0.75rem;
+        }
+        .ap-ft-label {
+            display: block;
+            font-family: 'Fira Code', ui-monospace, monospace;
+            font-size: 0.66rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #1E3E62;
+            margin-bottom: 0.2rem;
+        }
+        .ap-ft-value {
+            display: block;
+            font-family: 'Fira Code', ui-monospace, monospace;
+            font-size: 0.84rem;
+            font-weight: 800;
+            color: #0B192C;
+            word-break: break-word;
+        }
+        .ap-flagship-card {
+            background-color: #FFFFFF;
+            color: #0B192C;
+            border: 2.5px solid #0B192C;
+            border-radius: 0.875rem;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 14px rgba(11, 25, 44, 0.08);
+        }
+        .ap-flagship-ribbon {
+            background-color: #0B192C;
+            color: #FAFBF7;
+            padding: 0.55rem 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            font-family: 'Fira Code', ui-monospace, monospace;
+            font-size: 0.7rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+        .ap-flagship-body {
+            padding: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-grow: 1;
+            gap: 0.85rem;
+            background-color: #FFFFFF;
+        }
+        .ap-flagship-tag {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.2rem 0.5rem;
+            border-radius: 0.375rem;
+            background-color: #E8EEF5;
+            color: #0B192C;
+            border: 1px solid #0B192C;
+            font-family: 'Fira Code', ui-monospace, monospace;
+            font-size: 0.68rem;
+            font-weight: 800;
+        }
+        details.ap-drawer.ap-secondary-drawer {
+            border: 1.5px solid #94A3B8;
+            background-color: #F8FAFC;
+        }
+        details.ap-drawer.ap-secondary-drawer > summary {
+            background-color: #F8FAFC;
+            color: #0B192C;
+        }
+        .ap-utility-card {
+            background-color: #FFFFFF;
+            color: #0B192C;
+            border: 1px solid #CBD5E1;
+            border-radius: 0.75rem;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
     </style>
     {{ partial "print-styles.html" . }}
 </head>
@@ -584,17 +732,78 @@
                     </div>
                 </div>
 
-                <!-- Quantified 200-Course Fleet ROI Benchmark + Webcognita LLC Procurement Strip -->
-                <div class="rounded-xl border border-creme-200 bg-creme-50 p-5">
+                <!-- Quantified 200-Course Fleet Benchmark (CO/COR Evaluation Memo Format) + Fast-Track Purchasing -->
+                <div id="fleet-benchmark" class="rounded-xl border border-creme-200 bg-creme-50 p-5">
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <h3 class="text-base font-bold text-navy-900 m-0">
-                            {{ if eq .Lang "es" }}Impacto Cuantificado en Flota de 200 Cursos (Remediación Manual vs. Tubería CaC){{ else }}Quantified 200-Course Fleet Benchmark (Manual LMS Rework vs. CaC Pipeline){{ end }}
-                        </h3>
-                        <a href="{{ if eq .Lang "es" }}/es/roi-calculator/{{ else }}/roi-calculator/{{ end }}" class="ap-action-link">
-                            {{ if eq .Lang "es" }}Modelar su Flota en Calculadora ROI &rarr;{{ else }}Model Your Fleet in ROI Calculator &rarr;{{ end }}
-                        </a>
+                        <div>
+                            <span class="font-mono text-xs font-bold uppercase tracking-wider text-navy-800 block mb-0.5">
+                                {{ if eq .Lang "es" }}Resumen para Memorando de Evaluación CO / COR{{ else }}CO / COR Evaluation Memo Benchmark &bull; 200-Course LMS Fleet{{ end }}
+                            </span>
+                            <h3 class="text-base sm:text-lg font-extrabold text-navy-900 m-0">
+                                {{ if eq .Lang "es" }}Desafío, Ejecución y Resultado Verificado (Remediación Manual vs. Tubería CaC){{ else }}Challenge / Execution / Verified Result (Manual LMS Rework vs. CaC Pipeline){{ end }}
+                            </h3>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button
+                                type="button"
+                                id="copy-eval-memo-btn"
+                                class="ap-action-link cursor-pointer"
+                                data-copy-memo="{{ if eq .Lang "es" }}EVALUACION DE FLOTA (200 CURSOS / 6,000 UNIDADES) - Webcognita LLC (UEI: EZ34U9KNJA17 | CAGE: 4ZCN6)&#10;Desafio: La remediacion manual ADA Titulo II (28 CFR Parte 35) en 200 cursos LMS requiere ~1,500 horas docentes ($67,500) y genera regresiones cada periodo.&#10;Ejecucion: Migracion a Git Curriculum-as-Code (Estandar S-A-R) con compuertas CI/CD Playwright + Axe-core WCAG 2.2 AA (9:1) e ISO PDF/UA-1 via Canvas GraphQL/REST (80 horas, $3,600).&#10;Resultado Verificado: $63,900 de presupuesto neto recuperado ($67,500 vs. $3,600), multiplicador de eficiencia de 18.8x, 1,420 horas docentes recuperadas y 0 errores abiertos de accesibilidad.{{ else }}200-COURSE FLEET EVALUATION SUMMARY - Webcognita LLC (UEI: EZ34U9KNJA17 | CAGE: 4ZCN6)&#10;Challenge: Meeting ADA Title II (28 CFR Part 35) across 200 LMS course shells (6,000 instructional units) via manual WYSIWYG remediation requires ~1,500 faculty/staff hours ($67,500) with recurring drift each term.&#10;Execution: Convert courseware to Git-versioned Curriculum-as-Code (S-A-R Standard) with automated Playwright, Axe-core WCAG 2.2 AA (9:1), and ISO PDF/UA-1 pre-commit gates synced via Canvas GraphQL/REST APIs (80 engineering hours, $3,600 pipeline cost).&#10;Verified Result: $63,900 net budget recaptured ($67,500 manual vs. $3,600 CaC CI/CD), 18.8x operational efficiency multiplier across 200 shells / 6,000 units, 1,420 faculty hours reclaimed, and 0 open accessibility defects.{{ end }}"
+                            >
+                                {{ if eq .Lang "es" }}Copiar Resumen para Memo{{ else }}Copy Memo Summary{{ end }}
+                            </button>
+                            <a href="{{ if eq .Lang "es" }}/es/roi-calculator/{{ else }}/roi-calculator/{{ end }}" class="ap-action-link">
+                                {{ if eq .Lang "es" }}Modelar su Flota en Calculadora ROI &rarr;{{ else }}Model Your Fleet in ROI Calculator &rarr;{{ end }}
+                            </a>
+                        </div>
                     </div>
 
+                    <!-- 3-Part CO/COR Evaluation Narrative -->
+                    <div class="ap-eval-grid">
+                        <div class="ap-eval-card">
+                            <span class="ap-eval-step">{{ if eq .Lang "es" }}01 &bull; Desafío{{ else }}01 &bull; Challenge{{ end }}</span>
+                            <h4 class="text-sm font-extrabold text-navy-900 m-0">
+                                {{ if eq .Lang "es" }}Pasivo Manual ADA Título II{{ else }}Manual ADA Title II Backlog{{ end }}
+                            </h4>
+                            <p class="text-xs text-navy-800 leading-relaxed m-0">
+                                {{ if eq .Lang "es" }}
+                                    Cumplir <code>28 CFR Parte 35</code> en <strong>200 cursos LMS (6,000 unidades)</strong> mediante edición manual consume <strong>1,500 horas docentes</strong> y <strong>$67,500</strong> en mano de obra, con deriva de formato cada semestre.
+                                {{ else }}
+                                    Meeting <code>28 CFR Part 35</code> across <strong>200 LMS course shells (6,000 units)</strong> via manual WYSIWYG editing consumes <strong>1,500 faculty/staff hours</strong> and <strong>$67,500</strong> in labor while reintroducing drift every term.
+                                {{ end }}
+                            </p>
+                        </div>
+
+                        <div class="ap-eval-card">
+                            <span class="ap-eval-step">{{ if eq .Lang "es" }}02 &bull; Ejecución{{ else }}02 &bull; Execution{{ end }}</span>
+                            <h4 class="text-sm font-extrabold text-navy-900 m-0">
+                                {{ if eq .Lang "es" }}Tubería Git CaC y Compuertas CI/CD{{ else }}Git CaC &amp; Pre-Commit CI/CD Gates{{ end }}
+                            </h4>
+                            <p class="text-xs text-navy-800 leading-relaxed m-0">
+                                {{ if eq .Lang "es" }}
+                                    Webcognita LLC convierte la flota a <strong>Currículo como Código (S-A-R)</strong> con validación automática Playwright, Axe-core <code>WCAG 2.2 AA (9:1)</code> e ISO <code>PDF/UA-1</code>, sincronizada vía Canvas GraphQL/REST en <strong>80 horas ($3,600)</strong>.
+                                {{ else }}
+                                    Webcognita LLC converts shells into Git-versioned <strong>Curriculum-as-Code (S-A-R)</strong> enforced by Playwright, Axe-core <code>WCAG 2.2 AA (9:1)</code>, and ISO <code>PDF/UA-1</code> gates deployed via Canvas GraphQL/REST in <strong>80 hours ($3,600)</strong>.
+                                {{ end }}
+                            </p>
+                        </div>
+
+                        <div class="ap-eval-card">
+                            <span class="ap-eval-step">{{ if eq .Lang "es" }}03 &bull; Resultado Verificado{{ else }}03 &bull; Verified Result{{ end }}</span>
+                            <h4 class="text-sm font-extrabold text-navy-900 m-0">
+                                {{ if eq .Lang "es" }}Ahorro Auditado y Cero Errores{{ else }}Audited Cost Avoidance &amp; Zero Drift{{ end }}
+                            </h4>
+                            <p class="text-xs text-navy-800 leading-relaxed m-0">
+                                {{ if eq .Lang "es" }}
+                                    <strong>$63,900</strong> de presupuesto neto recuperado, multiplicador de eficiencia <strong>18.8x</strong>, <strong>1,420 horas docentes</strong> devueltas a instrucción y <strong>0 errores abiertos</strong> verificados en cada compilación.
+                                {{ else }}
+                                    <strong>$63,900</strong> net budget recaptured, <strong>18.8x</strong> efficiency multiplier across 6,000 units, <strong>1,420 faculty hours</strong> reclaimed for instruction, and <strong>0 open accessibility defects</strong> verified per build.
+                                {{ end }}
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Quantified KPI Strip -->
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
                         <div class="ap-kpi-box">
                             <div class="text-2xl font-extrabold text-navy-900" dir="ltr">$63,900</div>
@@ -613,26 +822,73 @@
                         </div>
                     </div>
 
-                    <!-- Webcognita Commercial & Federal Procurement Bar -->
-                    <div class="rounded-xl p-4 flex flex-wrap items-center justify-between gap-4" style="background-color: #0B192C; color: #FAFBF7;">
-                        <div style="max-width: 44rem;">
-                            <div class="font-mono text-xs font-bold uppercase tracking-wider" style="background-color: #0B192C; color: #E6E6DC;">
-                                {{ if eq .Lang "es" }}Práctica Comercial y Contratación Pública &bull; Webcognita LLC{{ else }}Commercial &amp; Federal Practice &bull; Webcognita LLC{{ end }}
+                    <!-- Compact Fast-Track Purchasing Block (Federal & SLED Procurement Channels) -->
+                    <div id="fast-track-purchasing" class="ap-fast-track" role="region" aria-labelledby="fast-track-heading">
+                        <div class="flex flex-wrap items-start justify-between gap-3">
+                            <div>
+                                <span class="font-mono text-xs font-bold uppercase tracking-wider block" style="background-color: #0B192C; color: #FAFBF7;">
+                                    {{ if eq .Lang "es" }}Compra Ágil &bull; Canales de Contratación Federal y SLED{{ else }}Fast-Track Purchasing &bull; Federal &amp; SLED Procurement Channels{{ end }}
+                                </span>
+                                <h3 id="fast-track-heading" class="text-base sm:text-lg font-extrabold mt-1 mb-0" style="background-color: #0B192C; color: #FFFFFF;">
+                                    {{ if eq .Lang "es" }}Adquisición Directa de Servicios Profesionales &mdash; Webcognita LLC (VOSB){{ else }}Direct Professional Services Acquisition &mdash; Webcognita LLC (Arizona VOSB){{ end }}
+                                </h3>
+                                <p class="text-xs mt-1 mb-0 leading-relaxed" style="background-color: #0B192C; color: #FAFBF7;">
+                                    {{ if eq .Lang "es" }}
+                                        Contratación simplificada para auditorías ADA Título II, programación Curriculum-as-Code, remediación PDF/UA-1 y capacitación docente (socio habilitador no competidor en 50 estados).
+                                    {{ else }}
+                                        Streamlined ordering for ADA Title II forensic audits, custom Curriculum-as-Code programming, PDF/UA-1 remediation, advisory playbooks, and live staff training (non-competing 50-state enabling partner).
+                                    {{ end }}
+                                </p>
                             </div>
-                            <p class="text-xs mt-1 mb-0 leading-relaxed" style="background-color: #0B192C; color: #FAFBF7;">
-                                {{ if eq .Lang "es" }}
-                                    Socio habilitador no competidor para 50 estados (VOSB &bull; <code>SAM.gov UEI: EZ34U9KNJA17</code> &bull; <code>CAGE: 4ZCN6</code> &bull; <code>NAICS: 541511, 611710</code>).
-                                {{ else }}
-                                    Non-competing 50-state enabling partner for colleges, universities, and workforce consortia (VOSB &bull; <code>SAM.gov UEI: EZ34U9KNJA17</code> &bull; <code>CAGE: 4ZCN6</code> &bull; <code>NAICS: 541511, 611710</code>).
-                                {{ end }}
-                            </p>
                         </div>
+
+                        <div class="ap-ft-grid" aria-label="{{ if eq .Lang "es" }}Credenciales de Compra Ágil{{ else }}Fast-Track Purchasing Credentials{{ end }}">
+                            <div class="ap-ft-tile">
+                                <span class="ap-ft-label">SAM.gov UEI</span>
+                                <span class="ap-ft-value" dir="ltr">EZ34U9KNJA17</span>
+                            </div>
+                            <div class="ap-ft-tile">
+                                <span class="ap-ft-label">CAGE Code</span>
+                                <span class="ap-ft-value" dir="ltr">4ZCN6</span>
+                            </div>
+                            <div class="ap-ft-tile">
+                                <span class="ap-ft-label">{{ if eq .Lang "es" }}Licencia Ciudad de Yuma{{ else }}City of Yuma License{{ end }}</span>
+                                <span class="ap-ft-value" dir="ltr">#SERV-053311-12-2026</span>
+                            </div>
+                            <div class="ap-ft-tile">
+                                <span class="ap-ft-label">NAICS</span>
+                                <span class="ap-ft-value" dir="ltr">541511, 611710</span>
+                            </div>
+                            <div class="ap-ft-tile">
+                                <span class="ap-ft-label">{{ if eq .Lang "es" }}Umbral Micro-Compra Federal{{ else }}Federal Micro-Purchase{{ end }}</span>
+                                <span class="ap-ft-value" dir="ltr">$15,000</span>
+                            </div>
+                        </div>
+
                         <div class="flex flex-wrap items-center gap-2.5">
-                            <a href="https://www.webcognita.com/" target="_blank" rel="noopener noreferrer" class="ap-action-link-light-on-dark">
-                                {{ if eq .Lang "es" }}Visitar webcognita.com &rarr;{{ else }}Visit webcognita.com &rarr;{{ end }}
+                            <a
+                                href="https://www.webcognita.com/assets/Webcognita_LLC_Capabilities_Statement.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                download="Webcognita_LLC_Capabilities_Statement.pdf"
+                                class="ap-action-link-light-on-dark"
+                                aria-label="{{ if eq .Lang "es" }}Descargar Declaración de Capacidades en PDF/UA-1 de Webcognita LLC (se abre en una pestaña nueva){{ else }}Download Webcognita LLC PDF/UA-1 Capabilities Statement (opens in a new tab){{ end }}"
+                            >
+                                {{ if eq .Lang "es" }}Descargar Declaración de Capacidades (PDF/UA-1) &#8599;{{ else }}Download Capabilities Statement (PDF/UA-1) &#8599;{{ end }}
                             </a>
-                            <a href="https://www.webcognita.com/capabilities-statement.html" target="_blank" rel="noopener noreferrer" class="ap-action-link-light-on-dark">
-                                {{ if eq .Lang "es" }}Declaración de Capacidades &rarr;{{ else }}Capabilities Statement &rarr;{{ end }}
+                            <a
+                                href="https://www.webcognita.com/capabilities-statement.html"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="ap-action-link-light-on-dark"
+                            >
+                                {{ if eq .Lang "es" }}Ver Declaración Web &#8599;{{ else }}Web Capabilities View &#8599;{{ end }}
+                            </a>
+                            <a
+                                href="{{ if eq .Lang "es" }}/es/institutional-infrastructure/#fast-track-purchasing{{ else }}/institutional-infrastructure/#fast-track-purchasing{{ end }}"
+                                class="ap-action-link-light-on-dark"
+                            >
+                                {{ if eq .Lang "es" }}Detalles de Infraestructura &rarr;{{ else }}Full Procurement Specs &rarr;{{ end }}
                             </a>
                         </div>
                     </div>
@@ -841,186 +1097,185 @@
                     </p>
                 </div>
 
-                <!-- 3A: 4 Flagship Production Applications + <details> Drawer for Remaining 6 -->
+                <!-- 3A: Tier 1 Top 3 Procurement Flagship Systems vs. Tier 2 Secondary Utilities -->
                 <div id="applications" class="mb-8">
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-                        <h3 class="text-xl font-extrabold text-navy-900 m-0">
-                            {{ if eq .Lang "es" }}Sistemas Interactivos Destacados (4 Aplicaciones Insignia + 7 en Archivo){{ else }}Flagship Production Applications (4 Anchor Systems + 7 Live Utilities){{ end }}
-                        </h3>
-                        <span class="font-mono text-xs font-bold px-3 py-1 rounded-md bg-creme-200 text-navy-900">11 Live PWAs &amp; Edge Tools</span>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
-                        <!-- Flagship 1: exwtoolkit.com -->
-                        <div class="ap-card-featured">
-                            <div>
-                                <div class="flex items-center justify-between gap-2 mb-2">
-                                    <span class="font-mono text-xs font-bold text-navy-900">exwtoolkit.com</span>
-                                    <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-navy-900 text-creme-50">EN / ES &bull; 9-Box</span>
-                                </div>
-                                <h4 class="text-base font-bold text-navy-900 mb-2">EXW Digital Tool Kit</h4>
-                                <p class="text-xs text-navy-800 leading-relaxed mb-3">
-                                    {{ if eq .Lang "es" }}
-                                        Banco clínico bilingüe de 9 módulos, simulador de estrés térmico del desierto y recibos de verificación alineados con PAGA 2018, DGA 2025&ndash;2030, ACSM 12.&ordf; ed. y NASM OPT.
-                                    {{ else }}
-                                        9-Box bilingual clinical biometrics, Sonoran Desert heat-stress simulator, and verification token workbench aligned with PAGA 2018, DGA 2025&ndash;2030, ACSM 12th Ed., and NASM OPT.
-                                    {{ end }}
-                                </p>
-                            </div>
-                            <div>
-                                <a href="https://exwtoolkit.com" target="_blank" rel="noopener noreferrer" class="ap-action-link-dark">
-                                    {{ if eq .Lang "es" }}Abrir exwtoolkit.com &rarr;{{ else }}Launch exwtoolkit.com &rarr;{{ end }}
-                                </a>
-                            </div>
-                        </div>
-
-                        <!-- Flagship 2: exwdemo.dev -->
-                        <div class="ap-card-featured">
-                            <div>
-                                <div class="flex items-center justify-between gap-2 mb-2">
-                                    <span class="font-mono text-xs font-bold text-navy-900">exwdemo.dev</span>
-                                    <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-navy-900 text-creme-50">Course 42051</span>
-                                </div>
-                                <h4 class="text-base font-bold text-navy-900 mb-2">EXW-Demo (Fleet Architecture Hub)</h4>
-                                <p class="text-xs text-navy-800 leading-relaxed mb-3">
-                                    {{ if eq .Lang "es" }}
-                                        Espejo PWA sin inicio de sesión del Curso 42051 en AWC que demuestra la secuencia <code>Mandato &rarr; Sistema &rarr; Evidencia</code>, páginas WCAG 2.2 AA (9:1) y 256 ejemplares 10/10.
-                                    {{ else }}
-                                        Zero-login Progressive Web App mirror of AWC Course ID 42051 showcasing the <code>Mandate &rarr; System &rarr; Proof</code> Curriculum-as-Code fleet, WCAG 2.2 AA (9:1) pages, and 256 10/10 Exemplar Solves.
-                                    {{ end }}
-                                </p>
-                            </div>
-                            <div>
-                                <a href="https://exwdemo.dev" target="_blank" rel="noopener noreferrer" class="ap-action-link-dark">
-                                    {{ if eq .Lang "es" }}Abrir exwdemo.dev &rarr;{{ else }}Launch exwdemo.dev &rarr;{{ end }}
-                                </a>
-                            </div>
-                        </div>
-
-                        <!-- Flagship 3: flavorarchitect.dev -->
-                        <div class="ap-card-featured">
-                            <div>
-                                <div class="flex items-center justify-between gap-2 mb-2">
-                                    <span class="font-mono text-xs font-bold text-navy-900">flavorarchitect.dev</span>
-                                    <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-navy-900 text-creme-50">The University of Arizona</span>
-                                </div>
-                                <h4 class="text-base font-bold text-navy-900 mb-2">Flavor Architect &mdash; Recipe &amp; Food Informatics Lab</h4>
-                                <p class="text-xs text-navy-800 leading-relaxed mb-3">
-                                    {{ if eq .Lang "es" }}
-                                        Laboratorio de medicina culinaria e Informática de Alimentos para The University of Arizona NSW Foods Lab con encuadre <code>Patrón / Regla / Solución</code>, USDA FDC, DGA 2025&ndash;2030 y prototipos en gramos.
-                                    {{ else }}
-                                        AI-assisted culinary medicine &amp; Food Informatics lab for The University of Arizona NSW Foods Lab uniting <code>Pattern / Rule / Solve</code>, USDA FDC, and DGA 2025&ndash;2030 across Imperial &amp; Metric gram-precision prototypes.
-                                    {{ end }}
-                                </p>
-                            </div>
-                            <div>
-                                <a href="https://flavorarchitect.dev/" target="_blank" rel="noopener noreferrer" class="ap-action-link-dark">
-                                    {{ if eq .Lang "es" }}Abrir flavorarchitect.dev &rarr;{{ else }}Launch flavorarchitect.dev &rarr;{{ end }}
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Flagship 4 Spotlight Card: Google Cloud GAIL 2026 On-Demand Student Study & Practice Hub -->
-                    <div class="ap-card-featured mb-4">
                         <div>
-                            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                                <span class="font-mono text-xs font-bold text-navy-900">gail2026.dev &bull; alanpruitt.com/gail2026/ &bull; #GAIL2026</span>
-                                <span class="font-mono text-xs font-semibold px-2.5 py-0.5 rounded bg-navy-900 text-creme-50">Launchpad for Veterans &bull; $0 Zero-Login</span>
-                            </div>
-                            <h4 class="text-base sm:text-lg font-extrabold text-navy-900 mb-2">
-                                {{ if eq .Lang "es" }}Google Cloud Generative AI Leader (GAIL) &mdash; Centro Estudiantil de Estudio y Práctica 2026{{ else }}Google Cloud Generative AI Leader (GAIL) &mdash; 2026 On-Demand Student Study &amp; Practice Hub{{ end }}
-                            </h4>
-                            <p class="text-xs sm:text-sm text-navy-800 leading-relaxed mb-3">
-                                {{ if eq .Lang "es" }}
-                                    Banco de estudio abierto compilado bajo <strong>Currículo como Código (JSON SSoT &rarr; Hugo SSG &lt;350 ms)</strong> para reconciliar la nomenclatura 2025 (<em>Vertex AI</em>, <em>Agentspace</em>, <em>Imagen</em>, <em>TF Lite</em>) con la plataforma 2026 (<em>Gemini Enterprise Agent Platform</em>, <em>Agent Studio</em>, <em>Nano Banana</em>, <em>LiteRT</em>). Incluye filtro instantáneo Rosetta, selector <code>Patrón / Regla / Solución</code>, examen diagnóstico y sincronización automática S-A-R.
-                                {{ else }}
-                                    Open-access <strong>Curriculum-as-Code certification workbench (JSON SSoT &rarr; Hugo SSG &lt;350 ms)</strong> reconciling Google Cloud&rsquo;s 2025 <em>Vertex AI / Agentspace / Imagen / TF Lite</em> naming with the 2026 <em>Gemini Enterprise Agent Platform / Agent Studio / Nano Banana / LiteRT</em> stack—uniting an instant Rosetta Stone filter, <code>Pattern / Rule / Solve</code> architecture selector, diagnostic quiz, and live S-A-R sync.
-                                {{ end }}
-                            </p>
-                            <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-4">
-                                <div class="ap-kpi-box">
-                                    <div class="text-sm font-extrabold text-navy-900">12 Pairs</div>
-                                    <div class="text-xs text-navy-800">{{ if eq .Lang "es" }}Tabla Rosetta 2025 &harr; 2026{{ else }}2025 &harr; 2026 Rosetta Filter{{ end }}</div>
-                                </div>
-                                <div class="ap-kpi-box">
-                                    <div class="text-sm font-extrabold text-navy-900">4 Domains</div>
-                                    <div class="text-xs text-navy-800">{{ if eq .Lang "es" }}100% Mapa Oficial GAIL{{ else }}100% Official Blueprint{{ end }}</div>
-                                </div>
-                                <div class="ap-kpi-box">
-                                    <div class="text-sm font-extrabold text-navy-900">8 Scenarios</div>
-                                    <div class="text-xs text-navy-800">Pattern / Rule / Solve</div>
-                                </div>
-                                <div class="ap-kpi-box">
-                                    <div class="text-sm font-extrabold text-navy-900">12-Item Quiz</div>
-                                    <div class="text-xs text-navy-800">{{ if eq .Lang "es" }}Progreso local + PDF{{ else }}localStorage + Print PDF{{ end }}</div>
-                                </div>
-                            </div>
+                            <span class="font-mono text-xs font-bold uppercase tracking-wider text-navy-800 block mb-0.5">
+                                {{ if eq .Lang "es" }}Nivel 1 &bull; Sistemas Insignia de Contratación Federal y SLED{{ else }}Tier 1 &bull; Procurement Flagship Production Systems{{ end }}
+                            </span>
+                            <h3 class="text-xl font-extrabold text-navy-900 m-0">
+                                {{ if eq .Lang "es" }}3 Sistemas Insignia Verificados en Producción (Sin Inicio de Sesión){{ else }}Top 3 Procurement Flagship Systems (Live, Zero-Login Verification){{ end }}
+                            </h3>
                         </div>
-                        <div class="flex flex-wrap items-center gap-2.5">
-                            <a href="https://gail2026.dev" target="_blank" rel="noopener noreferrer" class="ap-action-link-dark">
-                                {{ if eq .Lang "es" }}Abrir PWA 4-Niveles (gail2026.dev) &rarr;{{ else }}Launch 4-Tier PWA (gail2026.dev) &rarr;{{ end }}
-                            </a>
-                            <a href="{{ if eq .Lang "es" }}/es/gail2026/{{ else }}/gail2026/{{ end }}" class="ap-action-link">
-                                {{ if eq .Lang "es" }}Fuente Canónica SSoT (/es/gail2026/) &rarr;{{ else }}Open Canonical SSoT (/gail2026/) &rarr;{{ end }}
-                            </a>
-                            <a href="#GAIL2026" onclick="var d=document.getElementById('GAIL2026');if(d){d.open=true;}" class="ap-action-link">
-                                {{ if eq .Lang "es" }}Desplegar Aquí en Página (#GAIL2026) &darr;{{ else }}Expand Inline Workbench (#GAIL2026) &darr;{{ end }}
-                            </a>
-                        </div>
+                        <span class="font-mono text-xs font-bold px-3 py-1 rounded-md bg-navy-900 text-creme-50">
+                            {{ if eq .Lang "es" }}3 Insignias + 9 Utilidades Secundarias{{ else }}3 Flagships + 9 Secondary Utilities{{ end }}
+                        </span>
                     </div>
 
-                    <!-- Progressive Disclosure Drawer for the Remaining 7 Live Applications -->
-                    <details id="edge-inat-demo" class="ap-drawer">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                        <!-- Procurement Flagship 1: exwdemo.dev -->
+                        <article class="ap-flagship-card">
+                            <div class="ap-flagship-ribbon">
+                                <span>FLAGSHIP 01</span>
+                                <span>exwdemo.dev</span>
+                            </div>
+                            <div class="ap-flagship-body">
+                                <div>
+                                    <div class="mb-2">
+                                        <span class="ap-flagship-tag">Course 42051 &bull; WCAG 2.2 AA (9:1)</span>
+                                    </div>
+                                    <h4 class="text-base font-extrabold text-navy-900 mb-2">
+                                        {{ if eq .Lang "es" }}EXW-Demo &mdash; Flota Curriculum-as-Code en Producción{{ else }}EXW-Demo &mdash; Born-Accessible LMS Fleet Hub{{ end }}
+                                    </h4>
+                                    <p class="text-xs text-navy-800 leading-relaxed mb-0">
+                                        {{ if eq .Lang "es" }}
+                                            Espejo PWA sin inicio de sesión del Curso 42051 en AWC que comprueba la tubería Git-a-Canvas (<code>Mandato &rarr; Sistema &rarr; Evidencia</code>), páginas <code>WCAG 2.2 AA (9:1)</code> con 0 errores, alineación <code>U.S. DOL TEN 07-25</code> y 256 ejemplares 10/10.
+                                        {{ else }}
+                                            Zero-login live mirror of AWC Course ID 42051 proving the <code>Mandate &rarr; System &rarr; Proof</code> Git-to-Canvas pipeline, 0-error <code>WCAG 2.2 AA (9:1)</code> pages, <code>U.S. DOL TEN 07-25</code> crosswalks, and 256 10/10 Exemplar Solves.
+                                        {{ end }}
+                                    </p>
+                                </div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <a href="https://exwdemo.dev" target="_blank" rel="noopener noreferrer" class="ap-action-link-dark">
+                                        {{ if eq .Lang "es" }}Abrir exwdemo.dev &#8599;{{ else }}Launch exwdemo.dev &#8599;{{ end }}
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Procurement Flagship 2: govcon-radar -->
+                        <article class="ap-flagship-card">
+                            <div class="ap-flagship-ribbon">
+                                <span>FLAGSHIP 02</span>
+                                <span>govcon-radar</span>
+                            </div>
+                            <div class="ap-flagship-body">
+                                <div>
+                                    <div class="mb-2">
+                                        <span class="ap-flagship-tag">BM25 + RRF &bull; 87 Portals</span>
+                                    </div>
+                                    <h4 class="text-base font-extrabold text-navy-900 mb-2">
+                                        {{ if eq .Lang "es" }}GovCon Radar &mdash; Inteligencia RAG Federal y SLED{{ else }}GovCon Radar &mdash; Federal, Defense &amp; SLED Hybrid RAG{{ end }}
+                                    </h4>
+                                    <p class="text-xs text-navy-800 leading-relaxed mb-0">
+                                        {{ if eq .Lang "es" }}
+                                            PWA Edge sin fuga de datos con búsqueda local Okapi BM25 + RRF semántico sobre 87 portales públicos federales, Departamento de Defensa (<code>PIEE</code>), cooperativas y SLED de Arizona, enrutador <code>FAR 2.101</code> y tablas <code>NAICS / NIGP / PSC</code>.
+                                        {{ else }}
+                                            Zero-egress Edge PWA running client-side Okapi BM25 + Semantic Concept RRF across 87 public Federal, Defense (<code>PIEE</code>), Cooperative, and Arizona SLED procurement portals, interactive <code>FAR 2.101</code> router, and <code>NAICS / NIGP / PSC</code> crosswalks.
+                                        {{ end }}
+                                    </p>
+                                </div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <a href="https://www.webcognita.com/govcon-radar/" target="_blank" rel="noopener noreferrer" class="ap-action-link-dark">
+                                        {{ if eq .Lang "es" }}Abrir GovCon Radar &#8599;{{ else }}Launch GovCon Radar &#8599;{{ end }}
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Procurement Flagship 3: hybrid-rag.dev -->
+                        <article class="ap-flagship-card">
+                            <div class="ap-flagship-ribbon">
+                                <span>FLAGSHIP 03</span>
+                                <span>hybrid-rag.dev</span>
+                            </div>
+                            <div class="ap-flagship-body">
+                                <div>
+                                    <div class="mb-2">
+                                        <span class="ap-flagship-tag">980 PROV-O Nodes &bull; AES-256-GCM</span>
+                                    </div>
+                                    <h4 class="text-base font-extrabold text-navy-900 mb-2">
+                                        {{ if eq .Lang "es" }}Hybrid-RAG &mdash; IA Local Soberana y Bóveda Cifrada{{ else }}Hybrid-RAG &mdash; Air-Gapped DOM GraphRAG &amp; Vault{{ end }}
+                                    </h4>
+                                    <p class="text-xs text-navy-800 leading-relaxed mb-0">
+                                        {{ if eq .Lang "es" }}
+                                            PWA instalable de 4 planos (fuente canónica <code>/hybrid-rag/</code>) con 980 nodos SHA-256 <code>W3C PROV-O</code>, puente local <code>127.0.0.1:8766</code> y bóveda <code>WCGVLT01</code> AES-256-GCM en Modo Avión con cero salida de datos institucionales.
+                                        {{ else }}
+                                            4-plane installable desktop &amp; mobile PWA (canonical SSoT <code>/hybrid-rag/</code>) uniting 980 cryptographic <code>W3C PROV-O</code> SHA-256 nodes, zero-egress <code>127.0.0.1:8766</code> local inference, and Airplane-Mode <code>WCGVLT01</code> AES-256-GCM vaults.
+                                        {{ end }}
+                                    </p>
+                                </div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <a href="https://hybrid-rag.dev" target="_blank" rel="noopener noreferrer" class="ap-action-link-dark">
+                                        {{ if eq .Lang "es" }}Abrir hybrid-rag.dev &#8599;{{ else }}Launch hybrid-rag.dev &#8599;{{ end }}
+                                    </a>
+                                    <a href="/hybrid-rag/" class="ap-action-link">
+                                        {{ if eq .Lang "es" }}SSoT Local &rarr;{{ else }}Local SSoT &rarr;{{ end }}
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Tier 2: Secondary Institutional Utilities & Academic Prototypes (Visually Distinguished Subordinate Drawer) -->
+                    <details id="edge-inat-demo" class="ap-drawer ap-secondary-drawer">
                         <summary>
                             <span>
-                                {{ if eq .Lang "es" }}Explorar las Otras 7 Aplicaciones PWA y Utilidades Edge AI (GovCon Radar, Edge-iNat, paga2018.dev, Arquitecto del Sabor, mdtodocs.app, Prompt-per-Mile y AgFlow 5G){{ else }}Explore 7 Additional Live PWAs &amp; Edge AI Utilities (GovCon Radar, Edge-iNat, paga2018.dev, Arquitecto del Sabor, mdtodocs.app, Prompt-per-Mile &amp; AgFlow 5G){{ end }}
+                                {{ if eq .Lang "es" }}Nivel 2 &bull; Utilidades Secundarias y Prototipos Académicos (9 Herramientas en Vivo: exwtoolkit.com, Flavor Architect, GAIL 2026, Edge-iNat, paga2018.dev, Arquitecto del Sabor, mdtodocs.app, Prompt-per-Mile y AgFlow 5G){{ else }}Tier 2 &bull; Secondary Institutional Utilities &amp; Academic Prototypes (9 Live Tools: exwtoolkit.com, Flavor Architect, GAIL 2026, Edge-iNat, paga2018.dev, Arquitecto del Sabor, mdtodocs.app, Prompt-per-Mile &amp; AgFlow 5G){{ end }}
                             </span>
                             <svg class="ap-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
                         </summary>
                         <div class="ap-drawer-body">
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                <div class="ap-card-clean">
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                                <div class="ap-utility-card">
                                     <div>
                                         <div class="flex items-center justify-between gap-2 mb-1">
-                                            <span class="font-mono text-xs font-bold text-navy-900">hybrid-rag.dev</span>
-                                            <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">DOM GraphRAG &bull; Travel Vault</span>
+                                            <span class="font-mono text-xs font-bold text-navy-900">exwtoolkit.com</span>
+                                            <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">EN / ES &bull; 9-Box</span>
                                         </div>
-                                        <h4 class="text-sm font-bold text-navy-900 mb-1">
-                                            {{ if eq .Lang "es" }}PWA DOM GraphRAG, RAG Híbrido Soberano y Bóveda Móvil Sin Laptop{{ else }}DOM GraphRAG, Sovereign Local Hybrid RAG &amp; Travel Vault PWA{{ end }}
-                                        </h4>
+                                        <h4 class="text-sm font-bold text-navy-900 mb-1">EXW Digital Tool Kit</h4>
                                         <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                             {{ if eq .Lang "es" }}
-                                                PWA instalable de 4 planos (fuente canónica <code>/hybrid-rag/</code>) con 980 nodos SHA-256 W3C PROV-O, puente local <code>127.0.0.1:8766</code> y bóveda transfronteriza <code>WCGVLT01</code> AES-256-GCM en Modo Avión con <code>Bloqueo Fronterizo</code>.
+                                                Banco clínico bilingüe de 9 módulos, simulador térmico del desierto y recibos alineados con PAGA 2018, DGA 2025&ndash;2030, ACSM 12.&ordf; ed. y NASM OPT.
                                             {{ else }}
-                                                4-plane installable desktop &amp; mobile PWA (canonical SSoT <code>/hybrid-rag/</code>) uniting 980 W3C PROV-O SHA-256 nodes, zero-egress <code>127.0.0.1:8766</code> pairing, and Airplane-Mode <code>WCGVLT01</code> AES-256-GCM cross-border vaults.
+                                                9-Box bilingual clinical biometrics, Sonoran Desert heat-stress simulator, and verification workbench aligned with PAGA 2018, DGA 2025&ndash;2030, ACSM 12th Ed., and NASM OPT.
                                             {{ end }}
                                         </p>
                                     </div>
-                                    <div><a href="https://hybrid-rag.dev" target="_blank" rel="noopener noreferrer" class="ap-action-link">{{ if eq .Lang "es" }}Abrir hybrid-rag.dev &rarr;{{ else }}Launch hybrid-rag.dev &rarr;{{ end }}</a></div>
+                                    <div><a href="https://exwtoolkit.com" target="_blank" rel="noopener noreferrer" class="ap-action-link">{{ if eq .Lang "es" }}Abrir exwtoolkit.com &rarr;{{ else }}Launch exwtoolkit.com &rarr;{{ end }}</a></div>
                                 </div>
 
-                                <div class="ap-card-clean">
+                                <div class="ap-utility-card">
                                     <div>
                                         <div class="flex items-center justify-between gap-2 mb-1">
-                                            <span class="font-mono text-xs font-bold text-navy-900">webcognita.com/govcon-radar/</span>
-                                            <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">BM25 + RRF &bull; 87 Nodes</span>
+                                            <span class="font-mono text-xs font-bold text-navy-900">flavorarchitect.dev</span>
+                                            <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">UArizona Lab</span>
                                         </div>
-                                        <h4 class="text-sm font-bold text-navy-900 mb-1">
-                                            {{ if eq .Lang "es" }}Radar OSINT RAG Híbrido Federal, Defensa y SLED de Arizona{{ else }}Federal, Defense &amp; Arizona SLED Hybrid RAG OSINT Radar{{ end }}
-                                        </h4>
+                                        <h4 class="text-sm font-bold text-navy-900 mb-1">Flavor Architect &mdash; Food Informatics Lab</h4>
                                         <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                             {{ if eq .Lang "es" }}
-                                                PWA sin envío de datos con búsqueda local Okapi BM25 + Vectores Semánticos RRF sobre 87 portales públicos federales, Departamento de Guerra (<code>PIEE</code>), cooperativas y Arizona SLED (<code>Anillos 0&ndash;9</code>), enrutador <code>FAR 2.101</code> y tabla <code>NAICS / NIGP / PSC / GSA SIN</code>.
+                                                Laboratorio de medicina culinaria para The University of Arizona NSW Foods Lab con encuadre <code>Patrón / Regla / Solución</code>, USDA FDC y DGA 2025&ndash;2030.
                                             {{ else }}
-                                                Zero-egress Edge PWA running client-side Okapi BM25 + Semantic Concept RRF across 87 public Federal, Department of War (<code>PIEE</code>), Cooperative, and Arizona SLED procurement nodes (<code>Ring 0&ndash;9</code>), interactive <code>FAR 2.101</code> router, and <code>NAICS / NIGP / PSC / GSA SIN</code> crosswalks.
+                                                AI-assisted culinary medicine &amp; Food Informatics lab for The University of Arizona NSW Foods Lab uniting <code>Pattern / Rule / Solve</code>, USDA FDC, and DGA 2025&ndash;2030.
                                             {{ end }}
                                         </p>
                                     </div>
-                                    <div><a href="https://www.webcognita.com/govcon-radar/" target="_blank" rel="noopener noreferrer" class="ap-action-link">{{ if eq .Lang "es" }}Abrir Radar GovCon &rarr;{{ else }}Launch GovCon Radar &rarr;{{ end }}</a></div>
+                                    <div><a href="https://flavorarchitect.dev/" target="_blank" rel="noopener noreferrer" class="ap-action-link">{{ if eq .Lang "es" }}Abrir flavorarchitect.dev &rarr;{{ else }}Launch flavorarchitect.dev &rarr;{{ end }}</a></div>
                                 </div>
 
-                                <div class="ap-card-clean">
+                                <div class="ap-utility-card">
+                                    <div>
+                                        <div class="flex items-center justify-between gap-2 mb-1">
+                                            <span class="font-mono text-xs font-bold text-navy-900">gail2026.dev</span>
+                                            <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">GAIL 2026 Hub</span>
+                                        </div>
+                                        <h4 class="text-sm font-bold text-navy-900 mb-1">Google Cloud GAIL 2026 Study Hub</h4>
+                                        <p class="text-xs text-navy-800 leading-relaxed mb-3">
+                                            {{ if eq .Lang "es" }}
+                                                Banco de estudio CaC para certificación GAIL 2026 con tabla Rosetta 2025&ndash;2026 (12 pares), 8 escenarios <code>Patrón / Regla / Solución</code> y examen diagnóstico.
+                                            {{ else }}
+                                                Open-access CaC certification workbench reconciling 2025&ndash;2026 Google Cloud AI naming (12 Rosetta pairs), 8 <code>Pattern / Rule / Solve</code> scenarios, and a 12-item diagnostic quiz.
+                                            {{ end }}
+                                        </p>
+                                    </div>
+                                    <div class="flex flex-wrap gap-2">
+                                        <a href="https://gail2026.dev" target="_blank" rel="noopener noreferrer" class="ap-action-link">{{ if eq .Lang "es" }}Abrir gail2026.dev &rarr;{{ else }}Launch gail2026.dev &rarr;{{ end }}</a>
+                                        <a href="{{ if eq .Lang "es" }}/es/gail2026/{{ else }}/gail2026/{{ end }}" class="ap-action-link">{{ if eq .Lang "es" }}SSoT &rarr;{{ else }}SSoT &rarr;{{ end }}</a>
+                                    </div>
+                                </div>
+
+                                <div class="ap-utility-card">
                                     <div>
                                         <div class="flex items-center justify-between gap-2 mb-1">
                                             <span class="font-mono text-xs font-bold text-navy-900">Edge-iNat (/edge-inat/)</span>
@@ -1032,7 +1287,7 @@
                                     <div><a href="/edge-inat/" class="ap-action-link">Launch Edge-iNat Demo &rarr;</a></div>
                                 </div>
 
-                                <div class="ap-card-clean">
+                                <div class="ap-utility-card">
                                     <div>
                                         <div class="flex items-center justify-between gap-2 mb-1">
                                             <span class="font-mono text-xs font-bold text-navy-900">paga2018.dev</span>
@@ -1044,25 +1299,25 @@
                                     <div><a href="https://paga2018.dev" target="_blank" rel="noopener noreferrer" class="ap-action-link">Launch paga2018.dev &rarr;</a></div>
                                 </div>
 
-                                <div class="ap-card-clean">
+                                <div class="ap-utility-card">
                                     <div>
                                         <div class="flex items-center justify-between gap-2 mb-1">
                                             <span class="font-mono text-xs font-bold text-navy-900">arquitectodelsabor.dev</span>
                                             <span class="font-mono text-xs font-semibold px-2 py-0.5 rounded bg-creme-200 text-navy-900">AZ&ndash;Sonora &bull; es-MX</span>
                                         </div>
-                                        <h4 class="text-sm font-bold text-navy-900 mb-1" lang="es">Arquitecto del Sabor (The University of Arizona &bull; Borderlands R&amp;D)</h4>
+                                        <h4 class="text-sm font-bold text-navy-900 mb-1" lang="es">Arquitecto del Sabor (UArizona Borderlands R&amp;D)</h4>
                                         <p class="text-xs text-navy-800 leading-relaxed mb-3">
                                             {{ if eq .Lang "es" }}
-                                                Motor binacional Arizona&ndash;Sonora (<code>es-MX</code>) de I+D culinaria y nutrición DGA con prototipos Métricos/Imperiales y precios de canasta en <code>MXN</code> para San Luis Río Colorado, Sonora y Yuma.
+                                                Motor binacional Arizona&ndash;Sonora (<code>es-MX</code>) de I+D culinaria y nutrición DGA con prototipos Métricos/Imperiales y precios de canasta en <code>MXN</code>.
                                             {{ else }}
-                                                Bi-national Arizona&ndash;Sonora (<code>es-MX</code>) culinary &amp; DGA R&amp;D engine featuring Metric/Imperial formulations and <code>MXN</code> food-access telemetry calibrated for San Luis Río Colorado, Sonora &amp; Yuma.
+                                                Bi-national Arizona&ndash;Sonora (<code>es-MX</code>) culinary &amp; DGA R&amp;D engine featuring Metric/Imperial formulations and <code>MXN</code> food-access telemetry.
                                             {{ end }}
                                         </p>
                                     </div>
                                     <div><a href="https://arquitectodelsabor.dev/" target="_blank" rel="noopener noreferrer" class="ap-action-link">{{ if eq .Lang "es" }}Abrir arquitectodelsabor.dev &rarr;{{ else }}Launch arquitectodelsabor.dev &rarr;{{ end }}</a></div>
                                 </div>
 
-                                <div class="ap-card-clean">
+                                <div class="ap-utility-card">
                                     <div>
                                         <div class="flex items-center justify-between gap-2 mb-1">
                                             <span class="font-mono text-xs font-bold text-navy-900">mdtodocs.app</span>
@@ -1074,7 +1329,7 @@
                                     <div><a href="https://mdtodocs.app" target="_blank" rel="noopener noreferrer" class="ap-action-link">Launch mdtodocs.app &rarr;</a></div>
                                 </div>
 
-                                <div class="ap-card-clean">
+                                <div class="ap-utility-card">
                                     <div>
                                         <div class="flex items-center justify-between gap-2 mb-1">
                                             <span class="font-mono text-xs font-bold text-navy-900">prompt-mile-hero.lovable.app</span>
@@ -1086,7 +1341,7 @@
                                     <div><a href="https://prompt-mile-hero.lovable.app" target="_blank" rel="noopener noreferrer" class="ap-action-link">Launch Prompt-per-Mile &rarr;</a></div>
                                 </div>
 
-                                <div class="ap-card-clean">
+                                <div class="ap-utility-card">
                                     <div>
                                         <div class="flex items-center justify-between gap-2 mb-1">
                                             <span class="font-mono text-xs font-bold text-navy-900">agflow-roi-dash.lovable.app</span>
@@ -1382,6 +1637,17 @@
               }
             });
             openTargetedDetails();
+            var copyMemoBtn = document.getElementById('copy-eval-memo-btn');
+            if (copyMemoBtn && navigator.clipboard) {
+              copyMemoBtn.addEventListener('click', function() {
+                var txt = copyMemoBtn.getAttribute('data-copy-memo') || '';
+                var orig = copyMemoBtn.textContent;
+                navigator.clipboard.writeText(txt).then(function() {
+                  copyMemoBtn.textContent = document.documentElement.lang === 'es' ? '¡Copiado para Memo!' : 'Copied for Memo!';
+                  setTimeout(function() { copyMemoBtn.textContent = orig; }, 2200);
+                }).catch(function() {});
+              });
+            }
           })();
         </script>
     </main>

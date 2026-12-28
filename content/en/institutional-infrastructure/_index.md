@@ -22,6 +22,45 @@ Deploying turnkey **Curriculum-as-Code (CaC)** pipelines, air-gapped local RAG c
 
 ---
 
+## Fast-Track Purchasing {#fast-track-purchasing}
+
+Contracting Officers, CORs, and SLED buyers can initiate ADA Title II forensic audits, custom Curriculum-as-Code programming, PDF/UA-1 remediation, advisory playbooks, and live staff training directly through simplified acquisition channels:
+
+<div role="region" aria-label="Fast-Track Purchasing Credentials" style="background-color: #0B192C; color: #FAFBF7; border-radius: 0.75rem; padding: 1.15rem; margin: 1rem 0 1.5rem 0;">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 0.65rem; margin-bottom: 0.9rem;">
+    <div style="background-color: #FFFFFF; color: #0B192C; border-radius: 0.5rem; padding: 0.6rem 0.75rem;">
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; color: #1E3E62;">SAM.gov UEI</div>
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 800; color: #0B192C;">EZ34U9KNJA17</div>
+    </div>
+    <div style="background-color: #FFFFFF; color: #0B192C; border-radius: 0.5rem; padding: 0.6rem 0.75rem;">
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; color: #1E3E62;">CAGE Code</div>
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 800; color: #0B192C;">4ZCN6</div>
+    </div>
+    <div style="background-color: #FFFFFF; color: #0B192C; border-radius: 0.5rem; padding: 0.6rem 0.75rem;">
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; color: #1E3E62;">City of Yuma License</div>
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 800; color: #0B192C;">#SERV-053311-12-2026</div>
+    </div>
+    <div style="background-color: #FFFFFF; color: #0B192C; border-radius: 0.5rem; padding: 0.6rem 0.75rem;">
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; color: #1E3E62;">Primary NAICS</div>
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 800; color: #0B192C;">541511, 611710</div>
+    </div>
+    <div style="background-color: #FFFFFF; color: #0B192C; border-radius: 0.5rem; padding: 0.6rem 0.75rem;">
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; color: #1E3E62;">Federal Micro-Purchase</div>
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 800; color: #0B192C;">$15,000</div>
+    </div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+    <a href="https://www.webcognita.com/assets/Webcognita_LLC_Capabilities_Statement.pdf" target="_blank" rel="noopener noreferrer" download="Webcognita_LLC_Capabilities_Statement.pdf" style="display: inline-flex; min-height: 44px; min-width: 44px; align-items: center; padding: 0.5rem 0.95rem; border-radius: 0.5rem; background-color: #FAFBF7; color: #0B192C; font-size: 0.82rem; font-weight: 800; text-decoration: none; border: 1.5px solid #FAFBF7;">
+      Download Capabilities Statement (PDF/UA-1) &#8599;
+    </a>
+    <a href="https://www.webcognita.com/capabilities-statement.html" target="_blank" rel="noopener noreferrer" style="display: inline-flex; min-height: 44px; min-width: 44px; align-items: center; padding: 0.5rem 0.95rem; border-radius: 0.5rem; background-color: #FAFBF7; color: #0B192C; font-size: 0.82rem; font-weight: 800; text-decoration: underline; border: 1.5px solid #FAFBF7;">
+      Web Capabilities Statement &#8599;
+    </a>
+  </div>
+</div>
+
+---
+
 ## Core Infrastructure: Curriculum-as-Code (CaC) & The S-A-R Standard
 
 Traditional curriculum development is static, siloed, and slow to adapt. **Curriculum-as-Code (CaC)** treats course design as **Scalable, Auditable, and Repeatable (S-A-R)** software infrastructure to deliver institutional agility:

@@ -22,6 +22,45 @@ Desplegamos pipelines llave en mano de **Curriculum-as-Code (CaC)**, motores loc
 
 ---
 
+## Compra Ágil (Fast-Track Purchasing) {#fast-track-purchasing}
+
+Los Oficiales de Contratación, CORs y compradores SLED pueden adquirir auditorías forenses ADA Título II, programación Curriculum-as-Code, remediación PDF/UA-1, manuales de asesoría y capacitación docente directa por vías de adquisición simplificada:
+
+<div role="region" aria-label="Credenciales de Compra Ágil" style="background-color: #0B192C; color: #FAFBF7; border-radius: 0.75rem; padding: 1.15rem; margin: 1rem 0 1.5rem 0;">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 0.65rem; margin-bottom: 0.9rem;">
+    <div style="background-color: #FFFFFF; color: #0B192C; border-radius: 0.5rem; padding: 0.6rem 0.75rem;">
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; color: #1E3E62;">SAM.gov UEI</div>
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 800; color: #0B192C;">EZ34U9KNJA17</div>
+    </div>
+    <div style="background-color: #FFFFFF; color: #0B192C; border-radius: 0.5rem; padding: 0.6rem 0.75rem;">
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; color: #1E3E62;">Código CAGE</div>
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 800; color: #0B192C;">4ZCN6</div>
+    </div>
+    <div style="background-color: #FFFFFF; color: #0B192C; border-radius: 0.5rem; padding: 0.6rem 0.75rem;">
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; color: #1E3E62;">Licencia Ciudad de Yuma</div>
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 800; color: #0B192C;">#SERV-053311-12-2026</div>
+    </div>
+    <div style="background-color: #FFFFFF; color: #0B192C; border-radius: 0.5rem; padding: 0.6rem 0.75rem;">
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; color: #1E3E62;">NAICS Primarios</div>
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 800; color: #0B192C;">541511, 611710</div>
+    </div>
+    <div style="background-color: #FFFFFF; color: #0B192C; border-radius: 0.5rem; padding: 0.6rem 0.75rem;">
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; color: #1E3E62;">Umbral Micro-Compra Federal</div>
+      <div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 800; color: #0B192C;">$15,000</div>
+    </div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center;">
+    <a href="https://www.webcognita.com/assets/Webcognita_LLC_Capabilities_Statement.pdf" target="_blank" rel="noopener noreferrer" download="Webcognita_LLC_Capabilities_Statement.pdf" style="display: inline-flex; min-height: 44px; min-width: 44px; align-items: center; padding: 0.5rem 0.95rem; border-radius: 0.5rem; background-color: #FAFBF7; color: #0B192C; font-size: 0.82rem; font-weight: 800; text-decoration: none; border: 1.5px solid #FAFBF7;">
+      Descargar Declaración de Capacidades (PDF/UA-1) &#8599;
+    </a>
+    <a href="https://www.webcognita.com/capabilities-statement.html" target="_blank" rel="noopener noreferrer" style="display: inline-flex; min-height: 44px; min-width: 44px; align-items: center; padding: 0.5rem 0.95rem; border-radius: 0.5rem; background-color: #FAFBF7; color: #0B192C; font-size: 0.82rem; font-weight: 800; text-decoration: underline; border: 1.5px solid #FAFBF7;">
+      Ver Declaración Web &#8599;
+    </a>
+  </div>
+</div>
+
+---
+
 ## Infraestructura Central: Curriculum-as-Code (CaC) y el Estándar S-A-R
 
 El desarrollo curricular tradicional es estático, aislado y lento para adaptarse. **Curriculum-as-Code (CaC)** trata el diseño instruccional como infraestructura de software **Escalable, Auditable y Repetible (S-A-R)** para brindar agilidad institucional:
