@@ -27,7 +27,7 @@ async function runAudits() {
     }
 
     const enHeroText = await page.locator('#hero-heading').textContent();
-    if (!enHeroText.includes('Reclaim Academic Sovereignty') && !enHeroText.includes('Eliminate ADA Title II Risk')) {
+    if (!enHeroText.includes('Meet ADA Title II Deadlines') && !enHeroText.includes('Reclaim Academic Sovereignty') && !enHeroText.includes('Eliminate ADA Title II Risk')) {
       console.error(`  ❌ FAIL: English hero headline mismatch. Found: "${enHeroText.trim()}"`);
       totalErrors++;
     } else {

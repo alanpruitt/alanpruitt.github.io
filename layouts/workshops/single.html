@@ -10,7 +10,7 @@
     {{- $enHref := .Permalink -}}
     {{- range .AllTranslations -}}
       {{- if eq .Lang "en" -}}{{- $enHref = .Permalink -}}{{- end }}
-    <link rel="alternate" hreflang="{{ if eq .Lang "es" }}es-MX{{ else if eq .Lang "he" }}he-IL{{ else }}en-US{{ end }}" href="{{ .Permalink }}">
+    <link rel="alternate" hreflang="{{ if eq .Lang "es" }}es-MX{{ else }}en-US{{ end }}" href="{{ .Permalink }}">
     {{- end }}
     <link rel="alternate" hreflang="x-default" href="{{ $enHref }}">
     {{- end }}

@@ -6,9 +6,19 @@
   <title>Redirecting...</title>
   <script>
     (function() {
-      var path = window.location.pathname.toLowerCase().replace(/^/+|/+$/g, '');
+      var path = window.location.pathname.toLowerCase().replace(/^\/+|\/+$/g, '');
       var search = window.location.search || '';
       var hash = window.location.hash || '';
+
+      // Redirect legacy /he/* routes so external links never 404
+      if (path === 'he' || path.indexOf('he/') === 0) {
+        if (path === 'he/accessibility' || path.indexOf('he/accessibility/') === 0) {
+          window.location.replace('/accessibility/' + hash);
+          return;
+        }
+        window.location.replace('/' + hash);
+        return;
+      }
       
       var routingTable = {
   "10": "https://alanpruitt.com/essays/10-ai-safety-auditor-pattern/",
@@ -366,7 +376,7 @@
       }
       
       // Fuzzy match essay number patterns (e.g. /essays/18 or /essay-18)
-      var essayMatch = path.match(/(?:essays?/)?(?:essay[-_]?)?(d+)/);
+      var essayMatch = path.match(/(?:essays?\/)?(?:essay[-_]?)?(\d+)/);
       if (essayMatch && essayMatch[1]) {
         var num = essayMatch[1];
         if (routingTable['essays/' + num] || routingTable['essays/essay-' + num]) {

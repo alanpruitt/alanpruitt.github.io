@@ -1,67 +1,298 @@
-<div class="py-12 sm:py-16">
-  <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8" style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 1.5rem;">
-    <div style="flex: 1 1 440px; min-width: 260px;">
-      <h1 id="hero-heading" class="text-3xl font-extrabold tracking-tight text-zinc-950 dark:text-white sm:text-5xl">
-        Reclaim Academic Sovereignty and Scale Born-Accessible Infrastructure.
+<style>
+  .ap-hero-wrap {
+    padding-block: 2rem 2.25rem;
+  }
+  @media (min-width: 640px) {
+    .ap-hero-wrap {
+      padding-block: 2.75rem 3rem;
+    }
+  }
+  .ap-hero-grid {
+    max-inline-size: 64rem;
+    margin-inline: auto;
+    padding-inline: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.75rem;
+  }
+  @media (min-width: 640px) {
+    .ap-hero-grid {
+      padding-inline: 1.75rem;
+    }
+  }
+  .ap-hero-copy {
+    flex: 1 1 520px;
+    min-inline-size: 260px;
+  }
+  .ap-hero-headline {
+    margin: 0;
+    font-size: 1.875rem;
+    line-height: 1.16;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: #0B192C;
+  }
+  @media (min-width: 640px) {
+    .ap-hero-headline {
+      font-size: 2.65rem;
+      line-height: 1.12;
+    }
+  }
+  .ap-hero-subhead {
+    margin: 1rem 0 0 0;
+    max-inline-size: 46rem;
+    font-size: 1.08rem;
+    line-height: 1.6;
+    color: #1E3E62;
+  }
+  .ap-procurement-line {
+    margin: 0.95rem 0 0 0;
+    padding: 0.5rem 0.85rem;
+    max-inline-size: 46rem;
+    border: 1px solid #CBD5E1;
+    border-inline-start: 3px solid #0B192C;
+    border-radius: 0.5rem;
+    background-color: #F8FAFC;
+    color: #1E3E62;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.015em;
+  }
+  .ap-hero-cta-row {
+    margin-block-start: 1.4rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .ap-hero-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: 48px;
+    min-inline-size: 44px;
+    padding: 0.7rem 1.35rem;
+    border-radius: 0.5rem;
+    border: 2px solid #0B192C;
+    background-color: #0B192C;
+    color: #FFFFFF;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 1px 2px rgba(11, 25, 44, 0.08);
+  }
+  .ap-hero-btn-primary:hover,
+  .ap-hero-btn-primary:focus-visible {
+    background-color: #1E3E62;
+    border-color: #1E3E62;
+    color: #FFFFFF;
+    text-decoration: underline;
+    outline: 2.5px solid #0B192C;
+    outline-offset: 2px;
+  }
+  .ap-hero-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: 48px;
+    min-inline-size: 44px;
+    padding: 0.7rem 1.15rem;
+    border-radius: 0.5rem;
+    border: 1.5px solid #0B192C;
+    background-color: #FFFFFF;
+    color: #0B192C;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .ap-hero-btn-secondary:hover,
+  .ap-hero-btn-secondary:focus-visible {
+    background-color: #E8EEF5;
+    color: #0B192C;
+    outline: 2.5px solid #0B192C;
+    outline-offset: 2px;
+  }
+  .ap-hero-fork {
+    margin-block-start: 1.5rem;
+    padding-block-start: 1.25rem;
+    border-block-start: 1.5px solid #E2E8F0;
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 0.9rem;
+  }
+  @media (min-width: 640px) {
+    .ap-hero-fork {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .ap-fork-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 1.05rem 1.15rem;
+    border-radius: 0.75rem;
+    border: 1.5px solid #0B192C;
+    background-color: #FAFBF7;
+    color: #0B192C;
+  }
+  .ap-fork-eyebrow {
+    display: block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #1E3E62;
+    margin-block-end: 0.25rem;
+  }
+  .ap-fork-title {
+    margin: 0;
+    font-size: 1.02rem;
+    font-weight: 800;
+    line-height: 1.3;
+    color: #0B192C;
+  }
+  .ap-fork-desc {
+    margin: 0.35rem 0 0 0;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    color: #1E3E62;
+  }
+  .ap-fork-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+  }
+  .ap-fork-link-main {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: 44px;
+    min-inline-size: 44px;
+    padding: 0.45rem 0.85rem;
+    border-radius: 0.5rem;
+    border: 1.5px solid #0B192C;
+    background-color: #0B192C;
+    color: #FAFBF7;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .ap-fork-link-main:hover,
+  .ap-fork-link-main:focus-visible {
+    background-color: #1E3E62;
+    color: #FFFFFF;
+    text-decoration: underline;
+    outline: 2.5px solid #0B192C;
+    outline-offset: 2px;
+  }
+  .ap-fork-link-alt {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: 44px;
+    min-inline-size: 44px;
+    padding: 0.45rem 0.8rem;
+    border-radius: 0.5rem;
+    border: 1.5px solid #0B192C;
+    background-color: #FFFFFF;
+    color: #0B192C;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .ap-fork-link-alt:hover,
+  .ap-fork-link-alt:focus-visible {
+    background-color: #E8EEF5;
+    color: #0B192C;
+    outline: 2.5px solid #0B192C;
+    outline-offset: 2px;
+  }
+</style>
+
+<section class="ap-hero-wrap" aria-labelledby="hero-heading">
+  <div class="ap-hero-grid">
+    <div class="ap-hero-copy">
+      <h1 id="hero-heading" class="ap-hero-headline">
+        Meet ADA Title II Deadlines and Deploy Born-Accessible Curriculum at Institutional Scale.
       </h1>
-      <p class="mt-4 max-w-3xl text-lg text-zinc-600 dark:text-zinc-400">
-        Curriculum-as-Code (S-A-R Standard), The Clinical Framing Protocol (<code>Pattern / Rule / Solve</code>), the voluntary federal <strong>U.S. DOL ETA Advisory TEN No. 07-25 AI Literacy Framework</strong>, and automated WCAG 2.2 AA (9:1 Double-Contrast Guard) &amp; WCAG 3.0 cognitive accessibility continuous integration for higher education.
+
+      <p class="ap-hero-subhead">
+        Webcognita LLC helps public colleges, universities, and state/local agencies automate WCAG 2.2 AA and PDF/UA-1 compliance, reclaim faculty hours, and ship zero-cost, AI-ready curriculum from Git—with zero student data leaving your environment.
       </p>
 
-      <!-- Authority Credentials Button Badges -->
-      <div class="mt-6 flex flex-wrap items-center gap-3" role="group" style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem;" aria-label="Professional Certifications">
-        <span style="display: inline-flex; align-items: center; min-height: 44px; padding: 0.45rem 0.85rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; border-radius: 0.5rem; border: 1px solid #d4d4d8; background-color: #f4f4f5; color: #18181b; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">
-          USMC Veteran
-        </span>
-        <a href="#verified-credentials" style="display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding: 0.45rem 0.85rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; border-radius: 0.5rem; border: 1.5px solid #0B192C; background-color: #FFFFFF; color: #0B192C; text-decoration: underline; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">
-          Google Gemini &amp; AI Certified (5) &darr;
-        </a>
-        <a href="/accessibility/#pdfua-ledger" style="display: inline-flex; align-items: center; min-block-size: 44px; min-inline-size: 44px; padding: 0.45rem 0.85rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; border-radius: 0.5rem; border: 1.5px solid #0B192C; background-color: #FFFFFF; color: #0B192C; text-decoration: underline; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">
-          WCAG 2.2 AA (9:1) &amp; ISO PDF/UA-1 (0 Errors) &rarr;
-        </a>
-        <a href="#dol-ten-07-25-framework" style="display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding: 0.45rem 0.85rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; border-radius: 0.5rem; border: 1.5px solid #0B192C; background-color: #0B192C; color: #FAFBF7; text-decoration: none; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">
-          US DOL TEN 07-25 AI Literacy Architect
-        </a>
-      </div>
+      <p class="ap-procurement-line" aria-label="Federal and State Procurement Authority Identifiers">
+        Arizona VOSB &middot; SAM.gov UEI: EZ34U9KNJA17 &middot; CAGE: 4ZCN6 &middot; NAICS 541511, 611710 &middot; U.S. DOL TEN 07-25
+      </p>
 
-      <!-- Action Buttons -->
-      <div class="mt-8 flex flex-wrap items-center gap-4">
-        <a 
-          href="mailto:alan@webcognita.com?subject=Institutional%20Strategy%20Briefing%20Request&body=Hello%20Alan%2C%0A%0AI%20would%20like%20to%20request%20an%20Institutional%20Strategy%20Briefing%20regarding%20Curriculum-as-Code%20and%20ADA%20Title%20II%20compliance.%0A%0AInstitution%3A%20%0ARole%3A%20%0APreferred%20Timeline%3A%20"
-          class="inline-flex min-h-[48px] items-center justify-center rounded-lg bg-zinc-950 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200"
+      <!-- Primary Action Row -->
+      <div class="ap-hero-cta-row">
+        <a
+          href="mailto:alan@webcognita.com?subject=Institutional%20Strategy%20Briefing%20Request&body=Hello%20Alan%2C%0A%0AI%20would%20like%20to%20request%20an%20Institutional%20Strategy%20Briefing%20regarding%20Curriculum-as-Code%20and%20ADA%20Title%20II%20compliance.%0A%0AInstitution%20or%20Agency%3A%20%0ARole%3A%20%0APreferred%20Timeline%3A%20"
+          class="ap-hero-btn-primary"
         >
           Request Institutional Strategy Briefing
         </a>
-        <a 
-          href="/curriculum-as-code/" 
-          class="inline-flex min-h-[48px] items-center justify-center rounded-lg border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900 shadow-sm transition hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white dark:hover:bg-zinc-800"
-        >
-          CaC Origin Whitepaper &rarr;
+        <a href="/accessibility/#pdfua-ledger" class="ap-hero-btn-secondary">
+          WCAG 2.2 AA &amp; PDF/UA-1 Ledger&nbsp;&rarr;
         </a>
-        <a 
-          href="#essays" 
-          class="inline-flex min-h-[48px] items-center justify-center rounded-lg border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900 shadow-sm transition hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white dark:hover:bg-zinc-800"
-        >
-          Explore CaC Essays (01–43)
-        </a>
-        <a 
-          href="/research-log/" 
-          class="inline-flex min-h-[48px] items-center justify-center rounded-lg border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900 shadow-sm transition hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white dark:hover:bg-zinc-800"
-        >
-          Master Research Log (92 Entries) &rarr;
-        </a>
-        <a 
-          href="https://www.linkedin.com/in/alanpruitt/" 
-          target="_blank" 
-          rel="noopener noreferrer"
-          class="inline-flex min-h-[48px] items-center justify-center rounded-lg border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900 shadow-sm transition hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white dark:hover:bg-zinc-800"
-        >
-          LinkedIn Profile &rarr;
-        </a>
+      </div>
+
+      <!-- Two-Path Fork Below Primary CTA -->
+      <div class="ap-hero-fork" role="region" aria-label="Procurement and Technical Review Pathways">
+        <div class="ap-fork-card">
+          <div>
+            <span class="ap-fork-eyebrow">Path 01 &middot; Contracting Officers &amp; CORs</span>
+            <h2 class="ap-fork-title">Federal &amp; SLED Procurement</h2>
+            <p class="ap-fork-desc">
+              Review Webcognita LLC&rsquo;s Capabilities Statement, VOSB/SAM.gov registration, NAICS/PSC/NIGP codes, and non-competing 50-state enabling partner terms.
+            </p>
+          </div>
+          <div class="ap-fork-links">
+            <a
+              href="https://www.webcognita.com/capabilities-statement.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ap-fork-link-main"
+              aria-label="Capabilities Statement on webcognita.com (opens in a new tab)"
+            >
+              Capabilities Statement &#8599;
+            </a>
+            <a href="/institutional-infrastructure/" class="ap-fork-link-alt">
+              Procurement Details &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="ap-fork-card">
+          <div>
+            <span class="ap-fork-eyebrow">Path 02 &middot; IT, Accessibility &amp; Academic Directors</span>
+            <h2 class="ap-fork-title">Agency &amp; Campus Technical Review</h2>
+            <p class="ap-fork-desc">
+              Inspect verified live production systems, model 200-course ADA Title II remediation savings, and audit deterministic Git-to-LMS accessibility gates.
+            </p>
+          </div>
+          <div class="ap-fork-links">
+            <a href="#applications" class="ap-fork-link-main">
+              Past Performance &amp; Live Systems &rarr;
+            </a>
+            <a href="/roi-calculator/" class="ap-fork-link-alt">
+              ROI Calculator &rarr;
+            </a>
+          </div>
+        </div>
       </div>
     </div>
 
-    <!-- Principal Architect Portrait + Scannable QR Code for Workshop Participants (Above the Fold) -->
+    <!-- Principal Architect Portrait + Scannable QR Code (Above the Fold) -->
     <aside aria-label="Alan Pruitt portrait and scannable QR code to open https://alanpruitt.com on mobile devices" style="flex: 0 0 185px; background-color: #ffffff; border: 2px solid #0B192C; border-radius: 0.875rem; padding: 0.75rem; text-align: center; box-shadow: 0 1px 2px rgba(0,0,0,0.05);">
       <div style="margin-bottom: 0.65rem; padding-bottom: 0.65rem; border-bottom: 1.5px solid #e4e4e7;">
         <picture>
@@ -85,4 +316,4 @@
       </div>
     </aside>
   </div>
-</div>
+</section>
