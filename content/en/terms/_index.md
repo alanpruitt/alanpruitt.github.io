@@ -1,7 +1,7 @@
 ---
 title: "Terms of Service"
 date: 2026-11-10T08:00:00-07:00
-lastmod: 2026-12-04T10:45:00-07:00
+lastmod: 2026-12-27T22:25:00-07:00
 draft: false
 layout: "single"
 description: "Terms of Service, custom professional services engagements, intellectual property notices, and regulatory disclaimers for Webcognita LLC, webcognita.com, and alanpruitt.com."
@@ -25,7 +25,7 @@ By accessing `webcognita.com` or `alanpruitt.com`, or engaging Webcognita LLC fo
 
 ### 2. Five Pure Professional Service Lanes (Zero Canned Software or Hardware Sales)
 
-Webcognita LLC operates exclusively as a pure professional services firm (`A.R.S. § 42-5061(A)(1)` • City of Yuma `#SERV-051803`). All public-sector, institutional, and commercial engagements are scoped strictly within five non-taxable professional service lanes:
+Webcognita LLC operates exclusively as a pure professional services firm (`A.R.S. § 42-5061(A)(1)` • City of Yuma `#SERV-053311-12-2026`). All public-sector, institutional, and commercial engagements are scoped strictly within five non-taxable professional service lanes:
 
 1. **Custom Computer Programming:** Bespoke Curriculum-as-Code (`CaC`) compilers, Canvas GraphQL/REST API pipelines, and zero-egress local Hybrid RAG engineering (`NAICS 541511` / `541512`).
 2. **Forensic Auditing:** Programmatic `ADA Title II` (`28 CFR Part 35`), `Section 508`, `WCAG 2.2 AA` (`9:1` Double-Contrast Guard), `WCAG 3.0 APCA`, and `ISO 14289-1 (PDF/UA-1)` compliance evaluations.

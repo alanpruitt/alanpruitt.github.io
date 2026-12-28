@@ -53,6 +53,9 @@ Contracting Officers, CORs, and SLED buyers can initiate ADA Title II forensic a
     <a href="https://www.webcognita.com/assets/Webcognita_LLC_Capabilities_Statement.pdf" target="_blank" rel="noopener noreferrer" download="Webcognita_LLC_Capabilities_Statement.pdf" style="display: inline-flex; min-height: 44px; min-width: 44px; align-items: center; padding: 0.5rem 0.95rem; border-radius: 0.5rem; background-color: #FAFBF7; color: #0B192C; font-size: 0.82rem; font-weight: 800; text-decoration: none; border: 1.5px solid #FAFBF7;">
       Download Capabilities Statement (PDF/UA-1) &#8599;
     </a>
+    <a href="https://www.webcognita.com/docs/webcognita-platform.openacr.yaml" target="_blank" rel="noopener noreferrer" style="display: inline-flex; min-height: 44px; min-width: 44px; align-items: center; padding: 0.5rem 0.95rem; border-radius: 0.5rem; background-color: #FAFBF7; color: #0B192C; font-size: 0.82rem; font-weight: 800; text-decoration: underline; border: 1.5px solid #FAFBF7;">
+      OpenACR (YAML) &#8599;
+    </a>
     <a href="https://www.webcognita.com/capabilities-statement.html" target="_blank" rel="noopener noreferrer" style="display: inline-flex; min-height: 44px; min-width: 44px; align-items: center; padding: 0.5rem 0.95rem; border-radius: 0.5rem; background-color: #FAFBF7; color: #0B192C; font-size: 0.82rem; font-weight: 800; text-decoration: underline; border: 1.5px solid #FAFBF7;">
       Web Capabilities Statement &#8599;
     </a>

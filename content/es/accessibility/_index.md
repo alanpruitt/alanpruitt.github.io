@@ -161,6 +161,15 @@ Alan Pruitt ("Coach Alan") audita y compila `alanpruitt.com`, sus 42 ensayos bil
 * **WCAG 2.2 Nivel AA (`Guardia de Doble Contraste 9:1`) y Accesibilidad Cognitiva WCAG 3.0** (*En palabras sencillas* / paridad Norteño-Español)
 * **Estándar Internacional `ISO 14289-1:2014 (PDF/UA-1)`** verificado mediante **`veraPDF 1.30.4`** (el motor exacto de **PAC 2024**) con **`106/106` reglas aprobadas y `0` errores**
 
+<div role="region" aria-label="Artefactos OpenACR Legible por Máquina y Declaración de Capacidades" style="display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center; margin: 1.15rem 0 0.25rem 0;">
+  <a href="https://www.webcognita.com/docs/webcognita-platform.openacr.yaml" target="_blank" rel="noopener noreferrer" class="ap-dl-btn">
+    OpenACR Legible por Máquina (YAML) &#8599;
+  </a>
+  <a href="https://www.webcognita.com/assets/Webcognita_LLC_Capabilities_Statement.pdf" target="_blank" rel="noopener noreferrer" download="Webcognita_LLC_Capabilities_Statement.pdf" class="ap-dl-btn">
+    Declaración de Capacidades (PDF/UA-1) &#8599;
+  </a>
+</div>
+
 ---
 
 <h2 id="pdfua-ledger">Registro Público de Verificación en Vivo (veraPDF 106/106)</h2>

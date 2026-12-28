@@ -1,7 +1,7 @@
 ---
 title: "Términos de Servicio"
 date: 2026-11-10T08:00:00-07:00
-lastmod: 2026-12-04T10:45:00-07:00
+lastmod: 2026-12-27T22:25:00-07:00
 draft: false
 layout: "single"
 description: "Términos de Servicio, contratos de servicios profesionales personalizados, propiedad intelectual y avisos regulatorios para Webcognita LLC, webcognita.com y alanpruitt.com."
@@ -25,7 +25,7 @@ Al acceder a `webcognita.com` o `alanpruitt.com`, o al contratar a Webcognita LL
 
 ### 2. Cinco Líneas Exclusivas de Servicios Profesionales (Cero Venta de Software Enlatado o Hardware)
 
-Webcognita LLC opera exclusivamente como firma de servicios profesionales no gravables (`A.R.S. § 42-5061(A)(1)` • Ciudad de Yuma `#SERV-051803`). Todo contrato institucional, gubernamental o comercial se limita estrictamente a cinco líneas de servicios profesionales:
+Webcognita LLC opera exclusivamente como firma de servicios profesionales no gravables (`A.R.S. § 42-5061(A)(1)` • Ciudad de Yuma `#SERV-053311-12-2026`). Todo contrato institucional, gubernamental o comercial se limita estrictamente a cinco líneas de servicios profesionales:
 
 1. **Programación Informática a Medida:** Compiladores Curriculum-as-Code (`CaC`), integración API GraphQL/REST en Canvas LMS e ingeniería RAG Híbrido local sin salida a la nube (`NAICS 541511` / `541512`).
 2. **Auditoría Forense de Accesibilidad:** Evaluaciones programáticas de cumplimiento bajo `ADA Título II` (`28 CFR Parte 35`), `Sección 508`, `WCAG 2.2 AA` (Guardia de Doble Contraste `9:1`), `WCAG 3.0 APCA` e `ISO 14289-1 (PDF/UA-1)`.

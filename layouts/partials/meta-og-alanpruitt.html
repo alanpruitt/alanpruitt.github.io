@@ -1,26 +1,40 @@
 {{/* layouts/partials/meta-og-alanpruitt.html */}}
+{{- $isEs := eq .Lang "es" -}}
 {{- $title := .Site.Title -}}
 {{- if .IsHome -}}
-  {{- $title = "Alan Pruitt | Curriculum-as-Code, Digital Accessibility (WCAG 2.2 AA / PDF/UA-1) & Sovereign Edge AI — Webcognita LLC" -}}
+  {{- if $isEs -}}
+    {{- $title = "Cumpla ADA Título II y Despliegue Currículo Accesible desde el Origen | Alan Pruitt — Webcognita LLC" -}}
+  {{- else -}}
+    {{- $title = "Meet ADA Title II Deadlines & Deploy Born-Accessible Curriculum | Alan Pruitt — Webcognita LLC" -}}
+  {{- end -}}
 {{- else if .Title -}}
   {{- $title = printf "%s | Alan Pruitt" .Title -}}
 {{- end -}}
 
 {{- $isArticle := or (eq .Params.og_type "article") (and .IsPage (in (slice "essays" "posts" "articles") .Section)) -}}
-{{- $desc := .Description | default .Params.summary -}}
-{{- if and (not $desc) $isArticle -}}
-  {{- $desc = .Summary | plainify | htmlUnescape | chomp | truncate 200 -}}
+{{- $desc := "" -}}
+{{- if .IsHome -}}
+  {{- if $isEs -}}
+    {{- $desc = "Webcognita LLC (VOSB de Arizona · UEI: EZ34U9KNJA17 · CAGE: 4ZCN6) ayuda a colegios públicos, universidades y agencias estatales y locales a automatizar WCAG 2.2 AA y PDF/UA-1, recuperar horas docentes y publicar currículo gratuito listo para IA desde Git." -}}
+  {{- else -}}
+    {{- $desc = "Webcognita LLC (Arizona VOSB · UEI: EZ34U9KNJA17 · CAGE: 4ZCN6) helps public colleges, universities, and state/local agencies automate WCAG 2.2 AA and PDF/UA-1 compliance, reclaim faculty hours, and ship zero-cost, AI-ready curriculum from Git—with zero student data leaving your environment." -}}
+  {{- end -}}
+{{- else -}}
+  {{- $desc = .Description | default (index .Params "summary") -}}
+  {{- if and (not $desc) $isArticle -}}
+    {{- $desc = .Summary | plainify | htmlUnescape | chomp | truncate 200 -}}
+  {{- end -}}
+  {{- $desc = $desc | default .Site.Params.description -}}
 {{- end -}}
-{{- $desc = $desc | default .Site.Params.description -}}
 {{- $img := (.Params.image | default .Site.Params.defaultImage | default "assets/og-preview.png") | absURL -}}
-{{- $imgAlt := .Params.imageAlt | default .Site.Params.defaultImageAlt | default "Alan Pruitt (Coach Alan) — Curriculum-as-Code & OER Manifesto" -}}
+{{- $imgAlt := .Params.imageAlt | default .Site.Params.defaultImageAlt | default "Alan Pruitt — Curriculum-as-Code, ADA Title II Compliance & Sovereign Edge AI — Webcognita LLC" -}}
 
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:type" content="{{ if $isArticle }}article{{ else }}website{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:site_name" content="Alan Pruitt — Curriculum-as-Code &amp; OER Manifesto">
-<meta property="og:locale" content="{{ if eq .Lang "es" }}es_MX{{ else }}en_US{{ end }}">
+<meta property="og:site_name" content="Alan Pruitt — Webcognita LLC">
+<meta property="og:locale" content="{{ if $isEs }}es_MX{{ else }}en_US{{ end }}">
 <meta property="og:image" content="{{ $img }}">
 <meta property="og:image:secure_url" content="{{ $img }}">
 <meta property="og:image:width" content="1200">

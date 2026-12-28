@@ -161,6 +161,15 @@ Alan Pruitt ("Coach Alan") engineers `alanpruitt.com`, its 42 bilingual essays, 
 * **WCAG 2.2 Level AA (`9:1 Double-Contrast Guard`) & WCAG 3.0 APCA / Cognitive Accessibility** (*In Plain English* / Norteño-Spanish parity)
 * **Strict `ISO 14289-1:2014 (PDF/UA-1)` Universal Accessibility** verified via **`veraPDF 1.30.4`** (the exact validation engine inside **PAC 2024**) with **`0` failed rules and `0` failed checks**
 
+<div role="region" aria-label="Machine-Readable OpenACR and Federal Capabilities Artifacts" style="display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center; margin: 1.15rem 0 0.25rem 0;">
+  <a href="https://www.webcognita.com/docs/webcognita-platform.openacr.yaml" target="_blank" rel="noopener noreferrer" class="ap-dl-btn">
+    Machine-Readable OpenACR (YAML) &#8599;
+  </a>
+  <a href="https://www.webcognita.com/assets/Webcognita_LLC_Capabilities_Statement.pdf" target="_blank" rel="noopener noreferrer" download="Webcognita_LLC_Capabilities_Statement.pdf" class="ap-dl-btn">
+    Capabilities Statement (PDF/UA-1) &#8599;
+  </a>
+</div>
+
 ---
 
 <h2 id="pdfua-ledger">Live Dual-Gate Verification Ledger (Don&rsquo;t Trust &mdash; Verify)</h2>
