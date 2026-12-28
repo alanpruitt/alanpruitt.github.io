@@ -19,87 +19,11 @@
 <span class=ap-nav-submeta aria-hidden=true>01&ndash;43</span></a></li><li><a class=ap-nav-sublink href=/research-log/><span>Research Log</span>
 <span class=ap-nav-submeta aria-hidden=true>92</span></a></li></ul></details></li><li class=ap-cluster-split><a class="ap-nav-link ap-nav-link--primary" href=https://www.webcognita.com/capabilities-statement.html target=_blank rel="noopener noreferrer" aria-label="Procurement — Webcognita LLC Capabilities Statement (opens in a new tab)"><span>Procurement</span>
 <span class=ap-nav-arrow aria-hidden=true>&#8599;</span></a></li><li><a class=ap-nav-link href=/contact.html><span>Contact</span>
-<span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden=true>&rarr;</span></a></li></ul></nav></div></header><script type=module>
+<span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden=true>&rarr;</span></a></li></ul></nav></div></header><script>(()=>{const t=document.getElementById("ap-site-header-1"),e=document.getElementById("ap-site-menu-1");if(!t||!e)return;const i=e.closest(".ap-site-nav");if(!i)return;const s=Array.from(e.querySelectorAll("details.ap-nav-dropdown"));document.addEventListener("click",e=>{for(const t of s)t.open&&!t.contains(e.target)&&(t.open=!1)}),t.addEventListener("keydown",e=>{if(e.key!=="Escape")return;for(const e of s)if(e.open){e.open=!1;const t=e.querySelector("summary");t&&t.focus()}});let n=!1,o=0;function a(a=!1){const r=t.clientWidth;if(!a&&!n&&r<=o)return;const l=!n&&(e.matches(":popover-open")||e.classList.contains(":popover-open")),c=s.filter(e=>e.open);for(const e of c)e.open=!1;t.classList.add("is-measuring","is-wide"),e.removeAttribute("popover");const d=e.scrollWidth<=i.clientWidth;if(d)n=!0,o=0;else if(n=!1,o=r,e.setAttribute("popover","auto"),t.classList.remove("is-wide"),l&&typeof e.showPopover=="function")try{e.showPopover()}catch{}for(const e of c)e.open=!0;requestAnimationFrame(()=>{t.classList.remove("is-measuring")})}if(a(!0),typeof ResizeObserver!="undefined"){const n=new ResizeObserver(()=>a(!1));n.observe(t),n.observe(e)}})()</script><script type=module>
   
   if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
     import("https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js");
   }
-
-  (() => {
-    const header = document.getElementById("ap-site-header-1");
-    const menu = document.getElementById("ap-site-menu-1");
-    if (!header || !menu) return;
-    const nav = menu.closest(".ap-site-nav");
-    if (!nav) return;
-
-    const dropdowns = Array.from(menu.querySelectorAll("details.ap-nav-dropdown"));
-
-    
-    document.addEventListener("click", (event) => {
-      for (const dd of dropdowns) {
-        if (dd.open && !dd.contains(event.target)) {
-          dd.open = false;
-        }
-      }
-    });
-
-    header.addEventListener("keydown", (event) => {
-      if (event.key !== "Escape") return;
-      for (const dd of dropdowns) {
-        if (dd.open) {
-          dd.open = false;
-          const summary = dd.querySelector("summary");
-          if (summary) summary.focus();
-        }
-      }
-    });
-
-    let isWide = false;
-    let lastCollapsedWidth = 0;
-
-    function syncLayout(forceMeasure = false) {
-      const currentHeaderWidth = header.clientWidth;
-      if (!forceMeasure && !isWide && currentHeaderWidth <= lastCollapsedWidth) {
-        return;
-      }
-
-      const wasOpen = !isWide && (menu.matches(":popover-open") || menu.classList.contains(":popover-open"));
-      const openDropdowns = dropdowns.filter((dd) => dd.open);
-      for (const dd of openDropdowns) dd.open = false;
-
-      header.classList.add("is-measuring", "is-wide");
-      menu.removeAttribute("popover");
-
-      const fits = menu.scrollWidth <= nav.clientWidth;
-
-      if (fits) {
-        isWide = true;
-        lastCollapsedWidth = 0;
-      } else {
-        isWide = false;
-        lastCollapsedWidth = currentHeaderWidth;
-        menu.setAttribute("popover", "auto");
-        header.classList.remove("is-wide");
-        if (wasOpen && typeof menu.showPopover === "function") {
-          try { menu.showPopover(); } catch (_) {}
-        }
-      }
-
-      for (const dd of openDropdowns) dd.open = true;
-
-      requestAnimationFrame(() => {
-        header.classList.remove("is-measuring");
-      });
-    }
-
-    syncLayout(true);
-
-    if (typeof ResizeObserver !== "undefined") {
-      const ro = new ResizeObserver(() => syncLayout(false));
-      ro.observe(header);
-      ro.observe(menu);
-    }
-  })();
 </script><main id=main-content class="w-full max-w-6xl mx-auto px-6 py-8 flex-grow"><article class="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8"><nav class=mb-6 aria-label=Breadcrumb><a href=/ class="inline-flex min-h-[44px] items-center text-xs font-bold uppercase tracking-wider text-zinc-900 hover:text-zinc-950 dark:text-zinc-100 dark:hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-zinc-950 dark:focus-visible:outline-white" style=text-decoration:none;color:inherit>&larr; Back to Home</a></nav><header class="mb-8 border-b border-zinc-200 pb-6 dark:border-zinc-800"><h1 class="text-3xl font-extrabold tracking-tight text-zinc-950 dark:text-white sm:text-4xl text-left">Curriculum-as-Code (CaC): Origin Story, Historical Genealogy (2018–2026) & S-A-R v2.2 Reference Architecture</h1><p class="mt-3 text-base text-zinc-900 dark:text-zinc-100 text-left">Canonical origin whitepaper and reference hub for Curriculum-as-Code (CaC): tracing its evolution from 2018 NRE Labs container emulation to 2021 GitHub AI Co-Pilot SSoTs and 2026 S-A-R v2.2 neuro-symbolic DOM GraphRAG, W3C PROV-O provenance, ADA Title II (9:1) Compliance-as-Code, and air-gapped Sovereign Edge AI.</p></header><div class="prose max-w-none"><section aria-label="Canonical Definition and Whitepaper Download" style="background-color:#fff;color:#0b192c;border:2px solid #0b192c;border-left:6px solid #940925;border-radius:.75rem;padding:1.25rem 1.5rem;margin-bottom:1.75rem"><p style="margin:0 0 .65rem;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#940925;background-color:#fff">Canonical Definition &bull; Origin Whitepaper (S-A-R v2.2)</p><p style="margin:0 0 .85rem;font-size:1.05rem;line-height:1.65;color:#0b192c;background-color:#fff"><dfn id=definition style=font-style:normal;font-weight:800;color:#0b192c;background-color:#fff>Curriculum-as-Code (CaC)</dfn> is an instructional engineering discipline that treats syllabi, readings, clinical simulations, competency rubrics, and accessibility governance as plain-text, Git-versioned source code compiled through automated Continuous Integration (CI/CD) verification gates into Learning Management Systems (LMS) and open-access educational datasets.</p><p style="margin:0 0 1rem;font-size:.95rem;line-height:1.6;color:#18181b;background-color:#fff"><strong>In Plain English:</strong> Before you read the technical architecture below, here is the short version: <strong>Curriculum-as-Code builds college courses the same way software engineers build reliable apps.</strong> Instead of trapping lessons inside fragile website editors or expensive textbooks, every reading, rubric, and accessibility check lives in clean text files that automatically test themselves before reaching students.</p><div style=display:flex;flex-wrap:wrap;gap:.75rem;align-items:center><a href=/docs/Curriculum-as-Code-Origin-and-Evolution-Whitepaper.pdf download style="display:inline-flex;min-height:44px;align-items:center;padding:.55rem 1rem;border-radius:.5rem;background-color:#0b192c;color:#fff;font-size:.85rem;font-weight:700;text-decoration:none;border:1.5px solid #0b192c">Download Origin Whitepaper (PDF &bull; 2 Pages &bull; 525 KB) &rarr;
 </a><a href=https://doi.org/10.5281/zenodo.24170270 target=_blank rel="noopener noreferrer" style="display:inline-flex;min-height:44px;align-items:center;padding:.55rem 1rem;border-radius:.5rem;background-color:#fff;color:#0b192c;font-size:.85rem;font-weight:700;text-decoration:underline;border:1.5px solid #0b192c">DOI: 10.5281/zenodo.24170270 (CERN Zenodo) &rarr;
 </a><a href=#academic-citation style="display:inline-flex;min-height:44px;align-items:center;padding:.55rem 1rem;border-radius:.5rem;background-color:#fff;color:#0b192c;font-size:.85rem;font-weight:700;text-decoration:underline;border:1.5px solid #0b192c">Cite Paper (APA 7 & BibTeX)

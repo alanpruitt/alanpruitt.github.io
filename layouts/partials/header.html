@@ -712,12 +712,7 @@
   </div>
 </header>
 
-<script type="module">
-  // MANDATORY: Feature detect 'popover' on HTMLElement.prototype before loading polyfill.
-  if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
-    import("https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js");
-  }
-
+<script>
   (() => {
     const header = document.getElementById({{ $hdrId | jsonify | safeJS }});
     const menu = document.getElementById({{ $menuId | jsonify | safeJS }});
@@ -785,6 +780,7 @@
       });
     }
 
+    // Run synchronously immediately after </header> before <main> paints to prevent desktop CLS
     syncLayout(true);
 
     if (typeof ResizeObserver !== "undefined") {
@@ -793,4 +789,10 @@
       ro.observe(menu);
     }
   })();
+</script>
+<script type="module">
+  // MANDATORY: Feature detect 'popover' on HTMLElement.prototype before loading polyfill.
+  if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
+    import("https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js");
+  }
 </script>

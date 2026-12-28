@@ -19,87 +19,11 @@
 <span class=ap-nav-submeta aria-hidden=true>01&ndash;43</span></a></li><li><a class=ap-nav-sublink href=/research-log/><span>Research Log</span>
 <span class=ap-nav-submeta aria-hidden=true>92</span></a></li></ul></details></li><li class=ap-cluster-split><a class="ap-nav-link ap-nav-link--primary" href=https://www.webcognita.com/capabilities-statement.html target=_blank rel="noopener noreferrer" aria-label="Procurement — Webcognita LLC Capabilities Statement (opens in a new tab)"><span>Procurement</span>
 <span class=ap-nav-arrow aria-hidden=true>&#8599;</span></a></li><li><a class=ap-nav-link href=/contact.html><span>Contact</span>
-<span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden=true>&rarr;</span></a></li></ul></nav></div></header><script type=module>
+<span class="ap-nav-arrow ap-nav-arrow--internal" aria-hidden=true>&rarr;</span></a></li></ul></nav></div></header><script>(()=>{const t=document.getElementById("ap-site-header-1"),e=document.getElementById("ap-site-menu-1");if(!t||!e)return;const i=e.closest(".ap-site-nav");if(!i)return;const s=Array.from(e.querySelectorAll("details.ap-nav-dropdown"));document.addEventListener("click",e=>{for(const t of s)t.open&&!t.contains(e.target)&&(t.open=!1)}),t.addEventListener("keydown",e=>{if(e.key!=="Escape")return;for(const e of s)if(e.open){e.open=!1;const t=e.querySelector("summary");t&&t.focus()}});let n=!1,o=0;function a(a=!1){const r=t.clientWidth;if(!a&&!n&&r<=o)return;const l=!n&&(e.matches(":popover-open")||e.classList.contains(":popover-open")),c=s.filter(e=>e.open);for(const e of c)e.open=!1;t.classList.add("is-measuring","is-wide"),e.removeAttribute("popover");const d=e.scrollWidth<=i.clientWidth;if(d)n=!0,o=0;else if(n=!1,o=r,e.setAttribute("popover","auto"),t.classList.remove("is-wide"),l&&typeof e.showPopover=="function")try{e.showPopover()}catch{}for(const e of c)e.open=!0;requestAnimationFrame(()=>{t.classList.remove("is-measuring")})}if(a(!0),typeof ResizeObserver!="undefined"){const n=new ResizeObserver(()=>a(!1));n.observe(t),n.observe(e)}})()</script><script type=module>
   
   if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
     import("https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js");
   }
-
-  (() => {
-    const header = document.getElementById("ap-site-header-1");
-    const menu = document.getElementById("ap-site-menu-1");
-    if (!header || !menu) return;
-    const nav = menu.closest(".ap-site-nav");
-    if (!nav) return;
-
-    const dropdowns = Array.from(menu.querySelectorAll("details.ap-nav-dropdown"));
-
-    
-    document.addEventListener("click", (event) => {
-      for (const dd of dropdowns) {
-        if (dd.open && !dd.contains(event.target)) {
-          dd.open = false;
-        }
-      }
-    });
-
-    header.addEventListener("keydown", (event) => {
-      if (event.key !== "Escape") return;
-      for (const dd of dropdowns) {
-        if (dd.open) {
-          dd.open = false;
-          const summary = dd.querySelector("summary");
-          if (summary) summary.focus();
-        }
-      }
-    });
-
-    let isWide = false;
-    let lastCollapsedWidth = 0;
-
-    function syncLayout(forceMeasure = false) {
-      const currentHeaderWidth = header.clientWidth;
-      if (!forceMeasure && !isWide && currentHeaderWidth <= lastCollapsedWidth) {
-        return;
-      }
-
-      const wasOpen = !isWide && (menu.matches(":popover-open") || menu.classList.contains(":popover-open"));
-      const openDropdowns = dropdowns.filter((dd) => dd.open);
-      for (const dd of openDropdowns) dd.open = false;
-
-      header.classList.add("is-measuring", "is-wide");
-      menu.removeAttribute("popover");
-
-      const fits = menu.scrollWidth <= nav.clientWidth;
-
-      if (fits) {
-        isWide = true;
-        lastCollapsedWidth = 0;
-      } else {
-        isWide = false;
-        lastCollapsedWidth = currentHeaderWidth;
-        menu.setAttribute("popover", "auto");
-        header.classList.remove("is-wide");
-        if (wasOpen && typeof menu.showPopover === "function") {
-          try { menu.showPopover(); } catch (_) {}
-        }
-      }
-
-      for (const dd of openDropdowns) dd.open = true;
-
-      requestAnimationFrame(() => {
-        header.classList.remove("is-measuring");
-      });
-    }
-
-    syncLayout(true);
-
-    if (typeof ResizeObserver !== "undefined") {
-      const ro = new ResizeObserver(() => syncLayout(false));
-      ro.observe(header);
-      ro.observe(menu);
-    }
-  })();
 </script><main id=main-content class="w-full max-w-6xl mx-auto px-6 py-8 flex-grow"><article class="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8 pb-24 sm:pb-16"><nav class=mb-6 aria-label=Breadcrumb><a href=/essays/ class="inline-flex min-h-[44px] items-center text-xs font-bold uppercase tracking-wider text-zinc-900 hover:text-zinc-950 dark:text-zinc-100 dark:hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-zinc-950 dark:focus-visible:outline-white" style=text-decoration:none;color:inherit>&larr; Back to Essays</a></nav><header><h1 class="text-2xl font-extrabold tracking-tight text-zinc-950 dark:text-white sm:text-4xl text-left">Essay 17: Engineering Resilience: Resolving False-Positive Contrast Errors and Array Parsing Script Failures via Curriculum-as-Code</h1><div class=print-header-badge aria-hidden=true><div style=display:flex;justify-content:space-between;align-items:baseline><span style=font-size:13pt;font-weight:800;text-transform:uppercase;letter-spacing:.05em>Alan Pruitt &bull; Executive Brief</span>
 <span style=font-size:9pt;color:#555>alanpruitt.com</span></div></div><div class="mb-8 border-b border-zinc-200 pb-6 dark:border-zinc-800 text-left"><div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"><div><div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400"><time datetime=2026-08-14>August 14, 2026</time>
 <span>&bull;</span>
