@@ -106,3 +106,7 @@
 - **KIN-265 (`EXW 265`: Exercise for Special Populations)**: [Full Course OER ZIP](https://alanpruitt.com/export/kin-265_full_course_oer_package.zip) • [JSON-LD Manifest](https://alanpruitt.com/export/kin-265/metadata.json)
 - **KIN-210 (`EXW 210`: Essentials of Personal Training)**: [Full Course OER ZIP](https://alanpruitt.com/export/kin-210_full_course_oer_package.zip) • [JSON-LD Manifest](https://alanpruitt.com/export/kin-210/metadata.json)
 - **KIN-245 (`EXW 245`: Exercise Testing & Prescription)**: [Full Course OER ZIP](https://alanpruitt.com/export/kin-245_full_course_oer_package.zip) • [JSON-LD Manifest](https://alanpruitt.com/export/kin-245/metadata.json)
+
+## Normative Standards & Canonical References
+- Accessibility Standard: WCAG 2.2 Level AA (https://www.w3.org/TR/WCAG22/)
+- Technical Information Standard: iiRDS 1.3 (https://www.iirds.org/materials/version-13)
