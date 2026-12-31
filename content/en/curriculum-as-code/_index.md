@@ -209,7 +209,7 @@ All local grading telemetry, RAG retrieval, and rubric validation execute on air
 
 ## 4. Empirical Research Chapters (Hub-and-Spoke Corpus)
 
-This canonical origin paper anchors the longitudinal **43-Essay Curriculum-as-Code Research Series** and **92-Entry Master Research Log Observatory**:
+This canonical origin paper anchors the longitudinal **43-Essay Curriculum-as-Code Research Series** and **96-Entry Master Research Log Observatory**:
 
 * **[Essay 02 (July 30, 2026): Curriculum-as-Code — Treating Educational Content Like Software Development](/essays/02-curriculum-as-code/)** — Foundational thesis decoupling academic IP from proprietary LMS black boxes.
 * **[Essay 26: Navigating Compliance Upstream — The Curriculum-as-Code POUR-Audit Framework](/essays/26-curriculum-as-code-pour-audit-framework/)** — Pre-commit Perceivable, Operable, Understandable, and Robust CI/CD verification.
@@ -217,7 +217,7 @@ This canonical origin paper anchors the longitudinal **43-Essay Curriculum-as-Co
 * **[Essay 38: What If I Didn't Build the Graph? — Why Curriculum-as-Code Transcends Flat Docs-as-Code with DOM GraphRAG & W3C PROV-O](/essays/essay-38-dom-graphrag-and-prov-o-curriculum-as-code/)** — Deep dive into the `3,265`-node pedagogical graph, `W3C SKOS` Norteño-Spanish ontology, and cryptographic receipts.
 * **[Essay 39: What If I Didn't Automate the Threshold? — Programmatic Canvas Rubric Validation & Edge AI Workflows](/essays/essay-39-automate-the-threshold/)** — Enforcing the `10-7-0` Mastery Grading Scale with air-gapped Apple Silicon inference.
 * **[Essay 40: What If I Didn't Operationalize the Framework? — Turning U.S. DOL ETA Advisory TEN No. 07-25 into Born-Accessible Curriculum-as-Code](/essays/essay-40-federal-workforce-ai-literacy/)** — Mapping federal workforce AI literacy into `$0 ZTC` community college residencies.
-* **[Live Observatory: Master Research Log (92 Dated Engineering Analyses)](/research-log/)** and **[50-State Institutional Infrastructure Matrix](/institutional-infrastructure/)**.
+* **[Live Observatory: Master Research Log (96 Dated Engineering Analyses)](/research-log/)** and **[50-State Institutional Infrastructure Matrix](/institutional-infrastructure/)**.
 
 ---
 
