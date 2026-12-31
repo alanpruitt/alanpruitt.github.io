@@ -216,8 +216,8 @@ Alan Pruitt ("Coach Alan") audita y compila `alanpruitt.com`, sus 42 ensayos bil
         <td><a href="/docs/Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief.pdf" download="Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief_PDFUA1.pdf" class="ap-dl-btn">Descargar Resumen 05 PDF/UA-1</a></td>
       </tr>
       <tr>
-        <th scope="row">Compendio 07: Bitácora Maestra de Investigación 2026 (36 págs.)</th>
-        <td><span class="ap-pass-pill">APROBADO &bull; 106/106 &bull; 0 ERRORES</span><br><code>sha256:9f5f8ab880ce</code></td>
+        <th scope="row">Compendio 07: Bitácora Maestra de Investigación 2026 (316 págs.)</th>
+        <td><span class="ap-pass-pill">APROBADO &bull; 106/106 &bull; 0 ERRORES</span><br><code>sha256:c0d4dca026ba</code></td>
         <td><a href="/docs/CaC_and_CaaS_Master_Research_Log_2026_Compendium.pdf" download="CaC_and_CaaS_Master_Research_Log_2026_Compendium_PDFUA1.pdf" class="ap-dl-btn">Descargar Compendio 07 PDF/UA-1</a></td>
       </tr>
       <tr>

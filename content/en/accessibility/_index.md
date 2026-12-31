@@ -218,8 +218,8 @@ Conventional "Tagged PDF" exports routinely pass Adobe Acrobat's 32-item heurist
         <td><a href="/docs/Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief.pdf" download="Webcognita_LLC_Horizon_APCA_Bilingual_Methodology_Brief_PDFUA1.pdf" class="ap-dl-btn">Download Brief 05 PDF/UA-1</a></td>
       </tr>
       <tr>
-        <th scope="row">Compendium 07: Master Research Log 2026 Compendium (36 pp.)</th>
-        <td><span class="ap-pass-pill">PASS &bull; 106/106 &bull; 0 ERRORS</span><br><code>sha256:9f5f8ab880ce</code></td>
+        <th scope="row">Compendium 07: Master Research Log 2026 Compendium (316 pp.)</th>
+        <td><span class="ap-pass-pill">PASS &bull; 106/106 &bull; 0 ERRORS</span><br><code>sha256:c0d4dca026ba</code></td>
         <td><a href="/docs/CaC_and_CaaS_Master_Research_Log_2026_Compendium.pdf" download="CaC_and_CaaS_Master_Research_Log_2026_Compendium_PDFUA1.pdf" class="ap-dl-btn">Download Compendium 07 PDF/UA-1</a></td>
       </tr>
       <tr>
