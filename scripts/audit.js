@@ -1,3 +1,6 @@
+const fs = require('fs');
+const path = require('path');
+const crypto = require('crypto');
 const { chromium } = require('playwright');
 const AxeBuilder = require('@axe-core/playwright').default;
 
@@ -15,7 +18,7 @@ async function runAudits() {
   let totalErrors = 0;
 
   try {
-    console.log('[1/7] Testing Homepage Multilingual Route Resolution...');
+    console.log('[1/8] Testing Homepage Multilingual Route Resolution...');
     await page.goto(`${BASE_URL}/`, { waitUntil: 'networkidle' });
 
     const enLang = await page.getAttribute('html', 'lang');
@@ -48,7 +51,7 @@ async function runAudits() {
       }
     }
 
-    console.log('\n[2/7] Testing Deep-Link Context Retention (Essay 27)...');
+    console.log('\n[2/8] Testing Deep-Link Context Retention (Essay 27)...');
     await page.goto(`${BASE_URL}/essays/essay-27/`, { waitUntil: 'networkidle' });
 
     const deepEsSwitch = page.locator('nav[aria-label*="Language"] a:has-text("ES"), nav[aria-label*="Idioma"] a:has-text("ES")');
@@ -65,7 +68,7 @@ async function runAudits() {
       }
     }
 
-    console.log('\n[3/7] Running WCAG 2.2 AA Accessibility & Contrast Engine...');
+    console.log('\n[3/8] Running WCAG 2.2 AA Accessibility & Contrast Engine...');
     await page.goto(`${BASE_URL}/`, { waitUntil: 'networkidle' });
 
     const accessibilityScanResults = await new AxeBuilder({ page })
@@ -88,7 +91,7 @@ async function runAudits() {
       console.log('  ✓ PASS: 0 WCAG 2.2 AA violations detected (Contrast & Semantics Clean).');
     }
 
-    console.log('\n[4/7] Validating Mobile Interactive Tap Targets...');
+    console.log('\n[4/8] Validating Mobile Interactive Tap Targets...');
     const interactiveSelectors = [
       '#hero-heading ~ div a',
       'nav[aria-label*="Navigation"] a',
@@ -117,7 +120,7 @@ async function runAudits() {
     }
     console.log('  ✓ PASS: Core interactive navigation and CTA tap targets compliant.');
 
-    console.log('\n[5/7] Testing Legacy Alias Redirection (/alanpruitt/essays/ -> /essays/)...');
+    console.log('\n[5/8] Testing Legacy Alias Redirection (/alanpruitt/essays/ -> /essays/)...');
     const legacyUrl = `${BASE_URL}/alanpruitt/essays/`;
     const response = await page.goto(legacyUrl, { waitUntil: 'networkidle' });
 
@@ -138,7 +141,7 @@ async function runAudits() {
       console.log(`  ✓ PASS: Successfully redirected to canonical archive route (${finalResolvedUrl}).`);
     }
 
-    console.log('\n[6/7] Testing Interactive Essay Category Filtering on /essays/...');
+    console.log('\n[6/8] Testing Interactive Essay Category Filtering on /essays/...');
     await page.goto(`${BASE_URL}/essays/`, { waitUntil: 'networkidle' });
 
     const allCardsLocator = page.locator('.essay-card-item');
@@ -213,7 +216,7 @@ async function runAudits() {
       }
     }
 
-    console.log('\n[7/7] Validating llms.txt & llms-full.txt Production Link Integrity (SEMPITE Standard)...');
+    console.log('\n[7/8] Validating llms.txt & llms-full.txt Production Link Integrity (SEMPITE Standard)...');
     for (const manifestPath of ['/llms.txt', '/llms-full.txt']) {
       const manifestResp = await page.request.get(`${BASE_URL}${manifestPath}`);
       const status = manifestResp.status();
@@ -255,6 +258,68 @@ async function runAudits() {
       }
     }
 
+    console.log('\n[8/8] Checking iiRDS 1.3 JSON-LD sidecar & PDF/UA-1 SHA-256 parity...');
+    try {
+      const jsonldPath = path.resolve('static/research-log/iirds.jsonld');
+      const mirrorPath = path.resolve('research-log/iirds.jsonld');
+      const pdfPath = path.resolve('static/docs/CaC_and_CaaS_Master_Research_Log_2026_Compendium.pdf');
+
+      if (!fs.existsSync(jsonldPath)) {
+        throw new Error(`Missing ${jsonldPath}`);
+      }
+
+      const raw = fs.readFileSync(jsonldPath, 'utf8');
+      let graph;
+      try {
+        graph = JSON.parse(raw);
+      } catch (err) {
+        throw new Error(`Invalid JSON in ${jsonldPath}: ${err.message}`);
+      }
+
+      if (!graph['@context'] || typeof graph['@context'] !== 'object') {
+        throw new Error('iirds.jsonld missing valid @context object');
+      }
+      if (!Array.isArray(graph['@graph']) || graph['@graph'].length === 0) {
+        throw new Error('iirds.jsonld missing non-empty @graph array');
+      }
+
+      if (!fs.existsSync(pdfPath)) {
+        throw new Error(`Missing PDF compendium at ${pdfPath}`);
+      }
+      const pdfHash = crypto.createHash('sha256').update(fs.readFileSync(pdfPath)).digest('hex');
+      const expectedUrn = `urn:sha256:${pdfHash}`;
+
+      if (graph['@id'] !== expectedUrn) {
+        throw new Error(
+          `SHA-256 drift detected!\n  iirds.jsonld @id: ${graph['@id']}\n  Actual PDF hash:  ${expectedUrn}`
+        );
+      }
+
+      const drifted = graph['@graph'].filter(n => n['iirds:isPartOfPackage'] !== expectedUrn);
+      if (drifted.length > 0) {
+        throw new Error(`${drifted.length} @graph node(s) have mismatched iirds:isPartOfPackage URN`);
+      }
+
+      if (fs.existsSync(mirrorPath)) {
+        const mirrorRaw = fs.readFileSync(mirrorPath, 'utf8');
+        if (mirrorRaw !== raw) {
+          throw new Error('Mirror drift: research-log/iirds.jsonld does not match static/research-log/iirds.jsonld');
+        }
+      }
+
+      const iirdsResp = await page.request.get(`${BASE_URL}/research-log/iirds.jsonld`);
+      if (iirdsResp.status() !== 200) {
+        throw new Error(`HTTP ${iirdsResp.status()} on ${BASE_URL}/research-log/iirds.jsonld`);
+      }
+
+      console.log(
+        `  ✓ PASS: ${graph['@graph'].length} iiRDS 1.3 nodes verified, JSON valid, mirror parity & SHA-256 match ${expectedUrn.slice(0, 23)}...`
+      );
+    } catch (err) {
+      console.error(`  ❌ FAIL: ${err.message}`);
+      totalErrors++;
+    }
+
   } catch (err) {
     console.error(`\n🔥 Execution Exception: ${err.message}`);
     totalErrors++;
@@ -264,7 +329,7 @@ async function runAudits() {
 
   console.log('\n-------------------------------------------------------------');
   if (totalErrors === 0) {
-    console.log('✅ ALL 7 AUDITS PASSED: SSoT Parity, Contrast, Aliases, Filter & llms.txt Production Gate Compliant.');
+    console.log('✅ ALL 8 AUDITS PASSED: SSoT Parity, Contrast, Aliases, Filter, llms.txt & iiRDS 1.3 Production Gate Compliant.');
     process.exit(0);
   } else {
     console.error(`❌ AUDIT FAILED: ${totalErrors} issue(s) require remediation.`);
