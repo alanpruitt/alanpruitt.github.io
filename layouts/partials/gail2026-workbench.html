@@ -1,4 +1,4 @@
-{{- $g := hugo.Data.gail2026 -}}
+{{- $g := site.Data.gail2026 -}}
 {{- $isStandalone := .isStandalone | default false -}}
 {{- $uid := cond $isStandalone "gail-page" "gail-home" -}}
 {{- $hTop := cond $isStandalone "h2" "h4" -}}
